@@ -1,0 +1,2525 @@
+---
+notes_for: school|AN-Andaman-Nicobar|Class-11
+board: Andaman & Nicobar Administration (Directorate of Education; CBSE-affiliated pattern)
+level: Class 11 (Senior Secondary, Commerce)
+subject: Accountancy (055)
+textbook: Financial Accounting Part I and Part II (NCERT, Class XI)
+session: 2026-27
+units_covered: 3 (plus Part B project work)
+mnemonic_count: 75
+last_written: 2026-10-09
+---
+
+# Andaman & Nicobar Islands (CBSE-affiliated pattern) Class 11 — Accountancy (055): Complete Study Notes (Units 1–3)
+
+*Based on §3.1 of `../AN_Class-11_Commerce.md` · Textbook: **Financial Accounting, Part I and II**, NCERT, Class XI · Board: Directorate of Education, A&N Administration (senior secondary schools follow CBSE's Senior School Curriculum)*
+
+## How to use these notes
+
+Headings follow the A&N Commerce syllabus table exactly: every semicolon-separated sub-topic has its own `###` heading in syllabus order, and finer components sit under it as `####`. Each gives definition, key facts, rules, a worked example (with full arithmetic for numerical topics), common errors and a memory trigger. Mnemonics are marked with the brain symbol and collected in the Master List at the end. Figures are illustrative classroom figures. Theory is 80 marks (Unit 1: 12, Unit 2: 44, Unit 3: 24) plus 20 marks of project work, so practise the numericals.
+
+---
+
+## Unit 1 — Theoretical Framework
+
+### 1.1 Introduction to accounting — meaning, objectives, users, qualitative characteristics, role in business
+
+#### 1.1.1 Meaning of accounting
+
+**Definition.** **Accounting** is the art of identifying, measuring, recording, classifying, summarising, analysing, interpreting and communicating financial information about an economic entity to its users (AICPA-style definition used in the NCERT text). Book-keeping is only the recording part.
+
+**Key facts**
+
+1. Accounting records only transactions that can be expressed in money.
+2. Book-keeping (recording and classifying) is the base; accounting adds summarising, analysing and interpreting.
+3. Accounting is called the language of business because it communicates results and position.
+4. Stages: identify, record, classify, summarise, analyse, interpret, communicate.
+
+**Rules**
+
+- Book-keeping = journal + ledger work (clerical). Accounting = book-keeping + final accounts + analysis (needs judgement).
+
+**Worked example**
+
+A shopkeeper buys goods for Rs 10,000 and sells them for Rs 13,000. Recording both events = book-keeping. Working out profit = 13,000 − 10,000 = Rs 3,000 and judging whether margin is adequate = accounting.
+
+**Common errors**
+
+- Treating book-keeping and accounting as the same thing.
+- Recording non-monetary events (e.g. a skilled manager joining) as transactions.
+
+> **🧠 Mnemonic — stages of accounting**
+> **"I Really Can't Slice Any Interesting Cake"**
+> I — Identify
+> R — Record
+> C — Classify
+> S — Summarise
+> A — Analyse
+> I — Interpret
+> C — Communicate
+> *Why it sticks:* a cake is first spotted, then cut up, then shared out.
+
+#### 1.1.2 Objectives of accounting
+
+**Definition.** The **objectives** of accounting are the purposes it serves; its **role** is the function it plays for business and society.
+
+**Key facts**
+
+1. Objectives: maintain systematic records; ascertain profit or loss; ascertain financial position; provide information to users; meet legal requirements (tax, companies law); help in decisions and control.
+2. Role: historical (recording the past), information provider, a tool for planning and control, and evidence in legal disputes.
+3. Accounting does not make decisions; it supplies information for them.
+
+**Worked example**
+
+Opening capital Rs 2,00,000, closing capital Rs 2,60,000, no drawings or additions: profit = 2,60,000 − 2,00,000 = Rs 60,000. This is the objective "ascertain profit" being met through records.
+
+**Common errors**
+
+- Listing "to increase profit" as an objective. Accounting measures profit, it does not create it.
+
+> **🧠 Mnemonic — objectives of accounting**
+> **"Records Profit, Position, Provide, Prove"**
+> Records — systematic records
+> Profit — ascertain profit or loss
+> Position — ascertain financial position
+> Provide — provide information
+> Prove — legal and tax compliance
+> *Why it sticks:* five short words with the same rhythm.
+
+#### 1.1.3 Users of accounting information (internal and external)
+
+**Definition.** **Internal users** are those inside the business (owners, managers, employees). **External users** are outside parties with a financial interest (investors, lenders, suppliers, customers, government, tax authorities, researchers, public).
+
+**Key facts**
+
+| User | Category | Needs |
+|---|---|---|
+| Owners | Internal | Profit, capital growth, financial position |
+| Management | Internal | Performance, planning, control |
+| Employees | Internal | Ability to pay wages, bonus, job security |
+| Investors | External | Safety and return on investment |
+| Lenders/banks | External | Ability to repay interest and loan |
+| Suppliers/creditors | External | Ability to pay on time |
+| Customers | External | Continuity of supply |
+| Government/tax authorities | External | Tax payable, statistics, regulation |
+| Researchers/public | External | Trends, social contribution |
+
+**Worked example**
+
+Classify: (a) the factory manager, (b) a debenture holder, (c) the GST department. Answer: (a) internal; (b) and (c) external.
+
+**Common errors**
+
+- Calling employees external users. They are internal.
+- Calling lenders internal because they are close to the business.
+
+> **🧠 Mnemonic — internal users (OME)**
+> **"OME"**
+> O — Owners
+> M — Management
+> E — Employees
+> *Why it sticks:* everyone else (investors, lenders, suppliers, customers, government) is external.
+
+#### 1.1.4 Qualitative characteristics of accounting information
+
+**Definition.** **Qualitative characteristics** are the attributes that make the information in financial statements useful to its users. The NCERT text names four: reliability, relevance, understandability and comparability.
+
+**Key facts**
+
+1. **Reliability** — information is free from material error and bias, can be verified, and represents what it claims to represent (faithful, neutral, complete).
+2. **Relevance** — information can influence the economic decisions of users, helping them evaluate past events or forecast the future; it must be timely.
+3. **Understandability** — information is presented so that users with a reasonable knowledge of business and accounting can follow it.
+4. **Comparability** — users can compare the entity's statements over time (consistency) and with other entities.
+5. Information that is not reliable or not relevant is of no use, however well presented.
+
+**Rules**
+
+- Reliability is supported by verifiability (vouchers), neutrality (no bias) and prudence; comparability is supported by consistency of policies and by accounting standards.
+
+**Worked example**
+
+A firm shows its stock at the cost shown on supplier invoices (verifiable, so reliable), publishes the statements within two months of the year end (timely, so relevant), uses plain headings (understandable) and values stock the same way every year (comparable over time).
+
+**Common errors**
+
+- Confusing "reliable" (free from bias and error) with "relevant" (useful for decision making).
+- Thinking comparability means all firms must report identical figures; it means the same policies are applied and disclosed.
+
+> **🧠 Mnemonic — qualitative characteristics**
+> **"RRUC — Really Right, Useful, Clear"**
+> R — Reliability
+> R — Relevance
+> U — Understandability
+> C — Comparability
+> *Why it sticks:* the phrase says good information is right, useful and clear, then can be compared.
+
+#### 1.1.5 Role of accounting in business (source of information)
+
+**Definition.** Accounting is a **management information system**: it collects raw financial data, processes it into statements, and supplies the output to decision-makers.
+
+**Key facts**
+
+1. Input: transactions and source documents. Process: recording, classifying, summarising. Output: financial statements, reports.
+2. Information must be relevant, reliable, understandable and comparable.
+3. It reports on profitability (profit and loss account) and financial position (balance sheet).
+
+**Worked example**
+
+A bank manager wants to lend to a trader. The trader's balance sheet shows assets Rs 8,00,000 and liabilities Rs 3,00,000. The manager learns that owner's funds are 8,00,000 − 3,00,000 = Rs 5,00,000 and uses this in the lending decision.
+
+**Common errors**
+
+- Saying accounting information is only for the owner. Many outsiders use it.
+
+> **🧠 Mnemonic — accounting as an information system**
+> **"IPO"**
+> I — Input (transactions)
+> P — Process (record, classify, summarise)
+> O — Output (financial statements)
+> *Why it sticks:* the same IPO idea as a computer.
+
+### 1.2 Basic accounting terms — entity, business transaction, capital, drawings, liabilities, assets, receipts, expenditure, expense, income, profit, gain, loss, purchase, sales, stock, debtor, creditor, voucher, discount
+
+**Definition.** The vocabulary used in recording and reporting. All 20 terms in the syllabus are defined below.
+
+**Key facts**
+
+1. **Entity** — a business with a separate existence for accounting.
+2. **Business transaction** — an economic event of a monetary nature that changes assets, liabilities or capital (cash or credit).
+3. **Capital** — the amount the proprietor invests (cash or assets) in the business; it is a liability of the business to the owner.
+4. **Drawings** — cash or goods withdrawn by the owner for personal use; reduces capital.
+5. **Liabilities** — obligations to pay outsiders: current (due within a year, e.g. creditors, bills payable, outstanding expenses) and non-current (loans, long-term).
+6. **Assets** — resources owned with future economic benefit: non-current/fixed (land, machinery) and current (cash, debtors, stock).
+7. **Receipts** — cash received: capital receipts (loans, capital) and revenue receipts (sale of goods, interest).
+8. **Expenditure** — spending to acquire an asset or service: capital, revenue or deferred revenue.
+9. **Expense** — cost of earning revenue in a period (rent, wages).
+10. **Income** — revenue earned from operations plus other earnings (commission, interest).
+11. **Profit** — excess of revenue over expenses: Profit = Revenue − Expenses.
+12. **Gain** — a profit not from regular operations (e.g. profit on sale of an old machine).
+13. **Loss** — excess of expenses over revenue, or an irrecoverable sacrifice with no benefit (e.g. goods stolen, fire).
+14. **Purchase** — goods bought for resale (cash or credit); an asset bought for use is not a purchase.
+15. **Sales** — goods sold in the ordinary course of business (cash or credit).
+16. **Stock (inventory)** — unsold goods: opening stock, closing stock; also raw materials and work in progress.
+17. **Debtor** — a person who owes money to the business (for goods sold on credit).
+18. **Creditor** — a person to whom the business owes money.
+19. **Voucher** — written evidence supporting an accounting entry.
+20. **Discount** — reduction: trade discount (on list price, not recorded in books) and cash discount (for prompt payment, recorded).
+
+**Rules**
+
+- Accounting equation link: Assets = Liabilities + Capital.
+- Trade discount is deducted from the invoice and never entered; cash discount is an expense (allowed) or income (received).
+
+**Worked example**
+
+List price Rs 5,000, trade discount 10%, cash discount 2% on prompt payment.
+Invoice value = 5,000 − 500 = Rs 4,500 (purchase recorded at 4,500).
+Cash discount = 2% × 4,500 = Rs 90. Cash paid = 4,500 − 90 = Rs 4,410.
+
+**Common errors**
+
+- Recording trade discount in the books.
+- Treating a machine bought for use as a purchase.
+- Treating drawings as an expense.
+
+> **🧠 Mnemonic — the two discounts**
+> **"Trade is Tossed, Cash is Counted"**
+> Trade discount — not entered in the books (deducted on the invoice)
+> Cash discount — entered in the books (discount allowed or received)
+> *Why it sticks:* tossed away versus counted in the cash book.
+
+### 1.3 Theory base — fundamental accounting assumptions, accounting principles, bases of accounting
+
+#### 1.3.1 Fundamental accounting assumptions (going concern, consistency, accrual)
+
+**Definition.** **Fundamental accounting assumptions** are basic assumptions presumed to be followed in preparing financial statements; if not followed, the fact must be disclosed. They are **going concern, consistency and accrual**.
+
+**Key facts**
+
+1. **Going concern** — the business will continue for the foreseeable future; assets are shown at cost less depreciation, not at liquidation value.
+2. **Consistency** — the same accounting policies and methods are followed from one period to the next (allows comparison).
+3. **Accrual** — revenue is recognised when earned and expense when incurred, regardless of cash received or paid.
+
+**Worked example**
+
+A machine costing Rs 1,00,000 is shown in the balance sheet at depreciated cost, not at its scrap value. Reason: going concern. If a firm changes from SLM to WDV every year, it breaks consistency.
+
+**Common errors**
+
+- Listing matching, prudence or entity as fundamental assumptions. Only three are.
+- Thinking consistency forbids any change; changes are allowed with disclosure.
+
+> **🧠 Mnemonic — fundamental assumptions**
+> **"GCA"**
+> G — Going concern
+> C — Consistency
+> A — Accrual
+> *Why it sticks:* GCA — "Grand Chartered Accountant".
+
+#### 1.3.2 Accounting principles (entity, money measurement, period, full disclosure, materiality, prudence, cost, matching, dual aspect)
+
+**Definition.** **Accounting principles** are the rules and guidelines (GAAP — generally accepted accounting principles) that govern how transactions are recorded and reported.
+
+**Key facts**
+
+1. **Accounting entity (business entity)** — business is separate from the owner; owner's personal affairs are excluded.
+2. **Money measurement** — only transactions expressible in money are recorded.
+3. **Accounting period** — the life of the business is cut into periods (usually 12 months) for reporting.
+4. **Full disclosure** — all material information must be disclosed in the statements.
+5. **Materiality** — only items significant enough to influence decisions need separate disclosure; trivial items may be ignored.
+6. **Prudence (conservatism)** — anticipate no profit, provide for all possible losses.
+7. **Cost concept** — assets are recorded at purchase cost, not market value.
+8. **Matching** — expenses of a period are matched with revenues of the same period.
+9. **Dual aspect** — every transaction has two aspects, a debit and an equal credit; Assets = Liabilities + Capital.
+
+**Worked example**
+
+Land bought for Rs 5,00,000 is now worth Rs 9,00,000. The balance sheet continues to show Rs 5,00,000 (cost concept). Owner uses Rs 12,000 of shop cash for a family trip: recorded as drawings (entity concept), not an expense.
+
+**Common errors**
+
+- Writing up an asset to market value (violates cost concept).
+- Mixing up prudence (provide for losses) with materiality (ignore trivial items).
+
+> **🧠 Mnemonic — nine accounting principles**
+> **"Every Merchant Pays For Many Precious Clay Mugs Daily"**
+> E — Entity
+> M — Money measurement
+> P — Period
+> F — Full disclosure
+> M — Materiality
+> P — Prudence
+> C — Cost
+> M — Matching
+> D — Dual aspect
+> *Why it sticks:* a merchant paying daily for pots is a picture you can see.
+
+#### 1.3.3 Bases of accounting (cash, accrual, hybrid)
+
+**Definition.** The **basis of accounting** decides when a transaction is recorded. **Cash basis** records on actual receipt or payment; **accrual (mercantile) basis** records when the right to receive or the obligation to pay arises; **hybrid (mixed) basis** uses cash for some items and accrual for others.
+
+**Key facts**
+
+1. Cash basis: simple; ignores outstanding and prepaid items; used by small professionals.
+2. Accrual basis: matching principle is met; required for companies under the Companies Act; gives true profit.
+3. Hybrid: e.g. expenses on accrual, incomes on cash.
+
+**Worked example**
+
+Rent Rs 12,000 is due for the year; Rs 9,000 paid. Cash basis: expense = Rs 9,000. Accrual basis: expense = Rs 12,000 (Rs 3,000 outstanding).
+
+**Common errors**
+
+- Using cash received as revenue under accrual accounting.
+
+> **🧠 Mnemonic — three bases**
+> **"CAH — Cash, Accrual, Hybrid"**
+> C — Cash: when money moves
+> A — Accrual: when the right or duty arises
+> H — Hybrid: some of each
+> *Why it sticks:* "CAH" sounds like "cash"; accrual is the "A" extra.
+
+### 1.4 Accounting Standards and IFRS — concept and objectives
+
+#### 1.4.1 Accounting Standards (and Ind-AS)
+
+**Definition.** **Accounting Standards (AS)** are written policy documents issued by the expert body (the Institute of Chartered Accountants of India, through its Accounting Standards Board) giving uniform rules on recognition, measurement and disclosure. **Ind-AS** are Indian Accounting Standards converged with International Financial Reporting Standards (IFRS), notified by the Ministry of Corporate Affairs under the Companies (Indian Accounting Standards) Rules, 2015.
+
+**Key facts**
+
+1. Objective: bring uniformity, comparability and reliability; reduce alternative treatments.
+2. AS 1 deals with disclosure of accounting policies; AS 2 with valuation of inventories.
+3. Ind-AS apply to companies that meet prescribed thresholds (net worth based); other entities follow AS.
+4. Ind-AS aim to bring Indian reporting in line with global practice.
+
+> ⚠️ Unverified — the exact net-worth thresholds and phase-in dates for Ind-AS applicability change by notification; check the current MCA notification before quoting numbers.
+
+**Worked example**
+
+Two firms value closing stock under different methods and report different profits. An accounting standard on inventories (AS 2: lower of cost and net realisable value) removes this variation.
+
+**Common errors**
+
+- Saying Ind-AS replaced all AS for every business. They apply only to specified companies.
+
+> **🧠 Mnemonic — why standards**
+> **"U-C-R"**
+> U — Uniformity
+> C — Comparability
+> R — Reliability
+> *Why it sticks:* three Rs-like letters you can say as "you see are".
+
+#### 1.4.2 International Financial Reporting Standards (IFRS)
+
+**Definition.** **International Financial Reporting Standards (IFRS)** are a single set of high-quality global accounting standards issued by the International Accounting Standards Board (IASB) so that financial statements are comparable across countries. India has not adopted IFRS word for word; it follows **Ind-AS**, which are converged with IFRS.
+
+**Key facts**
+
+1. Objective of IFRS: one global language of accounting, comparable statements, greater transparency and easier cross-border investment and listing.
+2. India's route: Accounting Standards (AS) for most entities and Ind-AS (converged with IFRS) for companies meeting the notified conditions.
+3. Both AS and IFRS/Ind-AS aim at the same three things: uniformity, comparability and reliability.
+
+**Worked example**
+
+An Indian company wishes to raise funds from a foreign investor. If its statements follow Ind-AS (converged with IFRS), the investor can compare them directly with those of companies in other countries.
+
+**Common errors**
+
+- Saying India has fully adopted IFRS; it has converged through Ind-AS with some carve-outs.
+
+### 1.5 GST — characteristics and objectives
+
+**Definition.** **GST** is a comprehensive, multi-stage, destination-based indirect tax levied on the supply of goods and services, charged only on the value added at each stage. It replaced many central and state indirect taxes from 1 July 2017.
+
+**Key facts**
+
+1. Characteristics: one tax on supply; destination based (collected where consumed); multi-stage with input tax credit; dual structure.
+2. Components: CGST (Centre), SGST (State), IGST (inter-State and imports), UTGST (Union Territories).
+3. Intra-State supply: CGST + SGST. Inter-State supply: IGST.
+4. Objective: one nation, one tax, one market; remove cascading ("tax on tax"); simplify compliance; increase transparency and revenue.
+5. Introduced by the Constitution (101st Amendment) Act, 2016.
+
+> ⚠️ Unverified — GST rate slabs were restructured in 2025; confirm current rates from CBIC before quoting a percentage.
+
+**Worked example (rate assumed 18% for illustration)**
+
+Manufacturer sells to wholesaler for Rs 10,000 + GST 1,800 = Rs 11,800 (tax paid Rs 1,800). Wholesaler sells to retailer at Rs 12,000 + GST 2,160. Wholesaler's net payable = output 2,160 − input credit 1,800 = Rs 360 (18% on value added 2,000).
+
+**Common errors**
+
+- Charging GST on the full price at every stage without input credit.
+- Treating IGST as applicable inside the same State.
+
+> **🧠 Mnemonic — GST components**
+> **"Centre State Integrated Union"**
+> CGST — Central
+> SGST — State
+> IGST — Integrated (inter-State)
+> UTGST — Union Territory
+> *Why it sticks:* the four words follow the four letters in order.
+
+---
+
+## Unit 2 — Accounting Process
+
+### 2.1 Recording of transactions — voucher and source documents
+
+#### 2.1.1 Source documents
+
+**Definition.** **Source documents** are the original written evidence of a business transaction, on the basis of which entries are made in the books.
+
+**Key facts**
+
+1. **Invoice (bill)** — prepared by the seller on a credit sale; shows quantity, rate, trade discount, GST and total. For the seller it is a sales invoice; for the buyer a purchase invoice.
+2. **Cash memo** — issued on a cash sale; the buyer gets the original.
+3. **Pay-in-slip** — a bank form used to deposit cash or cheques in a bank account (the counterfoil is retained as proof).
+4. **Cheque** — a written order to the bank to pay a stated sum to the bearer or named payee. Parties: drawer, drawee (bank), payee. Crossed cheque is payable only through a bank account.
+5. **Debit note** — sent by the buyer to the seller to show a debit to the seller's account, e.g. on return of goods (purchase return) or for short supply.
+6. **Credit note** — sent by the seller to the buyer to show a credit to the buyer's account, e.g. on receipt of sales returns.
+
+**Rules**
+
+- Debit note is issued by the buyer for purchase returns; credit note is issued by the seller for sales returns.
+
+**Worked example**
+
+A buys goods worth Rs 20,000 from B; Rs 2,000 of goods are defective and returned. A sends a debit note for Rs 2,000 to B (B's account is debited in A's books). B issues a credit note for Rs 2,000 to A.
+
+**Common errors**
+
+- Reversing the debit note and credit note.
+- Treating a pay-in-slip as a document for withdrawing money (it is for deposits).
+
+> **🧠 Mnemonic — who sends the note**
+> **"Debit = Buyer sends back, Credit = Credit given by seller"**
+> Debit note — Buyer returns goods, debits seller
+> Credit note — Seller accepts, credits buyer
+> *Why it sticks:* the buyer "debits" (takes) the goods away from his stock.
+
+#### 2.1.2 Accounting vouchers
+
+**Definition.** A **voucher** is a written document in support of a transaction, containing date, amount, nature, accounts affected and signatures; it is prepared from source documents and is the basis for journal entries.
+
+**Key facts**
+
+1. **Cash vouchers**: debit voucher (cash payment) and credit voucher (cash receipt).
+2. **Transfer (non-cash) voucher**: for entries that involve no cash, e.g. credit purchases, depreciation, adjustments.
+3. Vouchers are numbered and serve as proof for auditors.
+4. Supporting vouchers = source documents (invoice, bill) attached to the voucher.
+
+**Worked example**
+
+Rent Rs 3,000 paid in cash: debit voucher — Rent A/c Dr 3,000. Goods sold on credit to Mohan Rs 5,000: transfer voucher — Mohan Dr 5,000; Sales Cr 5,000.
+
+**Common errors**
+
+- Making a cash voucher for non-cash entries.
+
+> **🧠 Mnemonic — voucher types**
+> **"DCT"**
+> D — Debit voucher (cash out)
+> C — Credit voucher (cash in)
+> T — Transfer voucher (no cash)
+> *Why it sticks:* DCT is like DTC the bus company.
+
+### 2.2 Accounting equation
+
+**Definition.** The **accounting equation** states that at all times the total assets of a business equal its total liabilities plus the owner's capital.
+
+**Key facts**
+
+1. Assets = Liabilities + Capital (A = L + C).
+2. Capital = Assets − Liabilities.
+3. Liabilities = Assets − Capital.
+4. Every transaction changes the equation without breaking the balance.
+5. Capital increases with fresh capital and profit; it decreases with drawings and loss.
+
+**Rules**
+
+- Closing Capital = Opening Capital + Additional Capital + Profit − Drawings.
+
+**Worked example**
+
+| Transaction | Assets | = | Liabilities | + | Capital |
+|---|---|---|---|---|---|
+| Started business with cash 1,00,000 | +1,00,000 cash | | | | +1,00,000 |
+| Bought goods on credit 30,000 | +30,000 stock | | +30,000 creditors | | |
+| Bought furniture for cash 20,000 | +20,000 furniture, −20,000 cash | | | | |
+| Sold goods costing 10,000 for 15,000 cash | +15,000 cash, −10,000 stock | | | | +5,000 profit |
+| Paid creditors 12,000 | −12,000 cash | | −12,000 | | |
+| Drew cash 4,000 | −4,000 cash | | | | −4,000 |
+
+Totals: Cash = 1,00,000 − 20,000 + 15,000 − 12,000 − 4,000 = 79,000. Stock = 30,000 − 10,000 = 20,000. Furniture 20,000. Assets = 1,19,000.
+Liabilities = 30,000 − 12,000 = 18,000. Capital = 1,00,000 + 5,000 − 4,000 = 1,01,000.
+Check: 18,000 + 1,01,000 = 1,19,000 ✓
+
+**Common errors**
+
+- Forgetting to reduce capital for drawings.
+- Putting profit on the asset side.
+
+> **🧠 Mnemonic — accounting equation**
+> **"ALC — A Little Capital"**
+> A — Assets
+> L — Liabilities
+> C — Capital
+> *Why it sticks:* Assets (what you have) = Liabilities (what you owe others) + Capital (what you owe yourself).
+
+### 2.3 Rules of debit and credit
+
+**Definition.** **Debit (Dr)** is the left side of an account; **credit (Cr)** is the right side. The rules say which side to use for each type of account.
+
+**Key facts**
+
+1. **Traditional approach**: Personal — debit the receiver, credit the giver. Real — debit what comes in, credit what goes out. Nominal — debit expenses and losses, credit incomes and gains.
+2. **Modern (accounting equation) approach**: Assets and Expenses (and Drawings, Losses) increase by debit, decrease by credit. Liabilities, Capital, Incomes (and Gains) increase by credit, decrease by debit.
+3. Every transaction has at least one debit and one credit of equal amount.
+
+**Rules**
+
+| Account type | Increase | Decrease |
+|---|---|---|
+| Assets | Debit | Credit |
+| Expenses/Losses/Drawings | Debit | Credit |
+| Liabilities | Credit | Debit |
+| Capital | Credit | Debit |
+| Income/Gains | Credit | Debit |
+
+**Worked example**
+
+Paid salary Rs 5,000 by cash. Salary A/c (expense) Dr 5,000; Cash A/c (asset decreases) Cr 5,000. Bought furniture on credit from X for Rs 9,000: Furniture A/c Dr 9,000 (asset up); X A/c Cr 9,000 (liability up).
+
+**Common errors**
+
+- Thinking debit always means increase. For liabilities, capital and income, debit decreases.
+- Mixing up the bank account in our books (an asset: Dr on deposit) with the bank statement (the bank views us as a creditor: Cr on deposit).
+
+> **🧠 Mnemonic — debit and credit items**
+> **"DEAL — CLIP"**
+> D — Drawings (Dr)
+> E — Expenses (Dr)
+> A — Assets (Dr)
+> L — Losses (Dr)
+> C — Capital (Cr)
+> L — Liabilities (Cr)
+> I — Income (Cr)
+> P — Profits/gains (Cr)
+> *Why it sticks:* DEAL on the left, CLIP on the right.
+
+### 2.4 Journal
+
+**Definition.** The **journal** is the book of original (prime) entry in which transactions are first recorded date-wise in chronological order, each with its debit and credit and a short narration.
+
+**Key facts**
+
+1. Format columns: Date | Particulars | L.F. (ledger folio) | Debit amount | Credit amount.
+2. The debit account is written first, the credit account below it with "To".
+3. Narration: a brief explanation starting with "Being…".
+4. Types: simple (one Dr, one Cr) and compound (more than two accounts).
+
+**Worked example**
+
+Journal of Mr. Gupta (Rs):
+
+| Date | Particulars | Dr | Cr |
+|---|---|---|---|
+| Jan 1 | Cash A/c Dr / To Capital A/c (Being business started with cash) | 50,000 | 50,000 |
+| Jan 3 | Purchases A/c Dr / To Cash A/c (Being goods purchased for cash) | 10,000 | 10,000 |
+| Jan 5 | Purchases A/c Dr / To Ram A/c (Being goods purchased on credit) | 8,000 | 8,000 |
+| Jan 8 | Shyam A/c Dr / To Sales A/c (Being goods sold on credit) | 12,000 | 12,000 |
+| Jan 10 | Rent A/c Dr / To Cash A/c (Being rent paid) | 2,000 | 2,000 |
+| Jan 15 | Cash A/c Dr / To Shyam A/c (Being cash received from Shyam) | 12,000 | 12,000 |
+| Jan 20 | Ram A/c Dr / To Cash A/c (Being cash paid to Ram) | 8,000 | 8,000 |
+| Jan 25 | Drawings A/c Dr / To Cash A/c (Being cash withdrawn for personal use) | 1,500 | 1,500 |
+
+Total debits = 50,000 + 10,000 + 8,000 + 12,000 + 2,000 + 12,000 + 8,000 + 1,500 = Rs 1,03,500 = total credits.
+
+**Common errors**
+
+- Writing no narration, or the credit account first.
+- Using "Purchases" for assets bought on credit (use the asset's own account).
+
+> **🧠 Mnemonic — steps of a journal entry**
+> **"Identify, Classify, Rule, Write"**
+> Identify — the two accounts affected
+> Classify — real, personal or nominal (or asset/liability/etc.)
+> Rule — apply the debit/credit rule
+> Write — enter with narration
+> *Why it sticks:* the four verbs are the order you work in.
+
+### 2.5 Ledger posting
+
+**Definition.** The **ledger** is the principal book containing all accounts to which journal entries are transferred (posted) and classified account-wise. **Posting** is the transfer; **balancing** is finding the difference of the two sides of an account.
+
+**Key facts**
+
+1. Format (T-form): Date | Particulars | J.F. | Amount on each side. Dr side uses "To", Cr side uses "By".
+2. Posting: debit side of the account gets the amount debited in the journal; the corresponding account is named in Particulars.
+3. Balancing: total both sides; difference is the balance, carried down (c/d) on the smaller side and brought down (b/d) on the opposite side of the larger.
+4. A debit balance on an asset account is normal; a credit balance on a liability account is normal.
+
+**Rules**
+
+- Balance = |Total Dr − Total Cr|. If Dr side is bigger, balance is a debit balance.
+
+**Worked example (from 2.5)**
+
+Cash Account
+
+| Dr | Rs | Cr | Rs |
+|---|---|---|---|
+| To Capital | 50,000 | By Purchases | 10,000 |
+| To Shyam | 12,000 | By Rent | 2,000 |
+| | | By Ram | 8,000 |
+| | | By Drawings | 1,500 |
+| | | By Balance c/d | 40,500 |
+| Total | 62,000 | Total | 62,000 |
+
+Check Cr side: 10,000 + 2,000 + 8,000 + 1,500 = 21,500; 62,000 − 21,500 = 40,500 (debit balance, brought down on the Dr side next period).
+Ram A/c: Cr by Purchases 8,000; Dr to Cash 8,000; balance nil. Shyam A/c: Dr to Sales 12,000; Cr by Cash 12,000; balance nil.
+
+**Common errors**
+
+- Writing the balance on the wrong side.
+- Posting to the wrong account or wrong side; the totals then differ.
+
+> **🧠 Mnemonic — ledger "To" and "By"**
+> **"Debit To, Credit By — D-T, C-B"**
+> D-T — Debit side takes "To"
+> C-B — Credit side takes "By"
+> *Why it sticks:* the pairs D-T and C-B read in the same order as the two sides of the account, left then right.
+
+### 2.6 Cash book (simple, cash-bank, petty cash), purchases, sales, purchases-return, sales-return and journal proper
+
+#### 2.6.1 Cash book — simple
+
+**Definition.** A **cash book** is a special journal in which all cash receipts and payments are recorded; it also serves as a ledger for the cash account. A **simple (single-column) cash book** has one amount column on each side.
+
+**Key facts**
+
+1. Receipts on the debit side; payments on the credit side.
+2. Posted to ledger directly from the cash book (no need for a journal).
+3. The cash balance is always a debit balance (cash cannot be negative).
+4. Discount allowed and received appear in a separate discount column in the double-column book.
+
+**Worked example**
+
+Cash book (Rs): Opening balance 5,000. Sales for cash 20,000. Received from X 4,000. Purchases for cash 9,000. Wages 3,000.
+Dr: 5,000 + 20,000 + 4,000 = 29,000. Cr: 9,000 + 3,000 = 12,000. Closing balance = 29,000 − 12,000 = Rs 17,000.
+
+**Common errors**
+
+- Showing an overdrawn (credit) balance in cash.
+
+> **🧠 Mnemonic — cash book sides**
+> **"Cash In on the Left, Cash Out on the Right"**
+> Receipts — debit (left)
+> Payments — credit (right)
+> *Why it sticks:* the cash book is the cash account, and the cash account is an asset, so it follows asset rules.
+
+#### 2.6.2 Cash book — cash-bank (double and three column)
+
+**Definition.** A **cash-bank (double-column) cash book** has cash and bank columns on each side. A **three-column cash book** adds a discount column.
+
+**Key facts**
+
+1. Cash and bank are both debited when received and credited when paid.
+2. **Contra entry** — both accounts are on the cash book (cash deposited into bank or withdrawn from bank); recorded on both sides with the letter C; not posted to the ledger.
+3. Cheques received but not yet deposited go to the cash column; once deposited they move to the bank column.
+4. Discount allowed (to customers) on the debit side; discount received (from suppliers) on the credit side — only posted as totals at period end.
+5. Bank balance can be a credit balance (overdraft).
+
+**Rules**
+
+- Deposit in bank (contra): Bank column Dr, Cash column Cr.
+- Withdrawal from bank for office use: Cash column Dr, Bank column Cr.
+
+**Worked example (Rs)**
+
+Opening: cash 8,000, bank 20,000. (1) Received cash from A 5,000 and discount allowed 100. (2) Deposited into bank 10,000. (3) Paid supplier B by cheque 6,000; discount received 150. (4) Withdrew from bank for office 2,000.
+Cash column: Dr 8,000 + 5,000 + 2,000 = 15,000; Cr 10,000 → balance 5,000.
+Bank column: Dr 20,000 + 10,000 = 30,000; Cr 6,000 + 2,000 = 8,000 → balance 22,000.
+Discount column totals: allowed 100 (Dr side); received 150 (Cr side).
+Cash book closing: cash 5,000, bank 22,000.
+
+**Common errors**
+
+- Posting contra entries to the ledger.
+- Recording discount in the cash column.
+
+> **🧠 Mnemonic — contra rule**
+> **"Cash Contra Cash — Both in the Book"**
+> If both cash and bank are in the same entry, it is contra (C), no ledger posting.
+> *Why it sticks:* "contra" = counter-side within the same book.
+
+#### 2.6.3 Petty cash book
+
+**Definition.** A **petty cash book** records small, routine expenses (postage, stationery, conveyance) handled by the **petty cashier**. It is usually maintained on the **imprest system**.
+
+**Key facts**
+
+1. **Imprest system** — a fixed float is given to the petty cashier for a period; at the end the amount spent is reimbursed so that the float is restored.
+2. Format: receipts side (amount received, cash book folio) and payments side with analytical (columnar) heads: stationery, postage, travelling, sundries etc., plus a total column.
+3. Monthly (or periodic) total of each head is posted to the ledger in one entry.
+4. Saves the main cashier's time and checks petty fraud.
+
+**Worked example (Rs)**
+
+Imprest Rs 2,000. Expenses: stationery 400, postage 250, travelling 600, sundries 350.
+Total spent = 400 + 250 + 600 + 350 = Rs 1,600.
+Balance with cashier = 2,000 − 1,600 = Rs 400. Amount reimbursed (to restore imprest) = Rs 1,600; new total opening balance = 400 + 1,600 = Rs 2,000.
+
+**Common errors**
+
+- Reimbursing the full imprest instead of the amount spent.
+
+> **🧠 Mnemonic — imprest system**
+> **"Fixed Float, Fill It Up"**
+> Fixed — a fixed amount given
+> Float — kept with petty cashier
+> Fill it up — only the amount spent is reimbursed
+> *Why it sticks:* picture a tank topped up each month.
+
+#### 2.6.4 Purchases book
+
+**Definition.** The **purchases book** (purchase day book) records only **credit purchases of goods meant for resale**.
+
+**Key facts**
+
+1. Source: purchase invoice.
+2. Not recorded: cash purchases (cash book), purchase of assets (journal proper), purchase returns.
+3. Format: Date | Particulars (supplier name) | Invoice No. | L.F. | Amount (after trade discount).
+4. Total of the book is debited to Purchases A/c; each supplier's account is credited.
+
+**Worked example (Rs)**
+
+Jan 3 bought from A: 100 units at Rs 50, less 10% trade discount. Jan 7 from B: goods Rs 3,000. Jan 12 from C: 20 units at Rs 100.
+A: 100 × 50 = 5,000 − 500 = 4,500. B = 3,000. C: 20 × 100 = 2,000. Total = 4,500 + 3,000 + 2,000 = Rs 9,500. Purchases A/c Dr 9,500; A, B, C accounts credited.
+
+**Common errors**
+
+- Recording furniture bought on credit in the purchases book.
+
+> **🧠 Mnemonic — purchases book contents**
+> **"Credit + Goods + For Resale"**
+> Credit — only credit purchases
+> Goods — only goods
+> For resale — not assets for use
+> *Why it sticks:* all three must be true or it does not go in.
+
+#### 2.6.5 Purchases return book
+
+**Definition.** The **purchases return (returns outward) book** records goods returned to suppliers.
+
+**Key facts**
+
+1. Source: debit note issued.
+2. Each supplier's account is debited; total credited to Purchases Return A/c.
+3. Return is valued at the invoice price net of trade discount.
+
+**Worked example (Rs)**
+
+Return to A: 10 units bought at Rs 45 (after trade discount) = 450; return to B: goods 600. Total = 450 + 600 = Rs 1,050. A and B accounts Dr; Purchases Return A/c Cr 1,050.
+
+**Common errors**
+
+- Debiting Purchases A/c on return (use a separate Purchases Return A/c).
+
+> **🧠 Mnemonic — returns outward**
+> **"Out the door, Dr to supplier"**
+> Returns outward — goods go out of the shop
+> Supplier A/c — debited
+> *Why it sticks:* we send them out, so we "debit" the supplier (reduce what we owe).
+
+#### 2.6.6 Sales book
+
+**Definition.** The **sales book** records **credit sales of goods in which the business deals**.
+
+**Key facts**
+
+1. Source: sales invoice (outward invoice).
+2. Cash sales go to the cash book; sale of old assets goes to the journal proper.
+3. Customer accounts are debited; total is credited to Sales A/c.
+4. Trade discount is deducted before entry.
+
+**Worked example (Rs)**
+
+Sold to P: 50 units at Rs 80 less 5% trade discount; to Q: goods Rs 2,500.
+P: 50 × 80 = 4,000 − 5% (200) = 3,800. Q = 2,500. Total = 3,800 + 2,500 = Rs 6,300. P Dr 3,800; Q Dr 2,500; Sales Cr 6,300.
+
+**Common errors**
+
+- Entering sale of an old machine in the sales book.
+
+> **🧠 Mnemonic — sales book**
+> **"Customer Debited, Sales Credited"**
+> Customer — Dr
+> Sales — Cr
+> *Why it sticks:* mirror of purchases.
+
+#### 2.6.7 Sales return book
+
+**Definition.** The **sales return (returns inward) book** records goods returned by customers.
+
+**Key facts**
+
+1. Source: credit note issued.
+2. Customer's account is credited; total debited to Sales Return A/c.
+3. Return of goods sold for cash is a cash refund — not in this book.
+
+**Worked example (Rs)**
+
+P returns 5 units at Rs 76 (net of discount) = 380; Q returns goods worth 500. Total = 380 + 500 = Rs 880. Sales Return A/c Dr 880; P Cr 380; Q Cr 500.
+
+**Common errors**
+
+- Debiting Sales A/c instead of Sales Return A/c.
+
+> **🧠 Mnemonic — returns inward**
+> **"In comes the goods, Cr to customer"**
+> Returns inward — goods come back
+> Customer A/c — credited
+> *Why it sticks:* customer's debt goes down so credit.
+
+#### 2.6.8 Journal proper
+
+**Definition.** The **journal proper** is the residual journal for transactions that cannot be entered in any special book.
+
+**Key facts**
+
+1. Entries: opening entry, closing entries, adjusting entries (depreciation, outstanding), rectification entries, credit purchase/sale of assets, bad debts, discount allowed/received, goods withdrawn by proprietor, endorsement/dishonour, transfers between accounts.
+2. Each entry has full narration.
+
+**Worked example (Rs)**
+
+(1) Bought a machine on credit from M for Rs 40,000: Machinery A/c Dr 40,000 / To M 40,000.
+(2) Proprietor took goods Rs 1,200 for personal use: Drawings A/c Dr 1,200 / To Purchases A/c 1,200.
+(3) Bad debt Rs 700: Bad Debts A/c Dr 700 / To Debtor A/c 700.
+
+**Common errors**
+
+- Using the purchases book for assets bought on credit.
+
+> **🧠 Mnemonic — journal proper entries**
+> **"O-C-A-R-D-S"**
+> O — Opening entries
+> C — Closing entries
+> A — Adjusting entries
+> R — Rectification entries
+> D — Drawings/depreciation, bad Debts
+> S — Credit purchase or Sale of assets
+> *Why it sticks:* cards in a pack — the "rest" of the transactions.
+
+### 2.7 Bank reconciliation statement — with and without adjusted cash book
+
+#### 2.7.1 Need for reconciliation
+
+**Definition.** A **Bank Reconciliation Statement (BRS)** is a statement prepared to reconcile (agree) the balance as per the cash book (bank column) with the balance as per the bank statement (passbook) on a particular date.
+
+**Key facts**
+
+1. Need: to find the reasons for differences; to detect errors and fraud; to know the correct bank balance; to know about uncollected cheques and bank charges.
+2. Both records are of the same transactions, kept by two parties (firm and bank) — differences arise from timing or errors.
+3. The BRS is prepared by the firm; it is not a ledger account.
+
+**Worked example**
+
+Cash book shows Rs 12,000 debit balance; bank statement shows Rs 11,000 credit. The difference Rs 1,000 must be explained (e.g. cheque not presented 1,500 less bank charges 500). Reconciliation shows no real difference once these are known.
+
+**Common errors**
+
+- Thinking BRS is part of the double entry.
+
+> **🧠 Mnemonic — why reconcile**
+> **"C-E-F-B"**
+> C — Correct balance
+> E — Errors found
+> F — Fraud prevented
+> B — Bank charges known
+> *Why it sticks:* "CEFB" – Check Every Figure at the Bank.
+
+#### 2.7.2 Causes of difference
+
+**Definition.** Causes of difference are the timing and error items that make the cash-book bank balance differ from the passbook balance.
+
+**Key facts**
+
+1. **Cheques issued but not yet presented** for payment.
+2. **Cheques deposited but not yet collected/credited**.
+3. **Direct deposits by the bank** (customer paid directly, dividends, interest) not yet in the cash book.
+4. **Direct payments by the bank** (standing instruction, insurance, bank charges, interest on overdraft) not yet in the cash book.
+5. **Cheque dishonoured** (deposited cheque returned).
+6. **Errors** in the cash book or by the bank.
+
+**Worked example**
+
+For each, state the effect on the cash-book/passbook gap:
+Cheque issued 2,000 not presented → passbook higher than cash book by 2,000.
+Cheque deposited 3,000 not collected → passbook lower than cash book by 3,000.
+Bank charges 100 not in cash book → cash book higher than passbook by 100.
+
+**Common errors**
+
+- Adjusting items of an earlier period twice.
+
+> **🧠 Mnemonic — causes of difference**
+> **"Issued, Deposited, Direct, Dishonour, Debit-errors"**
+> I — Issued but not presented
+> D — Deposited but not collected
+> D — Direct credits/debits by bank
+> D — Dishonoured cheques
+> E — Errors
+> *Why it sticks:* all causes start with the story of one cheque.
+
+#### 2.7.3 BRS with adjusting the cash book balance
+
+**Definition.** Here the cash book is first **corrected** (by passing entries for bank charges, direct deposits, dishonoured cheques) to give the adjusted cash-book balance; the BRS then covers only the remaining timing items.
+
+**Key facts**
+
+1. Items that need entry in the cash book: bank charges, interest, direct receipts/payments, dishonour, cash book errors.
+2. Items which do not need entry: cheques issued not presented, cheques deposited not collected.
+3. Starting point: balance as per the (adjusted) cash book; end: balance as per the passbook.
+
+**Rules (starting from a favourable/Dr balance as per cash book)**
+
+| Add | Deduct |
+|---|---|
+| Cheques issued but not presented | Cheques deposited but not credited |
+| Interest/direct deposit credited by bank, not in cash book | Bank charges, direct payments debited by bank, not in cash book |
+| | Cheque dishonoured |
+
+**Worked example (Rs)**
+
+Balance as per cash book (Dr) 25,000. Following found: cheques issued not presented 6,000; cheques deposited not yet collected 4,000; bank charges 200 (not in cash book); interest credited by bank 500 (not in cash book); direct deposit by customer 3,000 (not in cash book).
+
+Step 1: Adjusted cash book: 25,000 − 200 + 500 + 3,000 = Rs 28,300.
+Step 2: BRS as on 31 Mar: Balance as per adjusted cash book 28,300; Add cheques issued not presented 6,000 → 34,300; Less cheques deposited not collected 4,000 → 30,300. Balance as per passbook = Rs 30,300.
+
+**Common errors**
+
+- Adding bank charges instead of deducting them.
+- Adjusting for cheques not presented in the cash book.
+
+> **🧠 Mnemonic — direction of adjustment (from cash-book Dr balance)**
+> **"Issued Add, Deposited Deduct"**
+> Issued-not-presented — Add
+> Deposited-not-collected — Deduct
+> *Why it sticks:* the two cheque types always move in opposite directions.
+
+#### 2.7.4 BRS without adjusting the cash book balance
+
+**Definition.** Here the cash book is **not corrected**; the BRS starts from the unadjusted cash-book balance and **all** differences (including bank charges, direct deposits) are listed.
+
+**Key facts**
+
+1. Starting point: balance as per cash book as it stands. Items are added or deducted to reach the passbook balance.
+2. Same answer as the adjusted method; only the route differs.
+3. If the starting point is an overdraft (credit balance in the cash book), every direction reverses.
+
+**Rules (Dr balance as per cash book)**
+
+| Add | Deduct |
+|---|---|
+| Cheques issued not presented; direct deposit/interest by bank | Cheques deposited not collected; bank charges; direct payments; dishonour |
+
+**Worked example (Rs) — same data as 2.17**
+
+Balance as per cash book 25,000
+Add: cheques issued not presented 6,000
+Add: interest credited by bank 500
+Add: direct deposit 3,000 → 34,500
+Less: cheques deposited not collected 4,000
+Less: bank charges 200 → 4,200 → 30,300
+Balance as per passbook = Rs 30,300 (same as 2.17) ✓
+
+**Common errors**
+
+- Missing items because the cash book was not corrected.
+- Not reversing the direction when the start is an overdraft.
+
+> **🧠 Mnemonic — reconciling an overdraft**
+> **"Overdraft? Flip Everything"**
+> Start with the cash-book overdraft (Cr): all "add" become "deduct" and all "deduct" become "add".
+> *Why it sticks:* flip the pancake — whole table flips.
+
+### 2.8 Depreciation — meaning, causes, factors, methods (straight line and written-down value), method of recording (charging to asset account / provision for depreciation account), disposal of asset
+
+#### 2.8.1 Meaning and causes of depreciation
+
+**Definition.** **Depreciation** is the decrease in the value of a fixed asset due to use, passage of time, obsolescence or accident; it is the systematic allocation of the depreciable amount of an asset over its useful life.
+
+**Key facts**
+
+1. Depreciation is a **non-cash expense**: no cash goes out when it is charged.
+2. It is charged to the Profit and Loss Account each year.
+3. Causes: (a) wear and tear from use; (b) passage of time (e.g. lease, patent); (c) obsolescence (new technology); (d) accident; (e) exhaustion (mines, wells); (f) permanent fall in market value.
+4. Land (freehold) is not depreciated; mines and quarries are subject to depletion.
+
+**Worked example**
+
+A computer bought for Rs 60,000 will be obsolete in 4 years. Allocating the cost over 4 years to the profit and loss account matches the cost of using it with the revenue it earns (matching concept).
+
+**Common errors**
+
+- Treating depreciation as a cash outflow, or as a fund to replace the asset.
+
+> **🧠 Mnemonic — causes of depreciation**
+> **"Wear Old Time Accident Exhaust Fall"**
+> Wear — wear and tear
+> Old — obsolescence
+> Time — passage of time
+> Accident
+> Exhaust — exhaustion
+> Fall — fall in market value
+> *Why it sticks:* a story of a machine: wears out, goes old, time passes, has an accident, runs out and falls in price.
+
+#### 2.8.2 Factors affecting depreciation
+
+**Definition.** The amount of depreciation to be charged depends on the factors that determine the cost, life and residual value of the asset.
+
+**Key facts**
+
+1. **Cost** of the asset: purchase price + freight + installation + other costs to bring it into use.
+2. **Estimated scrap (residual) value** at the end of its life.
+3. **Estimated useful life** in years or in use.
+4. Method of depreciation chosen; rate; legal restrictions.
+5. Additions during the year are depreciated pro rata from the date of purchase.
+
+**Rules**
+
+- Depreciable amount = Cost − Estimated scrap value.
+
+**Worked example**
+
+Machine bought Rs 90,000; freight Rs 4,000; installation Rs 6,000; scrap Rs 10,000.
+Cost = 90,000 + 4,000 + 6,000 = Rs 1,00,000. Depreciable amount = 1,00,000 − 10,000 = Rs 90,000.
+
+**Common errors**
+
+- Using only the invoice price and omitting freight and installation.
+
+> **🧠 Mnemonic — factors**
+> **"Cost, Scrap, Life, Method"**
+> C — Cost
+> S — Scrap value
+> L — Life
+> M — Method
+> *Why it sticks:* the four inputs of the formula.
+
+#### 2.8.3 Straight-line method (SLM)
+
+**Definition.** Under the **straight-line (fixed instalment) method** a uniform amount is charged every year over the life of the asset.
+
+**Rules**
+
+- Annual depreciation = (Cost − Scrap value) ÷ Estimated life in years.
+- Rate of depreciation (%) = (Annual depreciation ÷ Cost) × 100.
+
+**Key facts**
+
+1. Asset's book value falls in a straight line, reaching scrap value at the end of life.
+2. Simple, but ignores the rising repair cost in later years.
+
+**Worked example**
+
+Cost Rs 1,00,000, scrap Rs 10,000, life 5 years.
+Annual depreciation = (1,00,000 − 10,000) ÷ 5 = 90,000 ÷ 5 = Rs 18,000.
+Rate = 18,000 ÷ 1,00,000 × 100 = 18%.
+Book values: Y1 82,000; Y2 64,000; Y3 46,000; Y4 28,000; Y5 10,000.
+
+**Common errors**
+
+- Forgetting to subtract scrap.
+
+> **🧠 Mnemonic — SLM formula**
+> **"Cost minus Scrap over Years"**
+> (C − S) ÷ N
+> *Why it sticks:* say it as one phrase.
+
+#### 2.8.4 Written-down value method (WDV)
+
+**Definition.** Under the **written-down value (diminishing balance) method** depreciation is charged at a fixed percentage on the book value (opening balance) of the asset each year, so the amount falls every year.
+
+**Rules**
+
+- Depreciation = Rate % × Book value at the start of the year.
+- Book value = Cost − Accumulated depreciation.
+
+**Key facts**
+
+1. Asset value never reaches zero.
+2. High depreciation in early years, low in later years, when repairs are high; total burden (depreciation + repairs) is more even.
+
+**Worked example**
+
+Cost Rs 1,00,000; rate 10% WDV.
+Y1: 10% × 1,00,000 = 10,000 → book value 90,000.
+Y2: 10% × 90,000 = 9,000 → 81,000.
+Y3: 10% × 81,000 = 8,100 → 72,900.
+Y4: 10% × 72,900 = 7,290 → 65,610.
+
+**Common errors**
+
+- Applying the rate to original cost every year (that is SLM).
+
+> **🧠 Mnemonic — WDV**
+> **"Diminishing Balance, Diminishing Charge"**
+> The base shrinks every year, so the charge shrinks.
+> *Why it sticks:* the double "diminishing".
+
+#### 2.8.5 SLM versus WDV
+
+**Definition.** Comparison of the two methods on basis, amount, book value and suitability.
+
+**Key facts**
+
+| Point | SLM | WDV |
+|---|---|---|
+| Base | Original cost (less scrap) | Opening book value |
+| Annual charge | Same | Decreasing |
+| Book value | Reaches scrap value | Never reaches nil |
+| Suitable for | Assets with little repair, leases, patents | Plant and machinery with rising repairs |
+| Tax law (Income Tax Act) | Not generally allowed | Allowed (block of assets) |
+
+**Worked example**
+
+Cost Rs 1,00,000, rate 10% in both.
+SLM: 10,000 each year → total 3 years = 30,000.
+WDV: 10,000 + 9,000 + 8,100 = 27,100.
+After 3 years, book value: SLM 70,000; WDV 72,900.
+
+**Common errors**
+
+- Saying WDV charges more every year; it charges less.
+
+> **🧠 Mnemonic — SLM vs. WDV**
+> **"SLM Same, WDV Weaker"**
+> SLM — same charge every year
+> WDV — weaker (lower) each year
+> *Why it sticks:* matching initials.
+
+#### 2.8.6 Method of recording (asset account / provision for depreciation account)
+
+**Definition.** Depreciation can be recorded either by **charging it to the asset account** (reducing the asset directly) or by **creating a provision for depreciation (accumulated depreciation) account**.
+
+**Key facts**
+
+1. **Method 1 — charging to asset account:** Depreciation A/c Dr / To Asset A/c. The asset appears at book value. Year-end: Profit and Loss A/c Dr / To Depreciation A/c.
+2. **Method 2 — provision for depreciation:** Depreciation A/c Dr / To Provision for Depreciation A/c. The asset remains at original cost; provision is deducted in the balance sheet.
+3. When the asset is sold, under method 2 the provision account is transferred to the asset disposal account.
+
+**Worked example (Rs): machine 1,00,000 bought 1 Jan 2023, SLM 10%, year-end 31 Dec**
+
+Method 1: Dec 2023 Depreciation A/c Dr 10,000 / To Machinery A/c 10,000; Machinery shown at 90,000. 2024: shown at 80,000; 2025: 70,000.
+Method 2: Depreciation A/c Dr 10,000 / To Provision for Depreciation A/c 10,000; balance sheet 2025: Machinery at cost 1,00,000 less provision (10,000 × 3) 30,000 = 70,000.
+Balance sheet value is the same: 70,000.
+
+**Common errors**
+
+- Reducing the asset account and also creating a provision (double counting).
+
+> **🧠 Mnemonic — two methods**
+> **"Direct Hit or Hide-and-Seek"**
+> Direct hit — charge to asset account (asset reduced directly)
+> Hide-and-seek — provision account holds the reduction; asset at cost
+> *Why it sticks:* direct vs. indirect.
+
+#### 2.8.7 Disposal of an asset
+
+**Definition.** **Disposal** is the sale, discard or retirement of an asset; profit or loss on disposal = sale proceeds − book value at the date of sale.
+
+**Rules**
+
+- Book value = Cost − Depreciation up to the date of sale.
+- Sale proceeds > book value = profit on sale; < = loss on sale.
+- Depreciation up to the date of sale is charged for the part-year.
+
+**Worked example (Rs)**
+
+Machine cost 1,00,000 bought 1 Jan 2023; SLM 10%; sold 31 Dec 2025 for Rs 68,000.
+Depreciation for 3 years = 10,000 × 3 = 30,000. Book value = 1,00,000 − 30,000 = 70,000.
+Loss = 70,000 − 68,000 = Rs 2,000.
+
+Method 2 entries (provision for depreciation kept):
+(1) Provision for Depreciation A/c Dr 30,000 / To Machinery A/c 30,000
+(2) Cash/Bank A/c Dr 68,000 / To Machinery A/c 68,000 → shown via Asset Disposal A/c:
+ Machinery Disposal A/c: To Machinery 1,00,000; By Provision 30,000; By Bank 68,000; By Loss transferred to P&L 2,000 → 1,00,000 = 30,000 + 68,000 + 2,000 ✓.
+Method 1 entry: Bank Dr 68,000; Loss on Sale of Machinery Dr 2,000 / To Machinery A/c 70,000.
+
+**Common errors**
+
+- Using cost instead of book value to find profit or loss.
+- Forgetting depreciation for the part-year up to the date of sale.
+
+> **🧠 Mnemonic — profit or loss on sale**
+> **"Sell Above Book, Bag a Gain"**
+> Price > book value — gain
+> Price < book value — loss
+> *Why it sticks:* above/below the book.
+
+#### 2.8.8 Additions to an existing asset
+
+**Definition.** When an addition is made to an existing asset, the new part is added to the asset's cost and depreciated from the date of purchase (pro rata).
+
+**Key facts**
+
+1. Depreciation on the old asset continues as before; on the addition it is charged for the period it was used.
+2. Cost of the addition includes installation.
+3. Repairs and maintenance are not additions; only capital expenditure is added.
+
+**Worked example (Rs)**
+
+Machine 1,00,000 bought 1 Jan 2023; addition of Rs 40,000 on 1 July 2024; SLM 10%; year-end 31 Dec.
+2023: 10% × 1,00,000 = 10,000.
+2024: old 10,000 + new 10% × 40,000 × 6/12 = 2,000 → 12,000.
+2025: old 10,000 + new 10% × 40,000 = 4,000 → 14,000.
+Book value at 31 Dec 2025 = (1,00,000 + 40,000) − (10,000 + 12,000 + 14,000) = 1,40,000 − 36,000 = Rs 1,04,000.
+
+**Common errors**
+
+- Charging a full year's depreciation on an asset bought mid-year.
+
+> **🧠 Mnemonic — additions**
+> **"Old Full, New Part"**
+> Old asset — full year's depreciation
+> New part — only for months used
+> *Why it sticks:* ride-share fare: full for the old, part for the new.
+
+### 2.9 Provisions and reserves — revenue and capital reserves, secret reserve
+
+#### 2.9.1 Provisions and reserves — meaning
+
+**Definition.** A **provision** is an amount set aside out of profit to meet a known liability or a loss whose amount cannot be determined exactly (e.g. depreciation, doubtful debts). A **reserve** is an amount set aside out of profits for strengthening the financial position or for a future purpose, not to meet a known liability.
+
+**Key facts**
+
+1. Provision is a **charge against profit** (debited to Profit and Loss A/c).
+2. Reserve is an **appropriation of profit** (not a charge).
+3. Provision is shown on the asset side as deduction (or liability side); reserve is shown on the liability side under owner's funds.
+
+**Worked example**
+
+Provision for doubtful debts Rs 2,000: P&L A/c Dr 2,000 / To Provision for Doubtful Debts 2,000 (reduces profit before the net is computed). General reserve Rs 10,000: Profit transferred to Reserve — made out of profit, after profit has been ascertained.
+
+**Common errors**
+
+- Showing reserves as a charge before arriving at profit.
+
+> **🧠 Mnemonic — provision vs. reserve**
+> **"Provision Pays, Reserve Remains"**
+> Provision — charge for a known/likely liability
+> Reserve — retained profit for future
+> *Why it sticks:* provisions pay out; reserves stay with the owners.
+
+#### 2.9.2 Difference between provisions and reserves
+
+**Definition.** A comparison of the two on purpose, nature, effect on distributable profit and use.
+
+**Key facts**
+
+| Basis | Provision | Reserve |
+|---|---|---|
+| Purpose | Known liability or expected loss | Strengthen position, future needs |
+| Nature | Charge against profit | Appropriation of profit |
+| Compulsion | Mandatory by prudence | Voluntary (some legal) |
+| Effect | Reduces profit | Does not reduce profit; reduces amount available for distribution |
+| Availability for dividend | No | Yes (free reserves) |
+| Balance sheet | Asset side deduction or liability | Liability side (owner's funds) |
+
+**Worked example**
+
+Profit before provision Rs 50,000; provision for bad debts 5,000: Net profit = 50,000 − 5,000 = 45,000. Transfer to general reserve Rs 10,000 out of this 45,000 leaves Rs 35,000 for withdrawal.
+
+**Common errors**
+
+- Saying reserves are made only by companies.
+
+> **🧠 Mnemonic — difference**
+> **"Charge vs. Appropriation"**
+> Provision = charge (before profit)
+> Reserve = appropriation (after profit)
+> *Why it sticks:* a charge comes at the till first; appropriation is what you do with what is left.
+
+#### 2.9.3 Types of reserves (revenue, capital, secret)
+
+**Definition.** Reserves are classified by source and purpose.
+
+**Key facts**
+
+1. **Revenue reserve** — created out of revenue (operating) profits; available for dividend (e.g. general reserve).
+2. **Capital reserve** — created out of capital profits (e.g. profit on sale of fixed asset, premium on shares); not available for dividend normally.
+3. **General reserve** — created with no specific purpose, to strengthen finances.
+4. **Specific reserve** — for a specific purpose (dividend equalisation, workmen compensation, debenture redemption).
+5. **Secret reserve** — not shown in the balance sheet; created by undervaluing assets or overstating liabilities; not allowed for companies as it conceals the true position.
+
+**Worked example**
+
+A firm sells land (book value 3,00,000) for 4,50,000: profit Rs 1,50,000 is a capital profit → Capital Reserve. Profit from trading Rs 80,000 set aside as unspecified → General Reserve.
+
+**Common errors**
+
+- Treating a secret reserve as legal and visible.
+
+> **🧠 Mnemonic — reserve types**
+> **"Really Clever Girls Study Smart"**
+> R — Revenue
+> C — Capital
+> G — General
+> S — Specific
+> S — Secret
+> *Why it sticks:* a sentence in the same order as the syllabus.
+
+### 2.10 Accounting for bills of exchange — promissory note, terms, accounting treatment, honour, dishonour, renewal, retirement
+
+#### 2.10.1 Promissory note and bill of exchange
+
+**Definition.** A **promissory note** is an instrument in writing, containing an unconditional undertaking, signed by the maker, to pay a certain sum of money to, or to the order of, a certain person. A **bill of exchange** is an instrument in writing, containing an unconditional order, signed by the maker (drawer), directing a certain person (drawee) to pay a certain sum to, or to the order of, a certain person (payee) (Negotiable Instruments Act, 1881).
+
+**Key facts**
+
+1. Promissory note: two parties (maker/promisor and payee); it is a promise to pay; made by the debtor; needs no acceptance.
+2. Bill of exchange: three parties (drawer, drawee, payee; drawer and payee may be the same); it is an order to pay; drawn by the creditor; must be accepted by the drawee.
+3. Both are negotiable instruments: they can be transferred by endorsement and delivery.
+4. A bill is **at sight / on demand** or **after date / after sight** (a fixed period).
+
+**Rules**
+
+- Bill: Drawer (creditor) orders; Drawee (debtor) accepts and pays; Payee receives. Promissory note: Maker (debtor) promises; Payee (creditor) receives.
+
+**Worked example**
+
+Ravi sells goods to Sunil on credit. Ravi writes an order: "pay Rs 10,000 three months after date to me". Sunil signs "accepted" on it. Ravi = drawer and payee, Sunil = drawee (acceptor). If Sunil instead writes "I promise to pay Ravi Rs 10,000 after three months", it is a promissory note with Sunil as maker.
+
+**Common errors**
+
+- Saying the debtor draws the bill; the creditor draws it and the debtor accepts it.
+- Forgetting that a promissory note has only two parties.
+
+> **🧠 Mnemonic — parties of a bill**
+> **"Drawer Draws, Drawee Pays, Payee Receives"**
+> Drawer — creditor who makes (draws) the bill
+> Drawee — debtor who accepts and pays
+> Payee — person who receives the money
+> *Why it sticks:* each word's job is in its own name; the drawee is the one who "owes".
+
+#### 2.10.2 Terms of a bill
+
+**Definition.** The **terms of a bill** are the technical words and periods that fix when and how it is paid.
+
+**Key facts**
+
+1. **Term (tenure/usance)** — the period after which the bill is payable (e.g. 3 months after date).
+2. **Date of maturity** — the day the bill falls due. **Days of grace** — 3 extra days allowed by law for payment, so the legal due date = nominal due date + 3 days. No grace on a bill payable on demand.
+3. **Endorsement** — the holder signs the back of the bill to transfer it to another person (endorser, endorsee).
+4. **Discounting** — the holder gets cash from the bank before maturity at a deduction called discount (interest for the unexpired period).
+5. **Noting** — on dishonour, a notary public records the fact; the fee is **noting charges**.
+6. **Acceptance** — the drawee's signed consent to pay; **Retirement** — payment by the drawee before maturity; **Renewal** — cancelling the old bill and drawing a new one.
+7. A bill is **Bills Receivable** in the drawer's/holder's books (an asset) and **Bills Payable** in the drawee's books (a liability).
+
+**Rules**
+
+- Date of maturity: count the period from the date of drawing (excluding the day of drawing), then add 3 days of grace.
+- Discount = Face value × Rate of discount × Unexpired period.
+
+**Worked example**
+
+A bill for Rs 10,000 is drawn on 1 January 2026 for 3 months. Nominal due date = 1 April 2026; legal date of maturity = 4 April 2026. If the holder discounts it on 1 February at 12% p.a. with 2 months to nominal run, discount = 10,000 × 12/100 × 2/12 = Rs 200 and the bank pays Rs 9,800.
+
+**Common errors**
+
+- Counting days of grace on a bill payable on demand.
+- Treating the same bill as Bills Receivable in both sets of books; it is Bills Receivable for the drawer and Bills Payable for the drawee.
+
+> **🧠 Mnemonic — bill vocabulary**
+> **"Every Day Never Ends: Make Great Returns" (E-D-N-E-M-G-R)**
+> E — Endorsement (transfer)
+> D — Discounting (cash before maturity)
+> N — Noting (record of dishonour)
+> E — Extension/Renewal (new bill)
+> M — Maturity (due date)
+> G — Grace (3 days)
+> R — Retirement (early payment)
+> *Why it sticks:* a story of a bill's life from transfer to early payment.
+
+#### 2.10.3 Accounting treatment of a bill
+
+**Definition.** **Accounting treatment of a bill** records the bill when it is drawn and accepted, and each later event (holding, discounting, endorsing, maturity) through Bills Receivable (drawer/holder) and Bills Payable (drawee) accounts.
+
+**Key facts**
+
+1. The bill is a means of settling a credit transaction, so it replaces the debtor/creditor balance.
+2. Four things can happen to a Bill Receivable: kept till maturity, discounted with a bank, endorsed to a creditor, or sent for collection.
+3. Discount on discounting is an expense (Discount A/c) to the holder.
+
+**Rules (journal entries)**
+
+Drawer (holder) books:
+- On credit sale: Drawee A/c Dr; To Sales A/c.
+- On receiving accepted bill: Bills Receivable A/c Dr; To Drawee A/c.
+- Kept till maturity, paid: Bank A/c Dr; To Bills Receivable A/c.
+- Discounted: Bank A/c Dr; Discount A/c Dr; To Bills Receivable A/c.
+- Endorsed to a creditor: Creditor A/c Dr; To Bills Receivable A/c.
+
+Drawee (acceptor) books:
+- On credit purchase: Purchases A/c Dr; To Drawer A/c.
+- On acceptance: Drawer A/c Dr; To Bills Payable A/c.
+- On payment at maturity: Bills Payable A/c Dr; To Bank A/c.
+
+**Worked example (Rs)**
+
+Ravi sells goods Rs 10,000 to Sunil on 1 Jan; Sunil accepts a 3-month bill; Ravi discounts it on 1 Feb at 12% p.a. (2 months unexpired).
+Ravi: (1) Sunil Dr 10,000 / To Sales 10,000. (2) Bills Receivable Dr 10,000 / To Sunil 10,000. (3) Bank Dr 9,800, Discount Dr 200 / To Bills Receivable 10,000.
+Sunil: (1) Purchases Dr 10,000 / To Ravi 10,000. (2) Ravi Dr 10,000 / To Bills Payable 10,000. (3) On 4 April: Bills Payable Dr 10,000 / To Bank 10,000.
+
+**Common errors**
+
+- Crediting the bank with the discounted amount instead of debiting it.
+- Treating the discount as income; for the holder who discounts, it is an expense.
+- Forgetting that Bills Payable is credited when the drawee accepts.
+
+> **🧠 Mnemonic — bill entries**
+> **"BR In, BR Out"**
+> Bills Receivable is debited when the bill arrives (BR In)
+> Bills Receivable is credited when the bill goes (collected, discounted, endorsed)
+> *Why it sticks:* an asset account follows the debit-in, credit-out rule.
+
+#### 2.10.4 Honour of a bill
+
+**Definition.** **Honour of a bill** means the drawee pays the bill on the date of maturity, so the bill is discharged.
+
+**Key facts**
+
+1. On honour, the drawer/holder receives the money and the drawee's liability ends.
+2. If the bill was kept by the drawer: Bank A/c Dr; To Bills Receivable A/c. If it was discounted, the bank collects from the drawee and the drawer makes no further entry.
+3. In the drawee's books: Bills Payable A/c Dr; To Bank A/c.
+
+**Worked example (Rs)**
+
+Bill of Rs 5,000 accepted by Meena is paid on maturity. Drawer: Bank Dr 5,000 / To Bills Receivable 5,000. Meena: Bills Payable Dr 5,000 / To Bank 5,000.
+
+**Common errors**
+
+- Making a second entry in the drawer's books for a bill already discounted and honoured.
+
+> **🧠 Mnemonic — honour**
+> **"Honour = Happy Ending"**
+> Drawee pays on due date, both Bills accounts are closed, no further action.
+> *Why it sticks:* a bill that ends happily needs no further entries.
+
+#### 2.10.5 Dishonour of a bill
+
+**Definition.** **Dishonour of a bill** occurs when the drawee fails or refuses to pay the bill on the date of maturity. The drawer (or holder) then becomes entitled to recover the amount from the drawee, together with noting charges and interest, if any.
+
+**Key facts**
+
+1. Dishonour cancels the Bills Receivable (drawer) and Bills Payable (drawee), and the old debtor/creditor relationship revives.
+2. **Drawer kept the bill:** Drawee A/c Dr; To Bills Receivable A/c.
+3. **Drawer discounted the bill:** Drawee A/c Dr; To Bank A/c (the bank debits the drawer, who pays it back).
+4. **Bill endorsed to a creditor:** Drawee A/c Dr; To Creditor (endorsee) A/c.
+5. Noting charges paid: add to the amount debited to the drawee (Drawee A/c Dr; To Bank A/c) unless stated that the drawer bears them.
+6. Drawee's books: Bills Payable A/c Dr; Noting charges Dr (if drawee bears them); To Drawer A/c.
+
+**Worked example (Rs)**
+
+Bill Rs 10,000 discounted by Ravi is dishonoured by Sunil; noting charges Rs 100.
+Ravi: Sunil Dr 10,100 / To Bank 10,100.
+Sunil: Bills Payable Dr 10,000, Noting Charges Dr 100 / To Ravi 10,100.
+
+**Common errors**
+
+- Debiting Bills Receivable on dishonour (it should be credited).
+- Ignoring noting charges.
+- Using Bank A/c on dishonour when the drawer had kept the bill himself.
+
+> **🧠 Mnemonic — dishonour entries**
+> **"Dishonour: Drawee Dr, BR or Bank Cr"**
+> Drawee A/c — always debited (debt revives)
+> BR — credited if the bill was kept
+> Bank — credited if the bill was discounted
+> *Why it sticks:* the debtor goes back to being a debtor.
+
+#### 2.10.6 Renewal of a bill
+
+**Definition.** **Renewal of a bill** is the cancellation of an old bill and the drawing and acceptance of a new bill, usually with interest, when the drawee cannot pay on the due date and requests more time.
+
+**Key facts**
+
+1. Old bill is cancelled as if dishonoured; a new bill is drawn for the new period.
+2. The drawee may pay part of the amount in cash, and interest for the extended period is charged.
+3. Drawer's books: (a) Drawee Dr; To Bills Receivable (old bill cancelled). (b) Drawee Dr; To Interest A/c (interest). (c) Cash/Bank Dr; To Drawee (cash paid). (d) Bills Receivable (new) Dr; To Drawee (new bill).
+4. Drawee's books: (a) Bills Payable (old) Dr; To Drawer. (b) Interest Dr; To Drawer. (c) Drawer Dr; To Cash. (d) Drawer Dr; To Bills Payable (new).
+
+**Rules**
+
+- New bill = Old bill + Interest − Cash paid.
+
+**Worked example (Rs)**
+
+Sunil's bill of Rs 10,000 is renewed. He pays Rs 2,000 cash and interest Rs 300; a new 3-month bill is drawn.
+New bill = 10,000 + 300 − 2,000 = Rs 8,300.
+Ravi: Sunil Dr 10,000 / To BR 10,000; Sunil Dr 300 / To Interest 300; Cash Dr 2,000 / To Sunil 2,000; BR Dr 8,300 / To Sunil 8,300.
+Sunil: BP Dr 10,000 / To Ravi 10,000; Interest Dr 300 / To Ravi 300; Ravi Dr 2,000 / To Cash 2,000; Ravi Dr 8,300 / To BP 8,300.
+
+**Common errors**
+
+- Making the new bill for the old amount without adding interest or deducting the cash paid.
+- Treating interest as a gain for the drawee; it is an expense for him.
+
+> **🧠 Mnemonic — new bill**
+> **"Old Plus Interest Minus Cash"**
+> Old bill amount
+> Plus interest
+> Minus cash paid now
+> *Why it sticks:* read it left to right as the formula for the new bill.
+
+#### 2.10.7 Retirement of a bill
+
+**Definition.** **Retirement of a bill** is the payment of an accepted bill by the drawee before its date of maturity. The holder allows a **rebate (discount)** for the unexpired period.
+
+**Key facts**
+
+1. Drawee pays less than the face value; the difference is rebate.
+2. Drawee's books: Bills Payable Dr (face value); To Bank (amount paid); To Discount Received (rebate).
+3. Drawer's books: Bank Dr (amount received); Discount Allowed Dr (rebate); To Bills Receivable (face value).
+4. Rebate = Face value × Rate × Unexpired period.
+
+**Worked example (Rs)**
+
+Bill Rs 6,000 retired 2 months before maturity, rebate 9% p.a.: rebate = 6,000 × 9/100 × 2/12 = Rs 90; cash paid = Rs 5,910.
+Drawee: BP Dr 6,000 / To Bank 5,910, To Discount Received 90.
+Drawer: Bank Dr 5,910, Discount Allowed Dr 90 / To BR 6,000.
+
+**Common errors**
+
+- Using months of the whole bill period instead of the unexpired period.
+- Reversing the discount accounts: the drawee gains (Discount Received), the drawer loses (Discount Allowed).
+
+> **🧠 Mnemonic — retirement discount**
+> **"Retire Early, Receive Rebate"**
+> Drawee retires early and receives the rebate (Discount Received)
+> Drawer allows it (Discount Allowed)
+> *Why it sticks:* the person who pays early is rewarded.
+
+### 2.11 Trial balance and rectification of errors — errors affecting and not affecting trial balance, suspense account
+
+#### 2.11.1 Trial balance — meaning and objectives
+
+**Definition.** A **trial balance** is a statement of the debit and credit balances of all ledger accounts (including cash) on a given date, prepared to check the arithmetical accuracy of the books.
+
+**Key facts**
+
+1. Objectives: verify arithmetical accuracy; basis for final accounts; helps locate errors; summarises ledger balances.
+2. If totals agree, the books are arithmetically accurate (not necessarily error-free).
+3. Prepared at end of period, from ledger balances.
+4. It is a statement, not an account.
+
+**Worked example**
+
+If all debits total Rs 93,000 and credits total Rs 93,000, the trial balance agrees. Agreement does not guarantee that a purchase of Rs 5,000 was not omitted completely.
+
+**Common errors**
+
+- Believing an agreed trial balance proves the books are free of all errors.
+
+> **🧠 Mnemonic — objectives**
+> **"VBL"**
+> V — Verify accuracy
+> B — Base for final accounts
+> L — Locate errors
+> *Why it sticks:* "VBL" – Very Basic Ledger check.
+
+#### 2.11.2 Trial balance — preparation
+
+**Definition.** Preparing the trial balance involves listing each ledger balance in the debit or credit column according to its nature.
+
+**Key facts**
+
+1. Debit balances: assets, expenses, losses, drawings, purchases, sales returns, debtors, opening stock.
+2. Credit balances: capital, liabilities, incomes, sales, purchases returns, creditors, provision/reserve.
+3. Methods: totals method, balances method (commonly used), total-and-balance method.
+4. Opening stock appears in the trial balance; closing stock does not (it is an adjustment, unless purchases have already been adjusted).
+
+**Rules**
+
+- Total of debit column = total of credit column.
+
+**Worked example (Rs)**
+
+| Account | Dr | Cr |
+|---|---|---|
+| Capital | | 30,000 |
+| Cash | 10,000 | |
+| Debtors | 15,000 | |
+| Creditors | | 12,000 |
+| Purchases | 40,000 | |
+| Sales | | 51,000 |
+| Rent | 3,000 | |
+| Furniture | 14,000 | |
+| Salary | 5,000 | |
+| Drawings | 6,000 | |
+| **Total** | **93,000** | **93,000** |
+
+Dr: 10,000 + 15,000 + 40,000 + 3,000 + 14,000 + 5,000 + 6,000 = 93,000. Cr: 30,000 + 12,000 + 51,000 = 93,000 ✓
+
+**Common errors**
+
+- Putting drawings or sales returns on the credit side.
+- Putting closing stock in the trial balance (it appears only as an adjustment).
+
+> **🧠 Mnemonic — debit balances**
+> **"DEAL" (items on the debit side of TB)**
+> D — Drawings
+> E — Expenses
+> A — Assets
+> L — Losses
+> *Why it sticks:* same DEAL as in 2.4; everything else is credit.
+
+#### 2.11.3 Errors — commission, omission, principle and compensating
+
+**Definition.** Errors are mistakes in recording transactions in the books.
+
+**Key facts**
+
+1. **Errors of commission** — wrong amount, wrong posting, wrong totalling, wrong side (e.g. Rs 500 recorded as Rs 50; posted to the wrong person's account).
+2. **Errors of omission** — transaction wholly or partly omitted: **complete omission** (no TB effect) or **partial omission** (TB affected).
+3. **Errors of principle** — a violation of accounting principles, e.g. treating capital expenditure as revenue (furniture debited to purchases).
+4. **Compensating errors** — errors that cancel each other (an overstatement of one account by Rs 100 offset by an understatement of another).
+
+**Worked example**
+
+(a) Sales book total Rs 6,300 posted as Rs 3,600 = commission. (b) Credit sale of Rs 2,000 to X not recorded at all = omission (complete). (c) Furniture Rs 5,000 debited to Purchases = principle. (d) Rent A/c over-added by Rs 100 and Salary A/c under-added by Rs 100 = compensating.
+
+**Common errors**
+
+- Classifying wrong posting to a wrong account as principle error.
+
+> **🧠 Mnemonic — four errors**
+> **"Can Our Parents Care"**
+> C — Commission
+> O — Omission
+> P — Principle
+> C — Compensating
+> *Why it sticks:* a short question you can ask while sorting errors.
+
+#### 2.11.4 Errors affecting and not affecting the trial balance
+
+**Definition.** Errors which cause the trial balance to disagree are **errors affecting the TB** (one-sided); errors which do not change the equality of debit and credit totals are **not affecting the TB** (two-sided).
+
+**Key facts**
+
+1. **Affecting the TB**: omission of posting one side; posting to one side twice; wrong amount on one side; wrong totalling of an account; wrong balancing; wrong carry-forward.
+2. **Not affecting the TB**: complete omission of a transaction; complete omission of posting a journal entry; errors of principle; wrong amount in both accounts; posting to wrong account on the same side; compensating errors.
+3. The difference in the TB is put into the **suspense account**.
+
+**Worked example**
+
+Purchases book total Rs 9,500 posted as Rs 5,900 to Purchases A/c (debit) but credited correctly to suppliers: debit side is short by 3,600, TB is affected. Goods Rs 2,000 sold to Y but entry missed in sales book: both Dr (Y) and Cr (Sales) omitted — TB is not affected.
+
+**Common errors**
+
+- Thinking all omissions affect the trial balance. Complete omission does not.
+
+> **🧠 Mnemonic — TB-neutral errors**
+> **"Complete Omission, Principle, Wrong account, Compensating"**
+> The errors listed do not disturb the TB.
+> *Why it sticks:* these are "two-sided" errors; the TB sees only the totals.
+
+#### 2.11.5 Suspense account
+
+**Definition.** A **suspense account** is a temporary account opened to hold the difference in the trial balance until the errors are found and rectified.
+
+**Key facts**
+
+1. If debit total exceeds credit total, suspense is shown on the credit side (and vice versa).
+2. The account is closed when all errors are located.
+3. If errors are not found by the date of final accounts, the suspense balance is shown in the balance sheet (liability side if credit, asset side if debit) as a temporary item.
+
+**Worked example (Rs)**
+
+TB totals: Dr 1,23,500; Cr 1,23,000. Difference = 500 (credit short) → Suspense A/c Cr 500, making both 1,23,500.
+Errors later found: (a) Purchases Return book total Rs 1,000 not posted (credit omitted); (b) Discount allowed Rs 500 not posted to Discount A/c (debit omitted).
+Entries: (a) Suspense A/c Dr 1,000 / To Purchases Return A/c 1,000. (b) Discount Allowed A/c Dr 500 / To Suspense A/c 500.
+Suspense A/c: Dr 1,000 | Cr 500 (opening) + 500 = 1,000 ✓ closed.
+
+**Common errors**
+
+- Putting the suspense difference on the wrong side.
+
+> **🧠 Mnemonic — suspense side**
+> **"Short Side Gets Suspense"**
+> Whichever side of the TB is short gets the suspense balance.
+> *Why it sticks:* suspense plugs the gap.
+
+#### 2.11.6 Rectification of errors
+
+**Definition.** **Rectification** is correcting errors by passing a correcting entry. **Before the final accounts** the correction uses a suspense account if the TB was affected. **After the final accounts** it uses the Profit and Loss Adjustment A/c where nominal accounts of the previous year are involved.
+
+**Key facts**
+
+1. **Within the same year (before final accounts):** correct the error by journal entry; one-sided errors involve suspense account; two-sided errors involve only the real accounts.
+2. **After final accounts (next year):** errors in nominal accounts affecting profit are corrected through the P&L Adjustment A/c; real/personal accounts are corrected directly.
+3. Steps: (1) find the error; (2) find what was done; (3) find what should have been done; (4) pass the correcting entry.
+
+**Rules**
+
+- Rectification entry = (Correct entry) − (Wrong entry), cancelling the wrong effect and adding the right.
+
+**Worked example (Rs)**
+
+(1) Furniture Rs 5,000 wrongly debited to Purchases A/c.
+ Wrong: Purchases Dr / Cash Cr. Right: Furniture Dr / Cash Cr.
+ Rectify: Furniture A/c Dr 5,000 / To Purchases A/c 5,000.
+(2) Salary Rs 2,000 wrongly debited to Wages A/c (both nominal, same year).
+ Rectify: Salary A/c Dr 2,000 / To Wages A/c 2,000.
+(3) After final accounts, an error that touches profit (e.g. rent paid Rs 1,000 omitted from the books entirely and discovered next year) is rectified as: Profit and Loss Adjustment A/c Dr 1,000 / To Cash A/c 1,000, because last year's profit was overstated; errors between two nominal accounts, as in (2), need no adjustment account.
+(4) Goods Rs 800 returned to X, not recorded (complete omission): X A/c Dr 800 / To Purchases Return A/c 800.
+
+**Common errors**
+
+- Using suspense account for errors that did not affect the TB.
+- Forgetting to bring in Profit and Loss Adjustment A/c when the profit has already been ascertained.
+
+> **🧠 Mnemonic — rectification steps**
+> **"Find, Compare, Cancel, Correct"**
+> Find — what error happened
+> Compare — what was done vs. what should be done
+> Cancel — reverse the wrong effect
+> Correct — record the right effect
+> *Why it sticks:* four verbs in the order you act.
+
+---
+
+## Unit 3 — Financial Statements of Sole Proprietorship
+
+### 3.1 Financial statements — objective and importance
+
+**Definition.** **Financial statements** are the final outputs of the accounting process: the Trading and Profit and Loss Account (income statement) showing performance, and the Balance Sheet showing financial position. **Stakeholders** are all parties interested in these results.
+
+**Key facts**
+
+| Stakeholder | Information required |
+|---|---|
+| Owner | Profit, return on capital, financial position |
+| Manager | Performance for planning and control |
+| Employees | Capacity to pay wages and bonus |
+| Lenders/banks | Solvency, interest cover, security |
+| Suppliers | Liquidity, ability to pay on time |
+| Customers | Stability for continued supply |
+| Investors | Profitability and growth |
+| Government | Taxes, statistics, regulation |
+
+**Worked example**
+
+A bank reading the balance sheet looks at current assets of Rs 3,00,000 and current liabilities of Rs 1,00,000; current ratio = 3,00,000 ÷ 1,00,000 = 3:1, giving comfort for a short-term loan.
+
+**Common errors**
+
+- Saying the balance sheet shows profit for the year (that is in the P&L A/c).
+
+> **🧠 Mnemonic — stakeholders**
+> **"Our Money Entrusts Little Sums, Cautious Investors Govern"**
+> O — Owner
+> M — Manager
+> E — Employees
+> L — Lenders
+> S — Suppliers
+> C — Customers
+> I — Investors
+> G — Government
+> *Why it sticks:* order follows the table above.
+
+### 3.2 Trading and profit-and-loss account — gross profit, operating profit, net profit
+
+#### 3.2.1 Capital and revenue items
+
+**Definition.** **Capital expenditure** is spending that creates an asset or increases its earning capacity, with benefit lasting beyond one year. **Revenue expenditure** is spending whose benefit is used up in the same year (to maintain the earning capacity). **Capital receipts** come from owners, lenders or sale of fixed assets; **revenue receipts** come from normal business operations.
+
+**Key facts**
+
+1. Capital expenditure goes to the balance sheet; revenue expenditure goes to the Trading or P&L Account.
+2. **Deferred revenue expenditure** — revenue in nature but benefit spreads over several years (heavy advertising for a launch); written off over a few years.
+3. Capital receipts: capital introduced, loan, sale of fixed assets. Revenue receipts: sales, interest, commission, rent received.
+
+**Rules**
+
+- Test: does the spending bring a lasting benefit (beyond a year)? Yes — capital. Does it just maintain the business or its asset? Yes — revenue.
+- Repairs for maintaining = revenue; expenditure for improving capacity or putting it into use = capital.
+
+**Worked example**
+
+(a) Bought machinery Rs 50,000: capital. (b) Repairs Rs 2,000: revenue. (c) Second-hand machine bought for Rs 40,000, Rs 3,000 spent on repairs to make it usable and Rs 2,000 on installation: capital expenditure = 40,000 + 3,000 + 2,000 = Rs 45,000. (d) Loan Rs 1,00,000 received: capital receipt. (e) Sale of goods Rs 25,000: revenue receipt.
+
+**Common errors**
+
+- Treating installation or repairs-before-use of a new asset as revenue.
+- Treating sale of a fixed asset as revenue income.
+
+> **🧠 Mnemonic — capital vs. revenue test**
+> **"Long-term = Capital, Day-to-day = Revenue"**
+> Capital — lasting benefit, asset created
+> Revenue — used in the year, upkeep
+> *Why it sticks:* "bought it to keep" or "spent to run".
+
+#### 3.2.2 Trading account and gross profit
+
+**Definition.** The **trading account** is prepared to find the **gross profit or gross loss** of a business from buying and selling of goods during a period.
+
+**Key facts**
+
+1. Debit side: opening stock, purchases (less returns), direct expenses (wages, carriage inwards, freight, fuel and power, factory expenses).
+2. Credit side: sales (less returns), closing stock.
+3. Gross profit = Net sales + Closing stock − (Opening stock + Net purchases + Direct expenses).
+4. If the debit side is larger, the balancing figure is a gross loss.
+
+**Rules**
+
+- Cost of goods sold = Opening stock + Net purchases + Direct expenses − Closing stock.
+- Gross profit = Net sales − Cost of goods sold.
+
+**Worked example (Rs) — Mr. Kumar, year ended 31 March (data used again in 3.4 to 3.6)**
+
+Trial balance extracts: Opening stock 20,000; Purchases 1,80,000; Purchases returns 8,000; Sales 2,80,000; Sales returns 5,000; Wages 12,000; Carriage inwards 3,000. Closing stock 30,000.
+
+Trading Account:
+Dr: Opening stock 20,000; Purchases 1,80,000 less returns 8,000 = 1,72,000; Wages 12,000; Carriage inwards 3,000; Gross profit c/d 98,000. Total = 20,000 + 1,72,000 + 12,000 + 3,000 + 98,000 = 3,05,000.
+Cr: Sales 2,80,000 less returns 5,000 = 2,75,000; Closing stock 30,000. Total = 3,05,000.
+Check: GP = 3,05,000 − 2,07,000 = Rs 98,000.
+
+**Common errors**
+
+- Not deducting returns from purchases and sales.
+- Putting carriage outwards in the trading account (it is an indirect expense — P&L).
+
+> **🧠 Mnemonic — trading account items**
+> **"Opening Purchases Wages Carriage" vs "Sales Closing"**
+> Debit: Opening stock, Purchases, Wages, Carriage inwards (direct costs)
+> Credit: Sales, Closing stock
+> *Why it sticks:* "O-P-W-C" is what you pay to produce; "S-C" is what you get.
+
+#### 3.2.3 Profit and loss account and net profit
+
+**Definition.** The **profit and loss account** shows the **net profit or net loss** for the period by bringing the gross profit together with indirect expenses and other incomes.
+
+**Key facts**
+
+1. Debit side: gross loss b/d (if any), indirect expenses (office and administrative, selling and distribution, financial expenses), losses.
+2. Credit side: gross profit b/d, other incomes (interest, commission, discount received, rent received).
+3. Net profit is transferred to the capital account.
+
+**Rules**
+
+- Net profit = Gross profit + Other incomes − Indirect expenses.
+
+**Worked example (Rs, continued from 3.3)**
+
+Items: Salaries 24,000; Rent 6,000; Bad debts 1,000; Interest received 4,000.
+P&L Dr: Salaries 24,000; Rent 6,000; Bad debts 1,000; Net profit c/d 71,000 = 1,02,000.
+P&L Cr: Gross profit 98,000; Interest received 4,000 = 1,02,000.
+Net profit = 98,000 + 4,000 − 31,000 = Rs 71,000.
+
+**Common errors**
+
+- Drawings and income tax of the proprietor charged to P&L (they go to capital).
+- Entering capital expenditure here.
+
+> **🧠 Mnemonic — direct vs. indirect**
+> **"Direct to Trading, Indirect to P&L"**
+> Direct — wages, carriage in, freight in
+> Indirect — salaries, rent, advertising, carriage out
+> *Why it sticks:* "direct → trading" both start with D and T.
+
+#### 3.2.4 Operating profit
+
+**Definition.** **Operating profit** is the profit from the normal operations of the business, before interest and tax; it excludes non-operating incomes and non-operating expenses. It is often called EBIT (earnings before interest and tax).
+
+**Key facts**
+
+1. Operating profit = Net profit + Non-operating expenses − Non-operating incomes.
+2. Equivalently = Gross profit − Operating expenses (office, selling, depreciation, etc.).
+3. Non-operating incomes: interest and dividend received, profit on sale of fixed assets. Non-operating expenses: interest paid, loss on sale of assets, loss by fire/theft.
+
+**Worked example (Rs, continued from 3.4)**
+
+Net profit = 71,000. Non-operating income = interest received 4,000; non-operating expenses = nil.
+Operating profit = 71,000 + 0 − 4,000 = Rs 67,000.
+Check: GP 98,000 − operating expenses (24,000 + 6,000 + 1,000) 31,000 = 67,000 ✓
+
+**Common errors**
+
+- Adding non-operating income to operating profit.
+- Deducting interest on drawings or interest on capital wrongly.
+
+> **🧠 Mnemonic — operating profit**
+> **"NP + Non-op Exp − Non-op Inc"**
+> Start at net profit; add back the things not from operations; remove the things not from operations.
+> *Why it sticks:* "add back the bad, take out the extra".
+
+### 3.3 Balance sheet — need, grouping and marshalling of assets and liabilities
+
+#### 3.3.1 Balance sheet — need, grouping and marshalling
+
+**Definition.** The **balance sheet** is a statement of assets, liabilities and capital of a business on a given date. **Grouping** is putting similar items together under one head; **marshalling** is arranging them in a definite order: either **order of liquidity** (most liquid first) or **order of permanence** (least liquid first).
+
+**Key facts**
+
+1. Liabilities side: Capital, long-term liabilities, current liabilities.
+2. Assets side: fixed assets, investments, current assets.
+3. Order of permanence: liabilities start with capital, assets start with land and buildings. Order of liquidity: liabilities start with bank overdraft/outstanding expenses, assets start with cash.
+4. Capital account in the balance sheet: Opening capital + Net profit − Drawings (+ additional capital).
+5. The two sides always total the same.
+
+**Rules**
+
+- Closing capital = Opening capital + Additional capital + Net profit − Drawings.
+- Fixed assets: Land, buildings, machinery, furniture (shown at book value). Current assets: cash, bank, debtors, stock, prepaid expenses, accrued income.
+
+**Worked example (Rs, continued from 3.3–3.5; Kumar's balance sheet as on 31 March, order of liquidity)**
+
+Closing capital = 1,00,000 + 71,000 − 15,000 = Rs 1,56,000.
+Liabilities: Creditors 54,000; Capital 1,56,000 → Total 2,10,000.
+Assets: Cash 7,000; Bank 13,000; Debtors 50,000; Closing stock 30,000; Furniture 30,000; Machinery 80,000 → Total 2,10,000 ✓ (7,000 + 13,000 + 50,000 + 30,000 + 30,000 + 80,000).
+
+**Common errors**
+
+- Showing closing stock in the trial balance and also in the Trading A/c — it appears only in the Trading A/c and balance sheet.
+- Showing drawings on the assets side.
+
+> **🧠 Mnemonic — order of liquidity (assets)**
+> **"Cash Bank Debtors Stock, Then Fixed"**
+> C — Cash
+> B — Bank
+> D — Debtors (and bills)
+> S — Stock
+> F — Fixed assets
+> *Why it sticks:* "Can Banks Dodge Sticky Fines" — most liquid first.
+
+#### 3.3.2 Opening entry
+
+**Definition.** The **opening entry** is the journal entry made at the start of a new accounting year (or when books are first opened) to bring forward the balances of assets, liabilities and capital from the previous period.
+
+**Key facts**
+
+1. All assets are debited; all liabilities and capital are credited.
+2. Capital is the balancing figure: Capital = Total assets − Total liabilities.
+3. It is a compound entry in the journal proper, with narration "Being balances brought forward".
+4. Ledger accounts are then posted from it.
+
+**Worked example (Rs)**
+
+Assets: Cash 10,000; Stock 20,000; Debtors 15,000; Furniture 25,000 = 70,000. Liabilities: Creditors 12,000.
+Capital = 70,000 − 12,000 = 58,000.
+Cash A/c Dr 10,000; Stock A/c Dr 20,000; Debtors A/c Dr 15,000; Furniture A/c Dr 25,000 / To Creditors A/c 12,000 / To Capital A/c 58,000 (Being opening balances brought forward). Debits 70,000 = credits 12,000 + 58,000 = 70,000.
+
+**Common errors**
+
+- Debiting capital by mistake or forgetting that capital is a credit figure.
+
+> **🧠 Mnemonic — opening entry**
+> **"A-Dr, L-Cr, C-plug"**
+> A — Assets Dr
+> L — Liabilities Cr
+> C — Capital: Cr, the balancing figure
+> *Why it sticks:* it is the accounting equation turned into an entry.
+
+### 3.4 Adjustments — closing stock, outstanding and prepaid expenses, accrued and advance income, depreciation, bad debts, provision for doubtful debts, provision for discount on debtors, managers' commission, abnormal loss, goods taken for personal use, goods distributed as free samples
+
+#### 3.4.1 Closing stock
+
+**Definition.** **Closing stock** is the value of unsold goods at the end of the period, valued at the **lower of cost and net realisable value**.
+
+**Key facts**
+
+1. Adjustment entry: Closing Stock A/c Dr / To Trading A/c.
+2. Appears twice: credit side of the Trading A/c, and asset side of the balance sheet.
+3. If closing stock is given in the trial balance (purchases already adjusted), it appears only in the balance sheet.
+4. Next year's opening stock = this year's closing stock.
+
+**Rules**
+
+- COGS = Opening stock + Net purchases + Direct expenses − Closing stock.
+
+**Worked example (Rs)**
+
+Opening stock 20,000; purchases 1,00,000; sales 1,40,000; closing stock 25,000.
+COGS = 20,000 + 1,00,000 − 25,000 = 95,000. Gross profit = 1,40,000 − 95,000 = Rs 45,000.
+(With closing stock omitted, gross profit would wrongly be 20,000.)
+
+**Common errors**
+
+- Valuing at market selling price instead of lower of cost and NRV.
+
+> **🧠 Mnemonic — stock valuation**
+> **"Lower of Cost and NRV"**
+> L — Lower of
+> C — Cost
+> N — NRV (net realisable value)
+> *Why it sticks:* never overstate profit — be careful (prudence).
+
+#### 3.4.2 Outstanding and prepaid expenses
+
+**Definition.** **Outstanding expenses** are expenses incurred but not yet paid; **prepaid expenses** are expenses paid in advance for a future period.
+
+**Key facts**
+
+1. Outstanding: add to the expense in P&L/Trading; show as a current liability in the balance sheet.
+2. Prepaid: deduct from the expense; show as a current asset.
+3. Entry (outstanding): Expense A/c Dr / To Outstanding Expense A/c. Entry (prepaid): Prepaid Expense A/c Dr / To Expense A/c.
+
+**Rules**
+
+- Expense for the year = Amount paid + Outstanding − Prepaid (the amounts of previous year's outstanding and prepaid also adjust).
+
+**Worked example (Rs)**
+
+Salaries paid 20,000; outstanding 2,000. Rent paid 11,000, of which 1,000 relates to next year.
+Salary expense = 20,000 + 2,000 = 22,000 (liability 2,000).
+Rent expense = 11,000 − 1,000 = 10,000 (asset 1,000).
+
+**Common errors**
+
+- Adding a prepaid expense instead of deducting it.
+- Showing outstanding expense as an asset.
+
+> **🧠 Mnemonic — outstanding vs. prepaid**
+> **"Out = Add + Liability; Pre = Deduct + Asset"**
+> Outstanding — add to expense, liability
+> Prepaid — deduct from expense, asset
+> *Why it sticks:* "Out" adds the extra; "Pre" removes the advance.
+
+#### 3.4.3 Accrued and advance (unearned) income
+
+**Definition.** **Accrued income** is income earned but not yet received; **unearned (income received in advance)** is income received but not yet earned.
+
+**Key facts**
+
+1. Accrued: add to income; show as a current asset.
+2. Unearned: deduct from income; show as a current liability.
+3. Entry (accrued): Accrued Income A/c Dr / To Income A/c. Entry (unearned): Income A/c Dr / To Unearned Income A/c.
+
+**Rules**
+
+- Income for the year = Received + Accrued − Unearned.
+
+**Worked example (Rs)**
+
+Commission received 8,000; commission accrued 1,500; commission received in advance 1,000.
+Income = 8,000 + 1,500 − 1,000 = Rs 8,500.
+Balance sheet: accrued commission 1,500 (asset); unearned commission 1,000 (liability).
+
+**Common errors**
+
+- Treating unearned income as an asset.
+
+> **🧠 Mnemonic — income adjustments**
+> **"Accrued Adds, Advance Subtracts"**
+> Accrued — add, asset
+> Advance (unearned) — subtract, liability
+> *Why it sticks:* mirror of expenses.
+
+#### 3.4.4 Depreciation
+
+**Definition.** Depreciation is charged at the year-end as an adjustment; it is debited to P&L and deducted from the asset in the balance sheet.
+
+**Key facts**
+
+1. Entry: Depreciation A/c Dr / To Asset A/c (or Provision for Depreciation).
+2. Appears twice: debit of P&L A/c, and deduction from the asset in the balance sheet.
+3. Pro rata for assets bought during the year.
+4. Given in the trial balance? Then it appears only in the P&L.
+
+**Rules**
+
+- Depreciation (SLM or WDV) as in 2.21–2.22.
+
+**Worked example (Rs)**
+
+Machinery balance 80,000 (including an addition of 20,000 made on 1 Oct); depreciation 10% p.a.; furniture 30,000 at 10%. Year ends 31 Mar.
+Machinery: old 60,000 × 10% = 6,000; addition 20,000 × 10% × 6/12 = 1,000; total 7,000.
+Furniture: 30,000 × 10% = 3,000.
+Total depreciation = 7,000 + 3,000 = Rs 10,000. Machinery at 73,000; furniture at 27,000.
+
+**Common errors**
+
+- Charging depreciation on the full amount of an addition made mid-year.
+- Forgetting to reduce the asset in the balance sheet.
+
+> **🧠 Mnemonic — depreciation appears twice**
+> **"Dr P&L, Cr Asset"**
+> P&L — expense side
+> Asset — reduced in balance sheet
+> *Why it sticks:* the double-aspect rule in action.
+
+#### 3.4.5 Bad debts
+
+**Definition.** A **bad debt** is a debt that has become irrecoverable from a debtor; it is a loss to the business.
+
+**Key facts**
+
+1. Entry: Bad Debts A/c Dr / To Debtors A/c.
+2. Appears twice: debit side of P&L; deduction from debtors in the balance sheet.
+3. **Bad debts recovered** (written off earlier) are shown as income on the credit side of the P&L.
+4. Bad debts already written off in the trial balance are only shown in P&L; **further bad debts** (given as adjustment) go to both places.
+
+**Worked example (Rs)**
+
+Debtors 50,000; bad debts in trial balance 1,000; further bad debts 2,000; bad debts recovered 400.
+P&L Dr: bad debts 1,000 + 2,000 = 3,000; P&L Cr: bad debts recovered 400. Net charge = 2,600.
+Balance sheet: debtors 50,000 − 2,000 = Rs 48,000.
+
+**Common errors**
+
+- Deducting only the further bad debts from P&L and not from debtors.
+- Deducting the recovery from debtors.
+
+> **🧠 Mnemonic — bad debts**
+> **"Further goes Two Places"**
+> Further bad debts — P&L debit and debtors deduction
+> *Why it sticks:* adjustments given outside the trial balance always show up twice.
+
+#### 3.4.6 Provision for doubtful debts
+
+**Definition.** A **provision for doubtful debts (PDD)** is an amount set aside out of profit to cover probable bad debts, estimated as a percentage of debtors.
+
+**Key facts**
+
+1. Charged on **good debtors after deducting further bad debts**.
+2. Entry: P&L A/c Dr / To Provision for Doubtful Debts A/c.
+3. Only the **increase** (or decrease) over the old provision is charged (or credited) to P&L.
+4. Balance sheet: debtors less provision (or the provision as a liability).
+
+**Rules**
+
+- New provision = Rate % × (Debtors − Further bad debts).
+- Charge to P&L = Bad debts + New provision − Old provision.
+
+**Worked example (Rs)**
+
+Debtors 52,000; further bad debts 2,000; provision 5%; old provision 1,500.
+Debtors after bad debts = 52,000 − 2,000 = 50,000.
+New provision = 5% × 50,000 = 2,500. Increase = 2,500 − 1,500 = 1,000.
+P&L Dr: further bad debts 2,000 + increase 1,000 = 3,000.
+Balance sheet: Debtors 50,000 less provision 2,500 = Rs 47,500.
+If the new provision were 1,000 instead, the decrease (1,500 − 1,000 = 500) is credited to P&L.
+
+**Common errors**
+
+- Charging the full new provision without deducting the old one.
+- Applying the provision to debtors before deducting further bad debts.
+
+> **🧠 Mnemonic — PDD calculation order**
+> **"Bad first, Provision next"**
+> Step 1 — deduct further bad debts
+> Step 2 — apply % for provision
+> Step 3 — adjust with the old provision
+> *Why it sticks:* a three-step queue.
+
+#### 3.4.7 Provision for discount on debtors
+
+**Definition.** A **provision for discount on debtors (PDD-discount)** is an amount set aside out of profit for cash discount likely to be allowed to debtors who pay promptly.
+
+**Key facts**
+
+1. Computed after deducting bad debts **and** provision for doubtful debts from debtors (on good debtors).
+2. Entry: P&L A/c Dr / To Provision for Discount on Debtors.
+3. Only the increase over old provision is charged.
+4. Balance sheet: deducted from debtors after the provision for doubtful debts.
+
+**Rules**
+
+- Provision = Rate % × (Debtors − Bad debts − PDD).
+
+**Worked example (Rs)**
+
+Debtors 50,000 (after further bad debts); PDD 2,500; discount 2%; old provision for discount 700.
+Base = 50,000 − 2,500 = 47,500. Provision = 2% × 47,500 = 950. Charge = 950 − 700 = Rs 250.
+Balance sheet: Debtors 50,000 − PDD 2,500 − provision for discount 950 = Rs 46,550.
+
+**Common errors**
+
+- Applying the discount rate before deducting PDD.
+
+> **🧠 Mnemonic — order of deductions from debtors**
+> **"Bad, Doubtful, Discount — B-D-D"**
+> B — Bad debts first
+> D — Doubtful provision next
+> D — Discount provision last
+> *Why it sticks:* alphabetical alliteration: B, D, D.
+
+#### 3.4.8 Manager's commission
+
+**Definition.** **Manager's commission** is a percentage of profit paid to the manager as remuneration; it is an expense of the business and appears in the P&L A/c and (if unpaid) as outstanding.
+
+**Key facts**
+
+1. Entry: Manager's Commission A/c Dr / To Outstanding Commission A/c.
+2. Two bases: (a) commission on net profit **before** charging such commission; (b) commission on net profit **after** charging such commission.
+
+**Rules**
+
+- (a) Commission = Rate % × Profit before commission.
+- (b) Commission = Profit before commission × Rate ÷ (100 + Rate).
+
+**Worked example (Rs)**
+
+Net profit before commission 1,10,000; manager's commission 10%.
+(a) Commission = 10% × 1,10,000 = Rs 11,000. Net profit = 99,000.
+(b) Commission = 1,10,000 × 10 ÷ 110 = Rs 10,000. Net profit after = 1,00,000.
+Check: 10% of 1,00,000 = 10,000 ✓
+
+**Common errors**
+
+- Using 10% of the net profit when "after charging" is specified.
+
+> **🧠 Mnemonic — commission after charging**
+> **"Rate over Hundred plus Rate"**
+> R ÷ (100 + R)
+> *Why it sticks:* the commission is a part of the bigger base, which is profit + commission.
+
+#### 3.4.9 Abnormal loss
+
+**Definition.** **Abnormal loss** is a loss of goods due to an unusual cause such as fire, flood, theft or accident, which is not part of the normal course of business.
+
+**Key facts**
+
+1. Abnormal loss is shown at the **cost** of goods lost, not selling price.
+2. It is not a part of the cost of goods sold, so it is deducted from purchases or credited in the Trading Account.
+3. Entry: Abnormal Loss A/c Dr; To Purchases A/c (or Trading A/c). If insured: Insurance Claim A/c Dr; To Abnormal Loss A/c.
+4. The loss not recoverable (cost minus claim) is debited to the Profit and Loss Account; the claim admitted is a current asset in the balance sheet until received.
+
+**Worked example (Rs)**
+
+Goods of cost Rs 20,000 are destroyed by fire; the insurance company admits Rs 15,000.
+Entries: Abnormal Loss Dr 20,000 / To Purchases 20,000. Insurance Claim Dr 15,000 / To Abnormal Loss 15,000.
+Net loss to P&L A/c = 20,000 − 15,000 = Rs 5,000. Balance sheet: Insurance claim receivable Rs 15,000 (asset).
+
+**Common errors**
+
+- Charging the loss to the Trading Account as part of cost of goods sold, which understates gross profit.
+- Valuing the loss at selling price.
+
+> **🧠 Mnemonic — treatment of abnormal loss**
+> **"Cost out of Trading, Net into P&L"**
+> Cost of goods lost — taken out of purchases (Trading A/c credit)
+> Net loss after insurance claim — debit of the P&L account
+> Claim receivable — asset in the balance sheet
+> *Why it sticks:* the loss moves from the trading stage to the profit stage.
+
+#### 3.4.10 Goods taken for personal use (with comprehensive example)
+
+**Definition.** **Goods taken for personal use** are goods withdrawn from stock by the proprietor; they are drawings, not an expense.
+
+**Key facts**
+
+1. Entry: Drawings A/c Dr / To Purchases A/c (at cost price).
+2. Trading A/c: purchases are reduced by the goods drawn.
+3. Balance sheet: the amount reduces capital (as drawings).
+4. If goods are given as free samples or used for charity, it is a business expense (advertising), not drawings.
+
+**Worked example (Rs)**
+
+Proprietor took goods of cost 3,000. Purchases 1,80,000 − returns 8,000 − 3,000 = Rs 1,69,000. Capital reduced by Rs 3,000.
+
+**Comprehensive example (all adjustments applied to Kumar's data in 3.3–3.6, Rs)**
+
+Additional information: closing stock 30,000; salaries outstanding 2,000; rent prepaid 500; interest accrued 1,000; depreciation furniture and machinery 10% each on balances; further bad debts 2,000; provision for doubtful debts 5%; provision for discount 2%; goods taken for personal use 3,000. Trial balance debtors 50,000; bad debts 1,000.
+
+Trading Account: Dr — Opening stock 20,000; Purchases 1,80,000 − returns 8,000 − drawings 3,000 = 1,69,000; Wages 12,000; Carriage inwards 3,000; Gross profit 1,01,000 → total 3,05,000. Cr — Net sales 2,75,000; Closing stock 30,000 = 3,05,000.
+Profit and Loss Account: Dr — Salaries 24,000 + 2,000 = 26,000; Rent 6,000 − 500 = 5,500; Bad debts 1,000 + 2,000 = 3,000; PDD 5% × 48,000 = 2,400; Provision for discount 2% × 45,600 = 912; Depreciation 3,000 + 8,000 = 11,000; total expenses = 26,000 + 5,500 + 3,000 + 2,400 + 912 + 11,000 = 48,812; Net profit 57,188 → total 1,06,000. Cr — Gross profit 1,01,000; Interest 4,000 + 1,000 = 5,000 = 1,06,000.
+Balance sheet:
+Liabilities: Capital 1,00,000 + 57,188 − 15,000 − 3,000 = 1,39,188; Creditors 54,000; Outstanding salaries 2,000 → total 1,95,188.
+Assets: Cash 7,000; Bank 13,000; Debtors 48,000 − 2,400 − 912 = 44,688; Closing stock 30,000; Prepaid rent 500; Accrued interest 1,000; Furniture 30,000 − 3,000 = 27,000; Machinery 80,000 − 8,000 = 72,000 → total 7,000 + 13,000 + 44,688 + 30,000 + 500 + 1,000 + 27,000 + 72,000 = 1,95,188 ✓
+
+**Common errors**
+
+- Debiting goods taken to the P&L A/c as an expense.
+- Valuing the drawings at selling price instead of cost.
+
+> **🧠 Mnemonic — every adjustment appears twice**
+> **"Two Places, Two Faces"**
+> Place 1 — Trading or P&L A/c
+> Place 2 — balance sheet
+> *Why it sticks:* a new adjustment is the double entry in the final accounts.
+
+#### 3.4.11 Goods distributed as free samples
+
+**Definition.** **Goods distributed as free samples** are goods given free to customers or prospects for promotion. They are an **advertisement expense**, not drawings and not part of cost of goods sold.
+
+**Key facts**
+
+1. Entry: Advertisement (Free Samples) A/c Dr; To Purchases A/c, at cost.
+2. Trading A/c: purchases are reduced by the cost of samples; P&L A/c: advertisement expense is debited.
+3. Overall gross profit rises by the same amount that net profit falls, so net profit is unaffected by the entry itself.
+4. Contrast: goods taken by the owner = Drawings; free samples = business expense.
+
+**Worked example (Rs)**
+
+Purchases Rs 1,50,000; free samples (cost) Rs 4,000. Trading A/c shows purchases 1,46,000; P&L A/c shows advertisement 4,000.
+
+**Common errors**
+
+- Treating free samples as drawings (reducing capital).
+- Valuing at selling price instead of cost.
+
+> **🧠 Mnemonic — free samples vs personal use**
+> **"Owner takes = Drawings; Customer gets = Advertising"**
+> Owner takes goods — Drawings, reduces capital
+> Customer gets goods free — Advertising expense, in P&L A/c
+> *Why it sticks:* ask who receives the goods.
+
+### 3.5 Incomplete records — features, limitations, ascertainment of profit/loss by statement of affairs
+
+#### 3.5.1 Features of incomplete records
+
+**Definition.** **Incomplete records (single entry system)** are books where double entry is not followed; usually only cash and personal accounts are kept, with real and nominal accounts missing.
+
+**Key facts**
+
+1. Used by small traders, professionals and shopkeepers.
+2. Mostly cash book and personal accounts of debtors and creditors are maintained.
+3. No uniform system; records vary from firm to firm.
+4. No trial balance can be prepared; profit is estimated by the Statement of Affairs method.
+5. Not accepted by tax authorities in full, as books are unreliable.
+
+**Worked example**
+
+A grocer keeps only a cash book and a notebook of customers' dues. He cannot prepare a trial balance or a trading account; at year end he lists assets and liabilities to compare capital.
+
+**Common errors**
+
+- Saying incomplete records means "no records at all".
+
+> **🧠 Mnemonic — features of incomplete records**
+> **"Cash and People Only"**
+> Cash — cash book kept
+> People — debtors and creditors accounts kept
+> Only — no real or nominal accounts
+> *Why it sticks:* one line for what is, and what is not.
+
+#### 3.5.2 Reasons and limitations of single entry
+
+**Definition.** Single entry arises because of the owner's convenience or lack of knowledge; its limitations are those of incomplete information.
+
+**Key facts**
+
+1. Reasons: small size, lack of accounting knowledge, cost saving, convenience, no legal requirement for sole traders to keep full books.
+2. Limitations: no trial balance, no check on arithmetical accuracy; profit only an estimate; no trading or P&L account details; difficult to detect fraud; not acceptable to tax authorities, banks; assets and liabilities not fully recorded; inter-period comparison difficult.
+
+**Worked example**
+
+A small trader cannot prove whether his profit of Rs 26,000 (estimated) is right, as there is no trial balance. A double-entry book can be agreed through a trial balance.
+
+**Common errors**
+
+- Calling single entry "illegal"; it is allowed for sole proprietors but has limitations.
+
+> **🧠 Mnemonic — limitations**
+> **"No Trial, No Truth"**
+> No trial balance
+> No true profit, only an estimate
+> *Why it sticks:* a punchy two-liner.
+
+#### 3.5.3 Statement of affairs method
+
+**Definition.** The **statement of affairs method (net worth method)** finds profit or loss by comparing the capital at the beginning and end of the year, adjusted for drawings and additional capital. A **statement of affairs** is a list of assets and liabilities on a date, prepared like a balance sheet; the conversion method is excluded from the syllabus.
+
+**Key facts**
+
+1. Opening capital = Opening assets − Opening liabilities.
+2. Closing capital = Closing assets − Closing liabilities.
+3. The statement is an estimate prepared from memory/records, not from a trial balance.
+4. Statement of Profit or Loss: Closing capital − Opening capital = change in capital, then adjust.
+
+**Rules**
+
+- Profit = Closing capital + Drawings − Additional capital − Opening capital.
+- Loss: the value is negative.
+- Adjustments: depreciation on closing assets, bad debts and provisions, interest on capital or drawings as required.
+
+**Worked example (Rs)**
+
+Opening: Cash 5,000; Stock 30,000; Debtors 20,000; Furniture 25,000 = 80,000; Creditors 15,000. Opening capital = 80,000 − 15,000 = 65,000.
+Closing: Cash 8,000; Stock 35,000; Debtors 25,000; Furniture 25,000 less depreciation 2,500 = 22,500 → total 8,000 + 35,000 + 25,000 + 22,500 = 90,500; Creditors 12,000. Closing capital = 90,500 − 12,000 = 78,500.
+Drawings during the year 18,000; fresh capital introduced 5,000.
+
+Statement of Profit or Loss: Closing capital 78,500; add drawings 18,000 = 96,500; less opening capital 65,000 → 31,500; less additional capital 5,000 → profit = Rs 26,500.
+
+**Common errors**
+
+- Forgetting to deduct additional capital (it is not profit).
+- Forgetting to add back drawings.
+- Using the wrong sign for the opening capital.
+
+> **🧠 Mnemonic — profit by capital comparison**
+> **"Close, Draw, Add, Open — C-D-A-O"**
+> C — Closing capital
+> D — plus Drawings
+> A — minus Additional capital
+> O — minus Opening capital
+> *Why it sticks:* "CDAO" — say it as "see-dao".
+
+---
+
+## Part B — Project Work (20 marks)
+
+### B.1 Project work — collection of source documents, vouchers file, accounting cycle
+
+**What the syllabus says.** Project work carries **20 marks** (Part B) alongside 80 marks of theory. CBSE prescribes a collection of source documents, preparation of a vouchers file and the completion of an accounting cycle, or a comprehensive problem-based project.
+
+> ⚠️ Unverified — the internal split of the 20 project marks for Accountancy 2026-27. CBSE has varied the breakdown across sessions; the parent syllabus asserts no split, and none is asserted here. Confirm against the official 2026-27 Accountancy curriculum PDF. In general terms, marks are divided among the project file, the viva and the presentation, but the exact numbers must be checked.
+
+**Key facts**
+
+1. Option A: collect source documents (invoice, cash memo, cheque, pay-in-slip, debit/credit notes), prepare vouchers, and complete the accounting cycle: journal, ledger, cash book, trial balance, and (where required) final accounts.
+2. Option B: a comprehensive problem-based project on the same content.
+3. The project is done under the teacher's guidance, in a file, with a viva and presentation at the end; keep dated, serially numbered source documents.
+
+**Worked checklist**
+
+1. Collect 15-20 genuine or sample source documents. 2. Sort them and prepare vouchers (debit, credit, transfer). 3. Journalise, post to the ledger, balance, take a trial balance. 4. Prepare Trading, P&L and balance sheet if the option requires. 5. Prepare for viva: be able to explain every entry.
+
+**Common errors**
+
+- Submitting documents with no link to the entries made.
+- Forgetting to be able to explain each voucher in the viva.
+
+> **🧠 Mnemonic — project steps**
+> **"Collect, Voucher, Record, Balance, Report"**
+> C — Collect source documents
+> V — Prepare vouchers
+> R — Record in journal and ledger
+> B — Balance and trial balance
+> R — Report (final accounts, viva, presentation)
+> *Why it sticks:* the order is the order of the accounting cycle.
+
+---
+
+## § Mnemonics Master List
+
+| # | Encodes | Trigger | Expansion |
+|---|---|---|---|
+| 1 | stages of accounting | "I Really Can't Slice Any Interesting Cake" | I — Identify; R — Record; C — Classify; S — Summarise; A — Analyse; I — Interpret; C — Communicate |
+| 2 | objectives of accounting | "Records Profit, Position, Provide, Prove" | Records — systematic records; Profit — ascertain profit or loss; Position — ascertain financial position; Provide — provide information; Prove — legal and tax compliance |
+| 3 | internal users (OME) | "OME" | O — Owners; M — Management; E — Employees |
+| 4 | qualitative characteristics | "RRUC — Really Right, Useful, Clear" | R — Reliability; R — Relevance; U — Understandability; C — Comparability |
+| 5 | accounting as an information system | "IPO" | I — Input (transactions); P — Process (record, classify, summarise); O — Output (financial statements) |
+| 6 | the two discounts | "Trade is Tossed, Cash is Counted" | Trade discount — not entered in the books (deducted on the invoice); Cash discount — entered in the books (discount allowed or received) |
+| 7 | fundamental assumptions | "GCA" | G — Going concern; C — Consistency; A — Accrual |
+| 8 | nine accounting principles | "Every Merchant Pays For Many Precious Clay Mugs Daily" | E — Entity; M — Money measurement; P — Period; F — Full disclosure; M — Materiality; P — Prudence; C — Cost; M — Matching; D — Dual aspect |
+| 9 | three bases | "CAH — Cash, Accrual, Hybrid" | C — Cash: when money moves; A — Accrual: when the right or duty arises; H — Hybrid: some of each |
+| 10 | why standards | "U-C-R" | U — Uniformity; C — Comparability; R — Reliability |
+| 11 | GST components | "Centre State Integrated Union" | CGST — Central; SGST — State; IGST — Integrated (inter-State); UTGST — Union Territory |
+| 12 | who sends the note | "Debit = Buyer sends back, Credit = Credit given by seller" | Debit note — Buyer returns goods, debits seller; Credit note — Seller accepts, credits buyer |
+| 13 | voucher types | "DCT" | D — Debit voucher (cash out); C — Credit voucher (cash in); T — Transfer voucher (no cash) |
+| 14 | accounting equation | "ALC — A Little Capital" | A — Assets; L — Liabilities; C — Capital |
+| 15 | debit and credit items | "DEAL — CLIP" | D — Drawings (Dr); E — Expenses (Dr); A — Assets (Dr); L — Losses (Dr); C — Capital (Cr); L — Liabilities (Cr); I — Income (Cr); P — Profits/gains (Cr) |
+| 16 | steps of a journal entry | "Identify, Classify, Rule, Write" | Identify — the two accounts affected; Classify — real, personal or nominal (or asset/liability/etc.); Rule — apply the debit/credit rule; Write — enter with narration |
+| 17 | ledger "To" and "By" | "Debit To, Credit By — D-T, C-B" | D-T — Debit side takes "To"; C-B — Credit side takes "By" |
+| 18 | cash book sides | "Cash In on the Left, Cash Out on the Right" | Receipts — debit (left); Payments — credit (right) |
+| 19 | contra rule | "Cash Contra Cash — Both in the Book" | If both cash and bank are in the same entry, it is contra (C), no ledger posting. |
+| 20 | imprest system | "Fixed Float, Fill It Up" | Fixed — a fixed amount given; Float — kept with petty cashier; Fill it up — only the amount spent is reimbursed |
+| 21 | purchases book contents | "Credit + Goods + For Resale" | Credit — only credit purchases; Goods — only goods; For resale — not assets for use |
+| 22 | returns outward | "Out the door, Dr to supplier" | Returns outward — goods go out of the shop; Supplier A/c — debited |
+| 23 | sales book | "Customer Debited, Sales Credited" | Customer — Dr; Sales — Cr |
+| 24 | returns inward | "In comes the goods, Cr to customer" | Returns inward — goods come back; Customer A/c — credited |
+| 25 | journal proper entries | "O-C-A-R-D-S" | O — Opening entries; C — Closing entries; A — Adjusting entries; R — Rectification entries; D — Drawings/depreciation, bad Debts; S — Credit purchase or Sale of assets |
+| 26 | why reconcile | "C-E-F-B" | C — Correct balance; E — Errors found; F — Fraud prevented; B — Bank charges known |
+| 27 | causes of difference | "Issued, Deposited, Direct, Dishonour, Debit-errors" | I — Issued but not presented; D — Deposited but not collected; D — Direct credits/debits by bank; D — Dishonoured cheques; E — Errors |
+| 28 | direction of adjustment (from cash-book Dr balance) | "Issued Add, Deposited Deduct" | Issued-not-presented — Add; Deposited-not-collected — Deduct |
+| 29 | reconciling an overdraft | "Overdraft? Flip Everything" | Start with the cash-book overdraft (Cr): all "add" become "deduct" and all "deduct" become "add". |
+| 30 | causes of depreciation | "Wear Old Time Accident Exhaust Fall" | Wear — wear and tear; Old — obsolescence; Time — passage of time; Accident; Exhaust — exhaustion; Fall — fall in market value |
+| 31 | factors | "Cost, Scrap, Life, Method" | C — Cost; S — Scrap value; L — Life; M — Method |
+| 32 | SLM formula | "Cost minus Scrap over Years" | (C − S) ÷ N |
+| 33 | WDV | "Diminishing Balance, Diminishing Charge" | The base shrinks every year, so the charge shrinks. |
+| 34 | SLM vs. WDV | "SLM Same, WDV Weaker" | SLM — same charge every year; WDV — weaker (lower) each year |
+| 35 | two methods | "Direct Hit or Hide-and-Seek" | Direct hit — charge to asset account (asset reduced directly); Hide-and-seek — provision account holds the reduction; asset at cost |
+| 36 | profit or loss on sale | "Sell Above Book, Bag a Gain" | Price > book value — gain; Price < book value — loss |
+| 37 | additions | "Old Full, New Part" | Old asset — full year's depreciation; New part — only for months used |
+| 38 | provision vs. reserve | "Provision Pays, Reserve Remains" | Provision — charge for a known/likely liability; Reserve — retained profit for future |
+| 39 | difference | "Charge vs. Appropriation" | Provision = charge (before profit); Reserve = appropriation (after profit) |
+| 40 | reserve types | "Really Clever Girls Study Smart" | R — Revenue; C — Capital; G — General; S — Specific; S — Secret |
+| 41 | parties of a bill | "Drawer Draws, Drawee Pays, Payee Receives" | Drawer — creditor who makes (draws) the bill; Drawee — debtor who accepts and pays; Payee — person who receives the money |
+| 42 | bill vocabulary | "Every Day Never Ends: Make Great Returns" (E-D-N-E-M-G-R) | E — Endorsement (transfer); D — Discounting (cash before maturity); N — Noting (record of dishonour); E — Extension/Renewal (new bill); M — Maturity (due date); G — Grace (3 days); R — Retirement (early payment) |
+| 43 | bill entries | "BR In, BR Out" | Bills Receivable is debited when the bill arrives (BR In); Bills Receivable is credited when the bill goes (collected, discounted, endorsed) |
+| 44 | honour | "Honour = Happy Ending" | Drawee pays on due date, both Bills accounts are closed, no further action. |
+| 45 | dishonour entries | "Dishonour: Drawee Dr, BR or Bank Cr" | Drawee A/c — always debited (debt revives); BR — credited if the bill was kept; Bank — credited if the bill was discounted |
+| 46 | new bill | "Old Plus Interest Minus Cash" | Old bill amount; Plus interest; Minus cash paid now |
+| 47 | retirement discount | "Retire Early, Receive Rebate" | Drawee retires early and receives the rebate (Discount Received); Drawer allows it (Discount Allowed) |
+| 48 | objectives | "VBL" | V — Verify accuracy; B — Base for final accounts; L — Locate errors |
+| 49 | debit balances | "DEAL" (items on the debit side of TB) | D — Drawings; E — Expenses; A — Assets; L — Losses |
+| 50 | four errors | "Can Our Parents Care" | C — Commission; O — Omission; P — Principle; C — Compensating |
+| 51 | TB-neutral errors | "Complete Omission, Principle, Wrong account, Compensating" | The errors listed do not disturb the TB. |
+| 52 | suspense side | "Short Side Gets Suspense" | Whichever side of the TB is short gets the suspense balance. |
+| 53 | rectification steps | "Find, Compare, Cancel, Correct" | Find — what error happened; Compare — what was done vs. what should be done; Cancel — reverse the wrong effect; Correct — record the right effect |
+| 54 | stakeholders | "Our Money Entrusts Little Sums, Cautious Investors Govern" | O — Owner; M — Manager; E — Employees; L — Lenders; S — Suppliers; C — Customers; I — Investors; G — Government |
+| 55 | capital vs. revenue test | "Long-term = Capital, Day-to-day = Revenue" | Capital — lasting benefit, asset created; Revenue — used in the year, upkeep |
+| 56 | trading account items | "Opening Purchases Wages Carriage" vs "Sales Closing" | Debit: Opening stock, Purchases, Wages, Carriage inwards (direct costs); Credit: Sales, Closing stock |
+| 57 | direct vs. indirect | "Direct to Trading, Indirect to P&L" | Direct — wages, carriage in, freight in; Indirect — salaries, rent, advertising, carriage out |
+| 58 | operating profit | "NP + Non-op Exp − Non-op Inc" | Start at net profit; add back the things not from operations; remove the things not from operations. |
+| 59 | order of liquidity (assets) | "Cash Bank Debtors Stock, Then Fixed" | C — Cash; B — Bank; D — Debtors (and bills); S — Stock; F — Fixed assets |
+| 60 | opening entry | "A-Dr, L-Cr, C-plug" | A — Assets Dr; L — Liabilities Cr; C — Capital: Cr, the balancing figure |
+| 61 | stock valuation | "Lower of Cost and NRV" | L — Lower of; C — Cost; N — NRV (net realisable value) |
+| 62 | outstanding vs. prepaid | "Out = Add + Liability; Pre = Deduct + Asset" | Outstanding — add to expense, liability; Prepaid — deduct from expense, asset |
+| 63 | income adjustments | "Accrued Adds, Advance Subtracts" | Accrued — add, asset; Advance (unearned) — subtract, liability |
+| 64 | depreciation appears twice | "Dr P&L, Cr Asset" | P&L — expense side; Asset — reduced in balance sheet |
+| 65 | bad debts | "Further goes Two Places" | Further bad debts — P&L debit and debtors deduction |
+| 66 | PDD calculation order | "Bad first, Provision next" | Step 1 — deduct further bad debts; Step 2 — apply % for provision; Step 3 — adjust with the old provision |
+| 67 | order of deductions from debtors | "Bad, Doubtful, Discount — B-D-D" | B — Bad debts first; D — Doubtful provision next; D — Discount provision last |
+| 68 | commission after charging | "Rate over Hundred plus Rate" | R ÷ (100 + R) |
+| 69 | treatment of abnormal loss | "Cost out of Trading, Net into P&L" | Cost of goods lost — taken out of purchases (Trading A/c credit); Net loss after insurance claim — debit of the P&L account; Claim receivable — asset in the balance sheet |
+| 70 | every adjustment appears twice | "Two Places, Two Faces" | Place 1 — Trading or P&L A/c; Place 2 — balance sheet |
+| 71 | free samples vs personal use | "Owner takes = Drawings; Customer gets = Advertising" | Owner takes goods — Drawings, reduces capital; Customer gets goods free — Advertising expense, in P&L A/c |
+| 72 | features of incomplete records | "Cash and People Only" | Cash — cash book kept; People — debtors and creditors accounts kept; Only — no real or nominal accounts |
+| 73 | limitations | "No Trial, No Truth" | No trial balance; No true profit, only an estimate |
+| 74 | profit by capital comparison | "Close, Draw, Add, Open — C-D-A-O" | C — Closing capital; D — plus Drawings; A — minus Additional capital; O — minus Opening capital |
+| 75 | project steps | "Collect, Voucher, Record, Balance, Report" | C — Collect source documents; V — Prepare vouchers; R — Record in journal and ledger; B — Balance and trial balance; R — Report (final accounts, viva, presentation) |
+
+---
+
+## Sources
+
+- NCERT, *Financial Accounting — Part I* and *Part II*, Textbook for Class XI (Accountancy).
+- CBSE Curriculum 2026-27, Accountancy (055), Class XI (followed by A&N Administration senior secondary schools).
+- Negotiable Instruments Act, 1881 (bills of exchange and promissory notes, referred to in general terms).
+- ICAI Accounting Standards (AS 1, AS 2) and MCA Ind-AS notifications (referred to in general terms; see the flagged notes in 1.4 and 1.5).
+- Parent syllabus file: `../AN_Class-11_Commerce.md` (§3.1 Accountancy).

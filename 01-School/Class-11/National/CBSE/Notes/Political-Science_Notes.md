@@ -1,0 +1,2063 @@
+---
+notes_for: school|CBSE|Class-11|Humanities-Arts
+board: CBSE
+level: Class 11 (Senior Secondary)
+subject: Political Science (028)
+textbook: Indian Constitution at Work; Political Theory (NCERT, Class XI)
+session: 2026-27
+units_covered: 19
+mnemonic_count: 95
+last_written: 2026-10-08
+---
+
+# CBSE Class 11 — Political Science (028): Complete Study Notes
+
+*Based on `../CBSE_Class-11_Humanities-Arts.md` §3.2 · Textbooks: **Indian Constitution at Work** (Part A) and **Political Theory** (Part B), NCERT*
+
+## How to use these notes
+
+Each of the 19 chapters (10 in Part A, 9 in Part B) is a `##` unit; each sub-topic the syllabus lists is a `###` with the six blocks: Definition, Key facts, Rules, Worked example, Common errors, Mnemonic. Article numbers are the ones commonly cited in the textbooks; flagged items need checking. Mnemonics are marked 🧠 and collected in the Master List at the end.
+
+---
+
+# PART A — INDIAN CONSTITUTION AT WORK
+
+## Chapter A1 — Constitution: Why and How
+
+### A1.1 Making of the Constitution
+
+**Definition.** The **Constitution** is the fundamental law that sets out how the state is organised, what its powers are and what rights citizens hold. India's was framed by the **Constituent Assembly**.
+
+**Key facts**
+1. The Constituent Assembly was formed under the Cabinet Mission Plan (1946); it first met on 9 December 1946.
+2. The Constitution was adopted on **26 November 1949** and came into force on **26 January 1950** (Republic Day).
+3. The work took about 2 years, 11 months and 18 days.
+4. The Constitution drew on the nationalist movement, the Government of India Act 1935 and the experience of other constitutions.
+5. Borrowed ideas: parliamentary system (Britain), fundamental rights and judicial review (USA), DPSP (Ireland), concurrent list (Australia), federation with strong centre (Canada), amendment procedure (South Africa), fundamental duties (USSR).
+
+**Rules**
+- 26 January was chosen because the 1930 Purna Swaraj pledge was taken on that day.
+
+**Worked example.** *Q: Why 26 January 1950?* A: To honour 26 January 1930, when the Indian National Congress declared Purna Swaraj.
+
+**Common errors**
+- Confusing the date of adoption (26 Nov 1949) with commencement (26 Jan 1950).
+
+> **🧠 Mnemonic — sources of the Constitution**
+> **"B-U-I-A-C"**
+> B — Britain: parliamentary system
+> U — USA: fundamental rights, judicial review
+> I — Ireland: DPSP
+> A — Australia: concurrent list
+> C — Canada: strong-centre federation
+> *Why it sticks:* five letters, one country each, in a chant "BUI-AC".
+
+### A1.2 The Constituent Assembly
+
+**Definition.** The **Constituent Assembly** was the body, indirectly elected by the provincial assemblies, that drafted the Constitution.
+
+**Key facts**
+1. Members were chosen mostly by the provincial legislatures, with seats for princely states; its strength fell after Partition to about 299.
+2. **Dr Rajendra Prasad** was President; **Dr B. R. Ambedkar** chaired the Drafting Committee; B. N. Rau was the constitutional adviser.
+3. Nehru moved the **Objectives Resolution** (December 1946), which later became the Preamble's base.
+4. The Assembly had many committees (Union Powers, Fundamental Rights, States, etc.) and held debates open to the public.
+5. Representation of women, minorities and diverse parties was ensured, though it was not elected by universal franchise.
+
+**Worked example.** *Q: Role of the Objectives Resolution?* A: It set out the aims (sovereign republic, justice, liberty, equality) and guided the drafting.
+
+**Common errors**
+- Calling Ambedkar the "sole author"; he chaired the drafting committee of the Assembly.
+
+> **🧠 Mnemonic — key persons**
+> **"P-A-N-R"**
+> P — Prasad (President)
+> A — Ambedkar (Drafting Committee)
+> N — Nehru (Objectives Resolution)
+> R — Rau (Adviser)
+> *Why it sticks:* "PAN-R" sounds like a pan on which the Constitution was cooked.
+
+### A1.3 Salient features
+
+**Definition.** **Salient features** are the distinguishing characteristics of the Indian Constitution.
+
+**Key facts**
+1. Lengthiest written constitution (originally 395 articles and 8 schedules).
+2. Sovereign, socialist, secular, democratic republic (the words "socialist" and "secular" added by the 42nd Amendment, 1976).
+3. Parliamentary form of government, with a federal structure that has a strong centre.
+4. Fundamental Rights, Directive Principles, Fundamental Duties.
+5. Independent judiciary; single citizenship; universal adult franchise; emergency provisions.
+6. Flexible and rigid: some provisions amended easily, others need special majorities.
+
+**Worked example.** *Q: Is India federal?* A: Yes in structure (dual polity, division of powers), with a unitary bias such as a strong centre and Article 356.
+
+**Common errors**
+- Writing "unitary"; the Constitution calls India a "Union of States".
+
+> **🧠 Mnemonic — features**
+> **"P-F-R-J"**
+> P — Parliamentary system
+> F — Federal structure
+> R — Rights
+> J — independent Judiciary
+> *Why it sticks:* four load-bearing pillars.
+
+### A1.4 Why a constitution is needed
+
+**Definition.** A constitution is needed to provide basic rules, limits and aspirations for a political community.
+
+**Key facts**
+1. It provides coordination and assurance among members of society.
+2. It specifies how a government is constituted and who has the power to decide.
+3. It sets limits on government power, protecting citizens.
+4. It expresses the aspirations and values of a people.
+5. It enables people to form a new collective identity (e.g. in diverse societies).
+
+**Worked example.** *Q: How does a constitution limit government?* A: By listing rights the state cannot violate and procedures it must follow.
+
+**Common errors**
+- Saying it only lists laws; it also states the basic framework and values.
+
+> **🧠 Mnemonic — functions**
+> **"C-A-L-A"**: Coordination, Assurance, Limits, Aspirations
+> *Why it sticks:* "Cala" sounds like a short name for a list of four.
+
+### A1.5 Authority of a constitution
+
+**Definition.** A constitution has **authority** when it is accepted as legitimate by the people and its institutions.
+
+**Key facts**
+1. Its authority derives from being framed by representatives widely accepted and seen as fair.
+2. The Preamble begins "We, the people of India", showing popular sovereignty.
+3. The Constitution carries moral authority as it was made after a long consensus.
+4. It has been respected through institutions and amendments while retaining its values.
+5. It can be criticised, but its framers accommodated different views by compromise.
+
+**Worked example.** *Q: Source of authority?* A: Popular acceptance and the legitimacy of the process, symbolised by "We, the people".
+
+**Common errors**
+- Treating legal force as its only authority.
+
+> **🧠 Mnemonic — pillars of authority**
+> **"P-L-C"**: People, Legitimacy, Consensus
+> *Why it sticks:* three Cs/Ls/Ps linked as a tripod.
+
+---
+
+## Chapter A2 — Rights in the Indian Constitution
+
+### A2.1 Fundamental Rights
+
+**Definition.** **Fundamental Rights** (Part III, Arts 12-35) are justiciable rights guaranteed to citizens (and in some cases all persons) against state action.
+
+**Key facts**
+1. Right to Equality (Arts 14-18): equality before law, no discrimination, equal opportunity in public employment, abolition of untouchability (Art 17) and titles.
+2. Right to Freedom (Arts 19-22): six freedoms in Art 19 (speech and expression, assembly, association, movement, residence, profession); Art 20 protection in conviction, **Art 21 life and personal liberty**, Art 21A education (6-14 years), Art 22 protection against arrest.
+3. Right against Exploitation (Arts 23-24): ban on trafficking, forced labour, and child labour in hazardous work (below 14).
+4. Right to Freedom of Religion (Arts 25-28).
+5. Cultural and Educational Rights (Arts 29-30).
+6. Right to Constitutional Remedies (Art 32).
+7. Right to property was removed as a fundamental right by the 44th Amendment (1978), now Art 300A (legal right).
+
+**Rules**
+- Rights are subject to reasonable restrictions (public order, morality, security).
+
+**Worked example.** *Q: Which article bans untouchability?* A: Article 17.
+
+**Common errors**
+- Counting seven freedoms in Art 19; now six.
+
+> **🧠 Mnemonic — six Fundamental Rights**
+> **"E-F-E-R-C-R"** → **"Every Fox Eats Raw Cheese Regularly"**
+> E — Equality
+> F — Freedom
+> E — against Exploitation
+> R — Religion
+> C — Cultural and educational
+> R — constitutional Remedies
+> *Why it sticks:* the funny fox eats them in order.
+
+### A2.2 Directive Principles of State Policy
+
+**Definition.** **DPSP** (Part IV, Arts 36-51) are guidelines to the state for making laws and policies to achieve a welfare state; they are **non-justiciable**.
+
+**Key facts**
+1. Borrowed from Ireland.
+2. Examples: adequate livelihood (Art 39), equal pay for equal work, free legal aid (Art 39A), work and education (Art 41), organise village panchayats (Art 40), uniform civil code (Art 44), early childhood care (Art 45), protect environment (Art 48A), separate judiciary from executive (Art 50), promote international peace (Art 51).
+3. Three broad groups: socialistic, Gandhian, liberal-intellectual.
+
+**Worked example.** *Q: Can a court enforce DPSP?* A: No, but they are fundamental in governance and shape law.
+
+**Common errors**
+- Treating DPSP as optional ornament; courts use them to interpret rights.
+
+> **🧠 Mnemonic — groups of DPSP**
+> **"S-G-L"** — Socialist, Gandhian, Liberal
+> *Why it sticks:* a short list in order of articles roughly.
+
+### A2.3 Fundamental Duties
+
+**Definition.** **Fundamental Duties** (Part IVA, Art 51A) are moral obligations of citizens.
+
+**Key facts**
+1. Added by the **42nd Amendment (1976)** on the recommendation of the Swaran Singh Committee.
+2. Originally 10 duties; an 11th (parents to provide education to children aged 6-14) added by the 86th Amendment (2002).
+3. Examples: respect the Constitution, national flag and anthem; cherish ideals of freedom struggle; protect sovereignty; promote harmony; protect environment; develop scientific temper; safeguard public property.
+4. Duties are non-justiciable.
+
+**Worked example.** *Q: Who recommended duties?* A: Swaran Singh Committee.
+
+**Common errors**
+- Thinking duties were in the original Constitution.
+
+> **🧠 Mnemonic — dates**
+> **"76 put duties; 2002 added the eleventh"**
+> *Why it sticks:* two numbers, two events.
+
+### A2.4 Relationship between rights and DPSP
+
+**Definition.** FRs are enforceable limits on state; DPSP are goals; together they aim at political and socio-economic democracy.
+
+**Key facts**
+1. FRs are justiciable; DPSP are not.
+2. Early disputes: *Champakam Dorairajan* (1951) held FRs prevail over DPSP; *Kesavananda Bharati* (1973) and *Minerva Mills* (1980) held that the Constitution rests on a balance between them.
+3. 25th Amendment (1971) tried to give priority to certain DPSP (Art 39(b), (c)).
+4. Courts often read DPSP into FRs (e.g. Art 21 includes right to livelihood).
+
+> ⚠️ Unverified — the exact holdings of these cases are summarised, not quoted; verify against the textbook for exam phrasing.
+
+**Worked example.** *Q: What is the relationship?* A: Complementary; FRs protect individuals, DPSP direct the state towards social justice.
+
+**Common errors**
+- Saying DPSP can override FRs always.
+
+> **🧠 Mnemonic — contrast**
+> **"F-Fight, D-Direct"**: FR = enforceable by fight in court; DPSP = direction.
+> *Why it sticks:* F/D ties to verbs.
+
+### A2.5 Right to constitutional remedies
+
+**Definition.** **Right to Constitutional Remedies** (Art 32) lets citizens move the Supreme Court directly to enforce Fundamental Rights; Dr Ambedkar called it the "heart and soul" of the Constitution.
+
+**Key facts**
+1. Supreme Court may issue writs under Art 32; High Courts under Art 226.
+2. Five writs: **Habeas Corpus**, **Mandamus**, **Prohibition**, **Certiorari**, **Quo Warranto**.
+3. Habeas corpus: produce the detained person; Mandamus: command to perform a duty; Prohibition: stop a lower court from exceeding jurisdiction; Certiorari: quash a lower court's order; Quo warranto: asks by what authority a person holds office.
+4. Rights can be suspended during Emergency (except Arts 20, 21 in the 44th Amendment version).
+
+**Worked example.** *Q: A person is held without a charge. Which writ?* A: Habeas corpus.
+
+**Common errors**
+- Mixing prohibition (before judgement) with certiorari (after).
+
+> **🧠 Mnemonic — five writs**
+> **"Her Majesty Prefers Cold Quiet"**
+> H — Habeas corpus, M — Mandamus, P — Prohibition, C — Certiorari, Q — Quo warranto
+> *Why it sticks:* a snobbish sentence in the textbook order.
+
+---
+
+## Chapter A3 — Election and Representation
+
+### A3.1 Elections and democracy
+
+**Definition.** An **election** is the process by which citizens choose representatives; in a representative democracy, elections link people to government.
+
+**Key facts**
+1. India has universal adult franchise; the voting age is 18 (61st Amendment, 1988).
+2. Elections are held regularly for Lok Sabha, state assemblies, panchayats and municipalities; the President and Vice-President are chosen indirectly.
+3. Features: free and fair, secret ballot, competition among parties, voters' choice.
+4. Elections are criticised for money power, criminalisation and caste/communal appeals, but they remain a source of legitimacy.
+5. Voters in India use Electronic Voting Machines (EVMs) with VVPAT slips.
+
+**Worked example.** *Q: Why are elections essential?* A: They let citizens choose and remove rulers peacefully.
+
+**Common errors**
+- Equating democracy with elections only; rights and rule of law also matter.
+
+> **🧠 Mnemonic — marks of a good election**
+> **"F-S-C-V"**: Free, Secret, Competitive, Voter's choice
+> *Why it sticks:* four short words.
+
+### A3.2 First-past-the-post vs proportional representation
+
+**Definition.** **FPTP** (plurality) system: the candidate with the most votes in a constituency wins even without a majority. **Proportional representation (PR)**: parties get seats in proportion to votes.
+
+**Key facts**
+1. India uses FPTP for Lok Sabha and state assemblies.
+2. PR (single transferable vote) is used for the Rajya Sabha, Legislative Councils and the election of the President and Vice-President.
+3. FPTP: simple, clear link to a constituency, tends to produce stable majorities; can distort seats-to-votes.
+4. PR: fairer to small parties, but may lead to coalitions and weaker local link.
+5. Two forms of PR: country-as-a-whole list system (Israel, Netherlands) and the single transferable vote (Ireland and Indian indirect elections).
+
+**Worked example.** *Q: Why did India choose FPTP?* A: Simplicity for a large, diverse electorate, constituency link and stable government.
+
+**Common errors**
+- Saying FPTP needs 50% votes; only the largest share.
+
+> **🧠 Mnemonic — which system where**
+> **"FPTP for the People, PR for the Peers"**
+> FPTP — Lok Sabha, Assemblies; PR (STV) — Rajya Sabha, President/VP
+> *Why it sticks:* people vote directly; peers (indirect electors) use PR.
+
+### A3.3 Reservation of constituencies
+
+**Definition.** **Reserved constituencies** set aside seats in legislatures for socially disadvantaged groups so that they have a voice.
+
+**Key facts**
+1. Seats are reserved for Scheduled Castes and Scheduled Tribes in Lok Sabha and state assemblies in proportion to their population; in the 2019 Lok Sabha, 84 SC and 47 ST seats were reserved.
+2. In local bodies one-third (many states 50%) seats are reserved for women.
+3. The Women's Reservation Act (106th Amendment, 2023) provides one-third seats for women in Lok Sabha and state assemblies; its implementation is linked to a future delimitation.
+4. Reservation addresses minority/backward representation.
+5. Critics argue it may stigmatise or limit rotation; alternatives such as PR have been suggested.
+
+> ⚠️ Unverified — the SC/ST seat numbers and the commencement of women's reservation should be checked against the latest textbook edition.
+
+**Worked example.** *Q: Why reserve seats?* A: Without reservation, FPTP can leave disadvantaged groups unrepresented.
+
+**Common errors**
+- Thinking SC/ST voters alone vote in reserved seats; all voters vote.
+
+> **🧠 Mnemonic — who is reserved**
+> **"S-S-W"**: SC, ST, Women
+> *Why it sticks:* a short list.
+
+### A3.4 Election Commission of India
+
+**Definition.** The **Election Commission of India (ECI)** is an independent constitutional body (Art 324) that superintends, directs and controls elections.
+
+**Key facts**
+1. Consists of the Chief Election Commissioner and other Election Commissioners.
+2. Conducts elections to Parliament, state legislatures, the President and Vice-President (not local bodies, which have State Election Commissions).
+3. Prepares electoral rolls, registers parties, allots symbols and enforces the **Model Code of Conduct**.
+4. CEC term: six years or up to age 65, whichever earlier; removal is akin to a Supreme Court judge.
+5. Appointment procedure was changed by a 2023 Act; earlier the President appointed on the government's advice.
+
+> ⚠️ Unverified — the 2023 appointment law and related litigation should be checked for the current position.
+
+**Worked example.** *Q: What is the Model Code of Conduct?* A: Guidelines for parties and governments during elections to ensure fairness.
+
+**Common errors**
+- Saying the ECI holds local-body polls.
+
+> **🧠 Mnemonic — ECI jobs**
+> **"R-S-C-M"**: Rolls, Symbols, Conduct code, Monitoring
+> *Why it sticks:* four tasks on a checklist.
+
+### A3.5 Electoral reforms
+
+**Definition.** **Electoral reforms** are changes to make elections cleaner and more representative.
+
+**Key facts**
+1. Reforms: EVMs and VVPAT; NOTA option (Supreme Court 2013); lowering the voting age to 18; disqualification for serious convictions.
+2. Anti-defection law (52nd Amendment, 1985; Tenth Schedule).
+3. Disclosure of assets and criminal records of candidates (court-led).
+4. Proposals: state funding of elections, curbing money power, one-nation-one-election debate, and expanding PR elements.
+5. Issues: criminalisation, money, paid news, low women's representation.
+
+**Worked example.** *Q: What is NOTA?* A: "None of the above" option on the ballot, which conveys rejection but does not change the winner.
+
+**Common errors**
+- Thinking NOTA cancels an election.
+
+> **🧠 Mnemonic — reform list**
+> **"E-N-A-D"**: EVM, NOTA, Anti-defection, Disclosure
+> *Why it sticks:* the word "end" -ish - end bad practices.
+
+---
+
+## Chapter A4 — The Executive
+
+### A4.1 Parliamentary and presidential executives
+
+**Definition.** In a **parliamentary executive**, the head of government (PM) is responsible to the legislature; in a **presidential executive**, the President is both head of state and government, independent of the legislature.
+
+**Key facts**
+1. India: parliamentary; the President is nominal head of state, the PM and council of ministers hold real power.
+2. USA: presidential; fixed term and separation of powers.
+3. Others: semi-presidential (France), Sri Lanka.
+4. Parliamentary system: collective responsibility; the government can be removed by no-confidence.
+5. The framers chose it for responsibility and familiarity.
+
+**Worked example.** *Q: Who holds real power in India?* A: The Prime Minister and Council of Ministers.
+
+**Common errors**
+- Saying the Indian President can act without ministers' advice.
+
+> **🧠 Mnemonic — contrast**
+> **"Parl-Responsible, Pres-Fixed"**
+> Parliamentary: responsible to the House; Presidential: fixed term
+> *Why it sticks:* one word each.
+
+### A4.2 The President — powers and position
+
+**Definition.** The **President of India** (Art 52) is the constitutional head of state and formal executive head.
+
+**Key facts**
+1. Elected indirectly by an electoral college of elected members of Parliament and state legislatures (including Delhi and Puducherry) by the single transferable vote; term five years; minimum age 35.
+2. Can be impeached for violating the Constitution (Art 61).
+3. Powers: executive (appoints PM, ministers, governors, judges), legislative (summons Parliament, gives assent, issues **ordinances** under Art 123), financial (money bills need recommendation), judicial (pardons), military (supreme commander), emergency.
+4. Veto: absolute (not used), suspensive and pocket veto.
+5. Art 74: President acts on advice of the Council of Ministers (42nd/44th Amendments: must; may ask for reconsideration once).
+6. Discretion: appointing a PM when no party has majority (hung Lok Sabha), returning a bill.
+
+**Worked example.** *Q: Can the President reject a bill?* A: May return an ordinary bill once; must assent if returned again; pocket veto when no time is fixed.
+
+**Common errors**
+- Writing that the President is elected directly.
+
+> **🧠 Mnemonic — President's powers**
+> **"E-L-F-J-M-E"** → **"Every Lion Fights Just Many Enemies"**
+> E — Executive, L — Legislative, F — Financial, J — Judicial, M — Military, E — Emergency
+> *Why it sticks:* a silly sentence of six words.
+
+### A4.3 The Prime Minister and Council of Ministers
+
+**Definition.** The **Prime Minister** heads the **Council of Ministers**, which is collectively responsible to the Lok Sabha (Art 75).
+
+**Key facts**
+1. The President appoints the leader of the majority party/coalition as PM; other ministers on PM's advice.
+2. Ministers must be members of Parliament or become so within six months.
+3. Three ranks: Cabinet ministers, Ministers of State, Deputy ministers.
+4. The size of the council is limited to 15% of Lok Sabha strength (91st Amendment, 2003).
+5. The PM chairs the Cabinet, coordinates ministries and is the link between President and Cabinet.
+6. **Collective responsibility**: the government falls together; individual responsibility for ministry.
+
+**Worked example.** *Q: What happens if a no-confidence motion passes?* A: The Council of Ministers must resign.
+
+**Common errors**
+- Treating Cabinet and Council as identical; the Cabinet is the inner core.
+
+> **🧠 Mnemonic — ranks**
+> **"C-M-D"** — Cabinet, Ministers of State, Deputy
+> *Why it sticks:* descending order of seniority.
+
+### A4.4 The permanent executive and bureaucracy
+
+**Definition.** The **permanent executive** is the civil service, which carries on administration regardless of changes of government.
+
+**Key facts**
+1. Recruited via the Union Public Service Commission (Art 315) on merit.
+2. All-India services: IAS, IPS, IFS (Forest); also central and state services.
+3. Political neutrality, anonymity and permanence are guiding ideals.
+4. Ministers decide policy; officials advise and implement.
+5. Concerns: red tape, corruption, accountability; reforms include RTI (2005).
+
+**Worked example.** *Q: Who implements policy?* A: The permanent executive, under ministers.
+
+**Common errors**
+- Confusing the political executive (elected) with the permanent one.
+
+> **🧠 Mnemonic — features**
+> **"N-A-P"** — Neutral, Anonymous, Permanent
+> *Why it sticks:* a nap - the civil service sleeps through changes of party.
+
+---
+
+## Chapter A5 — The Legislature
+
+### A5.1 Why we need a parliament
+
+**Definition.** **Parliament** is the national legislature (Art 79), consisting of the President, the Lok Sabha and the Rajya Sabha.
+
+**Key facts**
+1. Represents the people and provides a forum for debate.
+2. Makes laws and controls the executive.
+3. Controls finances through the budget.
+4. Parliament is the highest forum of discussion and the executive is accountable to it.
+5. Sessions: Budget, Monsoon, Winter.
+
+**Worked example.** *Q: How does Parliament control the executive?* A: Questions, debates, committees, no-confidence motion and budget approval.
+
+**Common errors**
+- Omitting the President from Parliament.
+
+> **🧠 Mnemonic — functions**
+> **"L-C-F-D"**: Legislate, Control, Finance, Debate
+> *Why it sticks:* four verbs.
+
+### A5.2 Bicameralism
+
+**Definition.** **Bicameralism** is a legislature of two houses.
+
+**Key facts**
+1. Reasons: representation of diverse regions and states; a house for sober second thought; federal balance.
+2. Union: Lok Sabha (lower house) and Rajya Sabha (upper house).
+3. Some states have Legislative Councils (Vidhan Parishad).
+4. Other examples: USA (House and Senate), UK (Commons and Lords).
+
+**Worked example.** *Q: Why two houses?* A: In a diverse federation, one house represents the people, the other the states.
+
+**Common errors**
+- Thinking all states have two houses.
+
+> **🧠 Mnemonic — houses**
+> **"L = People, R = States"**
+> *Why it sticks:* Lok means people; Rajya means state.
+
+### A5.3 Lok Sabha and Rajya Sabha
+
+**Definition.** **Lok Sabha** is the directly elected house of the people; **Rajya Sabha** is the council of states.
+
+**Key facts**
+1. Lok Sabha: maximum 552; 543 elected; term five years (can be dissolved earlier); presided by the Speaker; members elected by adults on FPTP.
+2. Rajya Sabha: maximum 250 (238 elected by state legislatures + 12 nominated for arts, science, literature, social service); six-year term; one-third retire every second year; permanent house; Vice-President is ex officio Chairman.
+3. Minimum age: 25 for Lok Sabha, 30 for Rajya Sabha.
+4. Rajya Sabha representation of states varies by population.
+
+**Worked example.** *Q: Is Rajya Sabha dissolved?* A: No; it is permanent.
+
+**Common errors**
+- Saying Rajya Sabha members are directly elected.
+
+> **🧠 Mnemonic — ages**
+> **"25 for the Lok, 30 for the Raj"**
+> *Why it sticks:* a rhyme with two numbers.
+
+### A5.4 Functions and powers
+
+**Definition.** Parliament's powers cover legislation, executive control, finance, representation, amendment, electoral and judicial roles.
+
+**Key facts**
+1. Legislative: laws on Union and Concurrent lists, and State list in special cases.
+2. Executive control: question hour, zero hour, motions, debates, no-confidence (Lok Sabha only).
+3. Financial: money bills originate only in Lok Sabha; the Rajya Sabha has 14 days to recommend changes; Lok Sabha need not accept.
+4. Constituent: amendment by special majority.
+5. Judicial: impeaching the President, removing judges.
+6. Rajya Sabha special power: Art 249, creating All-India services.
+7. Joint sitting (Art 108) resolves deadlock on ordinary bills, not money bills.
+
+**Worked example.** *Q: Which house has more power?* A: Lok Sabha, in money and confidence matters.
+
+**Common errors**
+- Giving Rajya Sabha power to topple a government.
+
+> **🧠 Mnemonic — powers**
+> **"L-E-F-C-J"**: Legislative, Executive control, Financial, Constituent, Judicial
+> *Why it sticks:* five areas in textbook order.
+
+### A5.5 Law-making process
+
+**Definition.** A **bill** is a proposed law; it becomes an **Act** after passage by both houses and the President's assent.
+
+**Key facts**
+1. Types: ordinary, money, financial, constitution amendment.
+2. Stages: introduction (first reading), general discussion (second reading with committee stage), vote (third reading), then the other house, then assent.
+3. A money bill needs the President's recommendation and can be introduced only in Lok Sabha.
+4. Private members' bills are introduced by non-ministers.
+5. Disagreements: joint sitting (ordinary bills).
+
+**Worked example.** *Q: Where is a money bill introduced?* A: Lok Sabha only.
+
+**Common errors**
+- Thinking the President must sign all bills at once; timelines vary.
+
+> **🧠 Mnemonic — stages**
+> **"I-D-C-V-O-A"** → **"I Did Cook Very Odd Apples"**
+> I — Introduction, D — Discussion, C — Committee, V — Vote, O — Other house, A — Assent
+> *Why it sticks:* a goofy cooking story in order.
+
+### A5.6 Parliamentary committees
+
+**Definition.** **Parliamentary committees** are small groups of MPs that examine bills and the executive in detail.
+
+**Key facts**
+1. Standing committees: permanent, e.g. Public Accounts Committee, Estimates Committee, Committee on Public Undertakings; departmentally related standing committees.
+2. Ad hoc committees for specific bills or issues, including Joint Parliamentary Committees.
+3. Committees reflect party strength and help scrutinise.
+4. The Public Accounts Committee examines audit reports of the CAG.
+
+**Worked example.** *Q: Role of PAC?* A: Examines government spending using the CAG's reports.
+
+**Common errors**
+- Confusing committees with the full House.
+
+> **🧠 Mnemonic — financial committees**
+> **"P-E-P"** — Public accounts, Estimates, Public undertakings
+> *Why it sticks:* "pep" talks for finances.
+
+### A5.7 Self-regulation
+
+**Definition.** **Self-regulation** means Parliament keeps order and discipline among its members.
+
+**Key facts**
+1. Presiding officers (Speaker/Chairman) maintain decorum.
+2. Parliamentary privileges protect free speech inside the House.
+3. Anti-defection law (52nd Amendment, Tenth Schedule) disqualifies members who defect; the 91st Amendment (2003) tightened it.
+4. Ethics committees examine misconduct.
+5. Challenges: disruptions, low attendance.
+
+**Worked example.** *Q: What does anti-defection do?* A: Disqualifies a member who voluntarily gives up party membership or defies the whip, with exceptions.
+
+**Common errors**
+- Treating privileges as immunity from criminal law.
+
+> **🧠 Mnemonic — tools**
+> **"S-P-A-E"** — Speaker, Privileges, Anti-defection, Ethics
+> *Why it sticks:* four tools of self-control.
+
+---
+
+## Chapter A6 — The Judiciary
+
+### A6.1 Independence of the judiciary
+
+**Definition.** **Judicial independence** means the judiciary is free from interference by the executive and legislature, so it can decide fairly.
+
+**Key facts**
+1. Judges are appointed through a process in which the Chief Justice's collegium has primacy (from the Judges cases); the NJAC (99th Amendment) was struck down in 2015.
+2. Security of tenure: Supreme Court judges retire at 65, High Court at 62; removal needs impeachment by a special majority of both Houses.
+3. Salaries are charged to the Consolidated Fund and cannot be cut.
+4. Contempt of court powers protect authority.
+5. Independence does not mean unaccountability or lack of limits.
+
+**Worked example.** *Q: Why can't judges be removed easily?* A: To protect them from political pressure; removal needs proven misbehaviour or incapacity and a special majority.
+
+**Common errors**
+- Saying the judiciary is independent of the Constitution.
+
+> **🧠 Mnemonic — safeguards**
+> **"A-T-S-C"** — Appointment, Tenure, Salary, Contempt
+> *Why it sticks:* four props holding the bench.
+
+### A6.2 Structure — Supreme Court, High Courts, subordinate courts
+
+**Definition.** India has an **integrated, single judicial system** with the Supreme Court at the top.
+
+**Key facts**
+1. Supreme Court (Art 124): sanctioned strength 34 including the Chief Justice (since 2019).
+2. High Courts (Art 214): one per state or group; District and subordinate courts below.
+3. Supreme Court jurisdictions: original (disputes between governments, FR cases), appellate, advisory (Art 143), writ and **court of record**.
+4. High Courts hear appeals and writs (Art 226).
+5. Special courts and tribunals exist.
+
+**Worked example.** *Q: Which jurisdiction handles Centre-state disputes?* A: Original jurisdiction of the Supreme Court.
+
+**Common errors**
+- Saying that High Courts are subordinate to state governments.
+
+> **🧠 Mnemonic — SC jurisdictions**
+> **"O-A-A-W"** — Original, Appellate, Advisory, Writ
+> *Why it sticks:* "oh-aw-aw" ladder.
+
+### A6.3 Judicial review
+
+**Definition.** **Judicial review** is the power of courts to examine laws and executive actions and strike down those violating the Constitution.
+
+**Key facts**
+1. Basis: Art 13, Arts 32 and 226.
+2. Courts can review Union and state laws and executive orders.
+3. In *Kesavananda Bharati* (1973) the Court held that Parliament cannot alter the "basic structure".
+4. Judicial review is an expression of the supremacy of the Constitution.
+5. Laws placed in the Ninth Schedule are reviewable if they violate the basic structure (2007 *I.R. Coelho*).
+
+**Worked example.** *Q: Which article makes laws void if they violate FRs?* A: Article 13.
+
+**Common errors**
+- Thinking courts make law; they interpret and review.
+
+> **🧠 Mnemonic — sources**
+> **"13-32-226"** — "Thirteen, thirty-two, two-two-six" as a phone number for review
+> *Why it sticks:* a numeric chant.
+
+### A6.4 Judicial activism
+
+**Definition.** **Judicial activism** is an active role by courts in protecting rights and filling gaps, sometimes giving directions to the executive.
+
+**Key facts**
+1. Examples: orders on pollution, prison reform, environment.
+2. Reasons: executive inaction, public interest.
+3. Concerns: judicial overreach and separation of powers.
+4. Related ideas: judicial restraint.
+
+**Worked example.** *Q: When is activism criticised?* A: When courts seem to run administration or make policy.
+
+**Common errors**
+- Treating activism and review as the same.
+
+> **🧠 Mnemonic — attitudes**
+> **"Act or Restrain"** — Activism acts; restraint holds back
+> *Why it sticks:* a two-word choice.
+
+### A6.5 Public Interest Litigation (PIL)
+
+**Definition.** **PIL** lets any person or group approach courts for the public good, relaxing *locus standi*.
+
+**Key facts**
+1. Began in India in the late 1970s with cases such as *Hussainara Khatoon* (undertrial prisoners).
+2. A letter or postcard may be treated as a petition (epistolary jurisdiction).
+3. Used for environment, bonded labour, prisoners' rights.
+4. Misuse leads to frivolous PILs; courts impose costs.
+
+**Worked example.** *Q: Who can file a PIL?* A: Any public-spirited person, not only the aggrieved.
+
+**Common errors**
+- Writing that PIL is in the Constitution text; it is a judicial innovation.
+
+> **🧠 Mnemonic — PIL**
+> **"P-I-L"** — Public Interest Litigation
+> P — Public, I — Interest, L — Litigation
+> *Why it sticks:* the word is also a pill for social ills.
+
+### A6.6 Judiciary and rights
+
+**Definition.** The judiciary acts as **guardian of fundamental rights**.
+
+**Key facts**
+1. Expanded Art 21: livelihood, clean environment, privacy (*Puttaswamy*, 2017), dignity (*Maneka Gandhi*, 1978).
+2. Protects free speech and equality against state action.
+3. Appeals and writ jurisdictions enforce rights.
+4. Delays and pendency in courts limit access.
+
+**Worked example.** *Q: Which case widened Art 21?* A: *Maneka Gandhi v. Union of India* (1978).
+
+**Common errors**
+- Equating rights with duties of courts alone.
+
+> **🧠 Mnemonic — Art 21 widened**
+> **"Maneka opened the door"**
+> *Why it sticks:* a name hook.
+
+---
+
+## Chapter A7 — Federalism
+
+### A7.1 What is federalism
+
+**Definition.** **Federalism** is a system in which power is divided between a central government and constituent units, each sovereign in its own sphere.
+
+**Key facts**
+1. Features: two levels, written constitution, division of powers, independent judiciary, rigid amendment of federal provisions.
+2. Types: "coming together" (USA) and "holding together" (India).
+3. India's Constitution calls itself a "Union of States".
+4. Unity with diversity: language, region, religion.
+
+**Worked example.** *Q: Define federation.* A: Union of units sharing power through a written constitution.
+
+**Common errors**
+- Saying states can secede.
+
+> **🧠 Mnemonic — federal features**
+> **"T-W-D-J"** — Two levels, Written constitution, Division of powers, Judiciary
+> *Why it sticks:* four marks.
+
+### A7.2 Federalism in the Indian Constitution
+
+**Definition.** India's is a **quasi-federal** or federal with a strong centre.
+
+**Key facts**
+1. Strong centre because of Partition and unity concerns.
+2. Unitary features: Governor appointed by the President, Parliament may form new states, emergency provisions (Art 356), single citizenship, all-India services, integrated judiciary.
+3. States have their own elected governments.
+4. Linguistic reorganisation (States Reorganisation Act, 1956).
+5. The GST Council (101st Amendment, 2016/2017) shows cooperative federalism.
+
+**Worked example.** *Q: Why "federal with a strong centre"?* A: Dual government but central override in many areas.
+
+**Common errors**
+- Calling it purely unitary or purely federal.
+
+> **🧠 Mnemonic — unitary bias**
+> **"G-E-S-A"** — Governor, Emergency, Single citizenship, All-India services
+> *Why it sticks:* four hooks.
+
+### A7.3 Division of powers — Union, State, Concurrent lists
+
+**Definition.** The Seventh Schedule divides subjects into three lists.
+
+**Key facts**
+1. **Union List**: defence, foreign affairs, currency, railways, atomic energy.
+2. **State List**: police, public order, agriculture, local government, public health.
+3. **Concurrent List**: education, forests, marriage, criminal law, trade unions. On conflict, the Union law prevails.
+4. **Residuary powers** lie with the Union.
+5. Number of subjects: roughly 100 Union, 61 State, 52 Concurrent.
+
+> ⚠️ Unverified — counts of subjects have changed through amendments (e.g. education moved to Concurrent by the 42nd Amendment); quote the textbook's figures.
+
+**Worked example.** *Q: Is education in the State List?* A: It is in the Concurrent List (since 1976).
+
+**Common errors**
+- Putting police in the Union List.
+
+> **🧠 Mnemonic — lists**
+> **"U-D-S-C"**: Union = Defence; State = (Police, Agriculture); Concurrent = Education
+> *Why it sticks:* an anchor subject per list.
+
+### A7.4 Centre-state relations
+
+**Definition.** Relations cover legislative, administrative and financial matters.
+
+**Key facts**
+1. Legislative: Parliament can legislate on State subjects in special cases.
+2. Administrative: Centre can direct states; Governor's role.
+3. Financial: taxes are shared; the Finance Commission recommends transfers; Planning role earlier.
+4. Art 356 (President's rule) has been misused; *S. R. Bommai* (1994) restricted it.
+5. Sarkaria Commission (1983) examined relations.
+6. Inter-State Council, Zonal Councils and GST Council aid cooperation.
+
+**Worked example.** *Q: What did Bommai say?* A: Imposition of Art 356 is subject to judicial review.
+
+**Common errors**
+- Treating Governor as an elected official.
+
+> **🧠 Mnemonic — three relations**
+> **"L-A-F"** — Legislative, Administrative, Financial
+> *Why it sticks:* short and sweet.
+
+### A7.5 Special provisions
+
+**Definition.** **Special provisions** give certain states or regions distinct arrangements (asymmetric federalism).
+
+**Key facts**
+1. Arts 371 to 371J provide special provisions for states such as Maharashtra and Gujarat, Nagaland (371A), Assam, Manipur, Andhra Pradesh, Sikkim (371F), Mizoram (371G), Arunachal Pradesh, Goa and Karnataka.
+2. Fifth and Sixth Schedules: tribal areas administration.
+3. Reasons: history, culture, security, development.
+
+**Worked example.** *Q: Which article gives Nagaland special protection?* A: Article 371A.
+
+**Common errors**
+- Confusing Art 371 with Art 370.
+
+> **🧠 Mnemonic — 370 versus 371**
+> **"370 = Jammu & Kashmir, 371 = the Others"**
+> *Why it sticks:* 370 was the one special case; 371 and its letters cover the rest.
+
+### A7.6 Article 370 and 371 context
+
+**Definition.** **Article 370** granted special status to Jammu and Kashmir; it was abrogated in August 2019.
+
+**Key facts**
+1. Article 370 limited Union legislation in J&K and gave it its own constitution.
+2. In August 2019 a Presidential Order and the J&K Reorganisation Act ended the special status; J&K became a Union Territory with a legislature and Ladakh a UT without one.
+3. Article 371 and sub-articles continue for other states.
+4. The Supreme Court upheld the abrogation in December 2023.
+
+> ⚠️ Unverified — check the textbook's treatment and the latest status of J&K statehood.
+
+**Worked example.** *Q: When was Art 370 abrogated?* A: 5 August 2019.
+
+**Common errors**
+- Saying Art 370 is still operative.
+
+> **🧠 Mnemonic — date of abrogation**
+> **"5-8-2019"**
+> 5 — day (5th), 8 — month (August), 2019 — year
+> *Why it sticks:* day, month, year.
+
+### A7.7 Conflicts in India's federal system
+
+**Definition.** Federal **conflicts** arise from demands for autonomy, new states, river disputes and Centre-state tensions.
+
+**Key facts**
+1. Demands for autonomy by regional parties.
+2. Creation of states: Telangana (2014); Jharkhand, Chhattisgarh, Uttarakhand (2000).
+3. River water disputes (Cauvery, Krishna).
+4. Governor's role and President's rule.
+5. Language disputes and the Official Language question.
+
+**Worked example.** *Q: Name a river dispute.* A: Cauvery between Karnataka and Tamil Nadu.
+
+**Common errors**
+- Seeing conflict as a sign of failure; it is normal in federations.
+
+> **🧠 Mnemonic — conflict areas**
+> **"A-N-R-G-L"** — Autonomy, New states, Rivers, Governor, Language
+> *Why it sticks:* five labels.
+
+---
+
+## Chapter A8 — Local Governments
+
+### A8.1 Growth of local government in India
+
+**Definition.** **Local government** is government at the village and town level, closest to the people.
+
+**Key facts**
+1. Ancient village councils (panchayats) existed; British introduced local bodies (Lord Ripon's 1882 resolution).
+2. Gandhi favoured village self-rule; DPSP Art 40 promotes panchayats.
+3. Balwant Rai Mehta Committee (1957): three-tier; Ashok Mehta Committee (1977): two-tier; L. M. Singhvi (1986) recommended constitutional status.
+4. The 73rd and 74th Amendments gave them constitutional status.
+
+**Worked example.** *Q: Which committee proposed three tiers?* A: Balwant Rai Mehta (1957).
+
+**Common errors**
+- Dating the panchayat system to the 1992 Amendments only.
+
+> **🧠 Mnemonic — committees**
+> **"B-A-S"** — Balwant (1957), Ashok (1977), Singhvi (1986)
+> *Why it sticks:* the word "bas" (enough) in Hindi.
+
+### A8.2 The 73rd and 74th Amendments
+
+**Definition.** The **73rd Amendment** (panchayats) and **74th Amendment** (municipalities), both 1992, came into force in 1993.
+
+**Key facts**
+1. 73rd added Part IX and the Eleventh Schedule (29 subjects); 74th added Part IXA and the Twelfth Schedule (18 subjects).
+2. Direct elections, five-year term, elections within six months if dissolved.
+3. Reservation of seats for SC/ST proportionally and one-third for women (many states 50%).
+4. State Election Commission conducts the elections; State Finance Commission reviews finances every five years.
+5. Gram Sabha: body of all voters of a village.
+
+**Worked example.** *Q: What is the Eleventh Schedule?* A: List of 29 subjects for panchayats.
+
+**Common errors**
+- Swapping 73rd and 74th.
+
+> **🧠 Mnemonic — numbers**
+> **"73 Panchayat, 74 Urban; 29 and 18"**
+> *Why it sticks:* ascending pairs.
+
+### A8.3 Panchayati Raj institutions
+
+**Definition.** **Panchayati Raj** is the three-tier rural local system.
+
+**Key facts**
+1. Tiers: Gram Panchayat (village), Panchayat Samiti (block), Zila Parishad (district).
+2. Gram Panchayat headed by the Sarpanch (Pradhan), elected by the Gram Sabha.
+3. Small states may have two tiers.
+4. Functions: sanitation, water, roads, schools, development schemes.
+5. Sources of funds: grants, local taxes.
+
+**Worked example.** *Q: Who elects the Sarpanch?* A: Voters of the panchayat area (direct elections to the Gram Panchayat).
+
+**Common errors**
+- Mixing block and district tiers.
+
+> **🧠 Mnemonic — tiers**
+> **"G-P-Z"** — Gram, Panchayat samiti, Zila — "Village, Block, District"
+> *Why it sticks:* bottom-up order.
+
+### A8.4 Urban local bodies
+
+**Definition.** **Urban local bodies** govern towns and cities.
+
+**Key facts**
+1. Types: Municipal Corporation (large cities), Municipality (smaller towns), Nagar Panchayat (transitional areas).
+2. Headed by Mayor (corporation) or Chairperson; Commissioner is the executive officer.
+3. Wards committees in cities of 3 lakh+.
+4. Functions: water, sanitation, planning, public health.
+
+**Worked example.** *Q: Who heads a municipal corporation?* A: Mayor, with the Commissioner as chief executive.
+
+**Common errors**
+- Confusing Mayor and Commissioner.
+
+> **🧠 Mnemonic — size ladder**
+> **"N-M-C"** — Nagar panchayat, Municipality, Corporation
+> *Why it sticks:* smallest to largest.
+
+### A8.5 Implementation and challenges
+
+**Definition.** Implementation covers how far the amendments work in practice.
+
+**Key facts**
+1. Mixed outcomes: more women and weaker sections in office.
+2. Challenges: lack of funds, functions and functionaries (the "three Fs"), state reluctance, dominance by officials, "sarpanch-pati" proxies.
+3. Gram Sabhas not always active.
+4. Variation across states.
+
+**Worked example.** *Q: Why weak finances?* A: Limited taxing powers and dependence on grants.
+
+**Common errors**
+- Claiming amendments solved all problems.
+
+> **🧠 Mnemonic — three Fs**
+> **"Funds, Functions, Functionaries"**
+> *Why it sticks:* triple F.
+
+---
+
+## Chapter A9 — Constitution as a Living Document
+
+### A9.1 Are constitutions static
+
+**Definition.** A constitution is **living** when it adapts to change while retaining its core.
+
+**Key facts**
+1. Rigid constitutions risk becoming obsolete; very flexible ones lose stability.
+2. India's Constitution has been amended many times (over 100 amendments).
+3. Change is driven by social needs, court rulings and politics.
+4. Nehru and Ambedkar saw it as a document that should grow.
+
+**Worked example.** *Q: Why must constitutions change?* A: Society, technology and values evolve.
+
+**Common errors**
+- Assuming amendments imply failure.
+
+> **🧠 Mnemonic — balance**
+> **"Bend, don't break"**
+> *Why it sticks:* an easy image.
+
+### A9.2 Procedures of amendment
+
+**Definition.** **Amendment** (Art 368) is the process of altering the Constitution.
+
+**Key facts**
+1. Three methods: (a) simple majority (e.g. new states, citizenship), (b) special majority (two-thirds of members present and voting plus majority of total membership) for most provisions, (c) special majority plus ratification by at least half of the states (federal matters).
+2. A bill is introduced in either House (not state legislatures), and the President must assent.
+3. Ratification applies to election of the President, Union-state relations, representation of states, etc.
+
+**Worked example.** *Q: Is state ratification always needed?* A: No, only for federal matters.
+
+**Common errors**
+- Thinking state legislatures can initiate amendments.
+
+> **🧠 Mnemonic — three routes**
+> **"S-S-R"** — Simple, Special, Special-plus-Ratification
+> *Why it sticks:* increasing difficulty.
+
+### A9.3 Contents of amendments
+
+**Definition.** Amendments fall into **technical**, **different interpretation** and **political consensus** categories.
+
+**Key facts**
+1. Technical or minor changes (age of judges).
+2. Disputes between Parliament and judiciary (24th, 25th, 42nd amendments).
+3. Reflecting political consensus (73rd/74th, 61st, 86th).
+4. 42nd Amendment (1976) is called a "mini-constitution".
+5. 44th Amendment (1978) reversed some excesses.
+
+**Worked example.** *Q: Example of consensus amendment?* A: 61st reducing voting age to 18.
+
+**Common errors**
+- Treating all amendments as political.
+
+> **🧠 Mnemonic — categories**
+> **"T-I-C"** — Technical, Interpretation, Consensus
+> *Why it sticks:* tic-tac.
+
+### A9.4 Basic structure doctrine
+
+**Definition.** The **basic structure doctrine** holds that Parliament may amend the Constitution but cannot destroy its essential features.
+
+**Key facts**
+1. *Golaknath* (1967) denied Parliament power to amend FRs; *Kesavananda Bharati v. State of Kerala* (1973) laid down the basic structure.
+2. Examples: supremacy of the Constitution, republican and democratic form, secularism, federalism, separation of powers, judicial review.
+3. Reaffirmed in *Minerva Mills* (1980).
+4. The list of basic features is not fixed.
+
+**Worked example.** *Q: What did Kesavananda hold?* A: Parliament has wide power to amend but not to alter the basic structure.
+
+**Common errors**
+- Thinking "basic structure" is written in the text.
+
+> **🧠 Mnemonic — landmark cases**
+> **"G-K-M"** — Golaknath (1967), Kesavananda (1973), Minerva Mills (1980)
+> *Why it sticks:* ascending dates.
+
+### A9.5 The Constitution as a living document
+
+**Definition.** The Constitution **lives** through amendment, interpretation and conventions.
+
+**Key facts**
+1. Courts interpret rights widely.
+2. Conventions arise (coalition governments).
+3. Public participation: protests and movements.
+4. Its flexibility has allowed it to survive for over seven decades.
+
+**Worked example.** *Q: How does the Constitution adapt?* A: By amendments, judicial interpretation and practices.
+
+**Common errors**
+- Missing conventions.
+
+> **🧠 Mnemonic — ways of change**
+> **"A-I-C"** — Amendment, Interpretation, Convention
+> *Why it sticks:* a three-letter list.
+
+---
+
+## Chapter A10 — The Philosophy of the Constitution
+
+### A10.1 What is meant by philosophy of the Constitution
+
+**Definition.** The **philosophy** is the set of values and ideals behind the text, expressed in the Preamble.
+
+**Key facts**
+1. Found in the Preamble and rights.
+2. Values: liberty, equality, fraternity, justice.
+3. The Constitution is a means of transforming society.
+4. Guides interpretation.
+
+**Worked example.** *Q: Where is the philosophy written?* A: The Preamble.
+
+**Common errors**
+- Reading philosophy as political party ideology.
+
+> **🧠 Mnemonic — Preamble values**
+> **"J-L-E-F"** — Justice, Liberty, Equality, Fraternity
+> *Why it sticks:* four words that open the ideals.
+
+### A10.2 Political philosophy behind the Constitution
+
+**Definition.** The Constitution reflects **liberal-democratic, egalitarian and diversity-respecting** thought, in line with the national movement.
+
+**Key facts**
+1. Individual freedom and social justice.
+2. Respect for diversity and group rights.
+3. Secularism (equal respect, principled distance).
+4. Universal franchise.
+5. Federalism and national unity.
+
+**Worked example.** *Q: Name two philosophical ideas.* A: Individual freedom and social justice.
+
+**Common errors**
+- Treating it as an imitation of the West alone.
+
+> **🧠 Mnemonic — values**
+> **"I-S-D-S-U-F"** — Individual freedom, Social justice, Diversity, Secularism, Universal franchise, Federalism
+> *Why it sticks:* list in textbook order.
+
+### A10.3 Procedural achievements
+
+**Definition.** **Procedural achievements** are the ways the Constitution reconciles differences via rules.
+
+**Key facts**
+1. Built on consensus and accommodation in the Constituent Assembly.
+2. Provides rules for amendment, elections, rights.
+3. Faith in democratic processes.
+4. Balances stability and change.
+
+**Worked example.** *Q: A procedural achievement?* A: Decisions through debate and consensus.
+
+**Common errors**
+- Calling it only substantive.
+
+> **🧠 Mnemonic — procedural method**
+> **"D-C-A"**
+> D — Debate
+> C — Consensus
+> A — Accommodation
+> *Why it sticks:* the three steps to a decision.
+
+### A10.4 Criticisms
+
+**Definition.** **Criticisms** are objections raised against the Constitution.
+
+**Key facts**
+1. "Borrowed": drawn from foreign sources.
+2. Not fully representative: the Assembly was not elected by universal franchise.
+3. Too centralised, too long, un-Indian.
+4. Hostile to some claims of community rights.
+
+**Worked example.** *Q: Answer to "borrowed" criticism?* A: Ideas were adapted to Indian conditions, using the freedom struggle's values.
+
+**Common errors**
+- Treating criticism as rejection.
+
+> **🧠 Mnemonic — four charges**
+> **"B-R-C-U"** — Borrowed, Representative?, Centralised, Un-Indian
+> *Why it sticks:* tick them off.
+
+### A10.5 Limitations
+
+**Definition.** **Limitations** are gaps in the Constitution's handling of issues.
+
+**Key facts**
+1. Tension between group and individual rights (e.g. personal laws).
+2. Gender justice within the family limited initially.
+3. Centralisation and unity-vs-diversity tensions.
+4. Debate over socio-economic rights being non-justiciable.
+
+> ⚠️ Unverified — the textbook's list of limitations is summarised; confirm exact wording.
+
+**Worked example.** *Q: A limitation?* A: Social-economic rights not directly enforceable.
+
+**Common errors**
+- Overstating the Constitution's failings.
+
+> **🧠 Mnemonic — gaps**
+> **"G-G-C-E"** — Gender, Group rights, Centralisation, Economic rights
+> *Why it sticks:* repeating G's.
+
+---
+
+# PART B — POLITICAL THEORY
+
+> ⚠️ Unverified — the syllabus's Part B weightage list also names "Development", but the chapter table lists nine chapters (1-9) and gives no Development sub-topics. These notes follow the nine-chapter table; add a Development section only after checking the official 2026-27 PDF.
+
+## Chapter B1 — Political Theory: An Introduction
+
+### B1.1 What is politics
+
+**Definition.** **Politics** is the activity concerned with collective decision-making, power and the organisation of public life; Aristotle called man "a political animal".
+
+**Key facts**
+1. Narrow view: what governments, parties and politicians do.
+2. Broad view: all processes by which people make decisions affecting their common life, including debates, protest and reform.
+3. Politics involves conflict and cooperation, power and public good.
+4. Politics shapes how resources and opportunities are distributed.
+
+**Worked example.** *Q: Why is politics more than elections?* A: Communities decide rules and resources continuously in many settings.
+
+**Common errors**
+- Treating politics as only "dirty" party politics.
+
+> **🧠 Mnemonic — core of politics**
+> **"P-P-D"** — Power, Public good, Decisions
+> *Why it sticks:* three nouns.
+
+### B1.2 What is political theory
+
+**Definition.** **Political theory** is the systematic reflection on the ideas and values that guide political life, such as freedom, equality, justice and rights.
+
+**Key facts**
+1. It examines concepts, clarifies meanings and tests arguments.
+2. It asks what rules and institutions should be, not just what they are.
+3. It draws on philosophy, history and practice.
+4. It informs institutions such as constitutions.
+
+**Worked example.** *Q: A question of political theory?* A: "What is the right balance between freedom and equality?"
+
+**Common errors**
+- Confusing theory with a party's programme.
+
+> **🧠 Mnemonic — job of theory**
+> **"C-C-T"** — Clarify, Compare, Test
+> *Why it sticks:* three actions on every concept.
+
+### B1.3 Putting political theory to practice
+
+**Definition.** Practising political theory means applying concepts to real debates and public issues.
+
+**Key facts**
+1. Theorists engage in public debate (e.g. over rights and equality).
+2. Citizens use concepts to evaluate laws.
+3. Concepts are contested, e.g. different readings of freedom.
+4. Debates in the Constituent Assembly applied such concepts.
+
+**Worked example.** *Q: How do we apply theory?* A: By judging whether a law treats people as equals.
+
+**Common errors**
+- Thinking theory has no practical use.
+
+> **🧠 Mnemonic — "Debate, Decide, Do"**
+> D — Debate the concept, D — Decide a position, D — Do (apply)
+> *Why it sticks:* three Ds.
+
+### B1.4 Why should we study it
+
+**Definition.** Studying political theory builds **reasoned**, informed citizens.
+
+**Key facts**
+1. Develops critical thinking and informed opinion.
+2. Helps prevent prejudice and slogans.
+3. Prepares citizens to participate and debate.
+4. Gives tools to question and defend values.
+
+**Worked example.** *Q: Benefit of study?* A: Evaluating political claims instead of accepting them blindly.
+
+**Common errors**
+- Seeing it as memorising names.
+
+> **🧠 Mnemonic — benefits**
+> **"T-I-P"** — Think, Inform, Participate
+> *Why it sticks:* a "tip" for citizens.
+
+---
+
+## Chapter B2 — Freedom
+
+### B2.1 The ideal of freedom
+
+**Definition.** **Freedom** is the absence of constraints and the ability to make one's own choices and develop one's potential.
+
+**Key facts**
+1. Two aspects: absence of external constraints and expansion of capacity to realise one's goals.
+2. Freedom struggles: Nelson Mandela's "long walk to freedom", Aung San Suu Kyi's "Freedom from Fear".
+3. Gandhi's *Hind Swaraj* (1909) linked freedom with self-rule.
+4. Freedom matters for dignity and development.
+
+**Worked example.** *Q: Define freedom.* A: Absence of constraints plus capacity to act.
+
+**Common errors**
+- Equating freedom with doing anything one likes.
+
+> **🧠 Mnemonic — two halves**
+> **"A-C"** — Absence of constraints, Capacity to act
+> *Why it sticks:* AC cools both sides.
+
+### B2.2 Sources of constraints
+
+**Definition.** **Constraints** on freedom arise from domination, external control and social inequality.
+
+**Key facts**
+1. Domination: colonial rule, authoritarian states.
+2. Caste and gender oppression; poverty.
+3. Laws may restrain freedom, but justified limits protect others.
+4. Constraints can be political, economic or social.
+
+**Worked example.** *Q: Is every restraint bad?* A: No; laws that protect others are justified.
+
+**Common errors**
+- Counting only state constraints.
+
+> **🧠 Mnemonic — sources**
+> **"D-C-P-L"** — Domination, Caste/gender, Poverty, Laws
+> *Why it sticks:* four-item chain.
+
+### B2.3 The harm principle
+
+**Definition.** **Harm principle**: the only justification for restricting a person's liberty is to prevent harm to others (John Stuart Mill, *On Liberty*, 1859).
+
+**Key facts**
+1. Mill separated **self-regarding** actions (affect only the person) from **other-regarding** actions (affect others).
+2. Society may restrict only other-regarding actions that cause harm.
+3. Shields freedom of thought and expression.
+4. Limits: defining harm is contested.
+
+**Worked example.** *Q: May the state stop a person from harming only themselves?* A: By Mill, no; it can only advise.
+
+**Common errors**
+- Assuming offence equals harm.
+
+> **🧠 Mnemonic — Mill's test**
+> **"Hurt Others? Then restrain."**
+> *Why it sticks:* the one question.
+
+### B2.4 Negative and positive liberty
+
+**Definition.** **Negative liberty** is freedom from interference; **positive liberty** is freedom to develop and act, requiring conditions and capacity (Isaiah Berlin's distinction).
+
+**Key facts**
+1. Negative: area where a person is left alone; the state should minimise interference.
+2. Positive: requires education, health and resources; supports state action.
+3. Both are needed in a free society.
+4. Example: right to speech (negative) and right to education (positive).
+
+**Worked example.** *Q: Which liberty needs state help?* A: Positive liberty, e.g. access to schooling.
+
+**Common errors**
+- Treating "negative" as "bad".
+
+> **🧠 Mnemonic — which is which**
+> **"N = Not interfered; P = Provided"**
+> *Why it sticks:* N and P as first letters of the idea.
+
+---
+
+## Chapter B3 — Equality
+
+### B3.1 Significance of equality
+
+**Definition.** **Equality** means all people have equal worth and equal claim to rights and opportunities, regardless of birth.
+
+**Key facts**
+1. Basis of democracy and justice movements: French Revolution, anti-colonial and anti-caste struggles.
+2. Equality does not mean sameness.
+3. Treating people as equals can need differential treatment.
+4. Principles: equal respect and equal opportunity.
+
+**Worked example.** *Q: Is equality sameness?* A: No; it demands equal worth and fair opportunities.
+
+**Common errors**
+- Treating equality as uniformity.
+
+> **🧠 Mnemonic — "E-W-O"** Equal Worth, Opportunities
+> *Why it sticks:* two meanings in one word.
+
+### B3.2 Natural and social inequalities
+
+**Definition.** **Natural inequalities** arise from differing talents; **social inequalities** are created by society (caste, wealth).
+
+**Key facts**
+1. Natural: ability, aptitude.
+2. Social: birth, class, gender, race.
+3. Social ones can be and should be reduced.
+4. The distinction is contested.
+
+**Worked example.** *Q: Is poverty natural?* A: No, social.
+
+**Common errors**
+- Treating all differences as natural.
+
+> **🧠 Mnemonic — "Nature gives, Society makes"**
+> *Why it sticks:* verbs per type.
+
+### B3.3 Three dimensions — political, social, economic
+
+**Definition.** Equality has **political**, **social** and **economic** dimensions.
+
+**Key facts**
+1. Political: equal citizenship, one person one vote, civil liberties.
+2. Social: equal opportunities in health, education and public life; reducing discrimination.
+3. Economic: reducing disparities of wealth and income; class issues.
+4. Equality of opportunity versus outcome.
+
+**Worked example.** *Q: Example of political equality?* A: Universal adult franchise.
+
+**Common errors**
+- Treating legal equality as sufficient.
+
+> **🧠 Mnemonic — "P-S-E"** Political, Social, Economic
+> *Why it sticks:* three-word chain.
+
+### B3.4 Feminism and Marxism
+
+**Definition.** **Feminism** is the theory against sexual inequality (patriarchy); **Marxism** sees economic class inequality as the root of injustice.
+
+**Key facts**
+1. Feminism: public-private divide, domestic labour, patriarchy; calls for equal rights.
+2. Marxism: Karl Marx; capitalism produces class inequality; equality needs control of production.
+3. Liberals favour equal opportunity.
+4. Both challenge assumptions of "natural" differences.
+
+**Worked example.** *Q: Marxist cause of inequality?* A: Unequal ownership of property.
+
+**Common errors**
+- Equating feminism with anti-men.
+
+> **🧠 Mnemonic — "F = Family-gender; M = Money-class"**
+> *Why it sticks:* initial letter ties to focus.
+
+### B3.5 Affirmative action
+
+**Definition.** **Affirmative action** is policies giving preference to disadvantaged groups to correct historic inequality.
+
+**Key facts**
+1. India: reservation for SC, ST, OBC in education and jobs; Art 15(4), 16(4).
+2. Aims: compensate for discrimination and ensure representation.
+3. Debates: merit, creamy layer, economic criteria (EWS 10%, 103rd Amendment, 2019).
+4. Complement to formal equality.
+
+**Worked example.** *Q: Why needed?* A: Equal rules alone cannot undo centuries of exclusion.
+
+**Common errors**
+- Calling it charity; it is a justice measure.
+
+> **🧠 Mnemonic — "S-S-O-E"** SC, ST, OBC, EWS
+> *Why it sticks:* four groups in a row.
+
+---
+
+## Chapter B4 — Social Justice
+
+### B4.1 What is justice
+
+**Definition.** **Justice** means giving each person their due.
+
+**Key facts**
+1. Plato's *Republic*: justice as each part doing its role.
+2. Kant: respect people as ends in themselves.
+3. Ancient Indian concepts: dharma.
+4. Justice includes fair procedures and fair outcomes.
+
+**Worked example.** *Q: Define justice.* A: Giving each person what they are due.
+
+**Common errors**
+- Confusing justice with law.
+
+> **🧠 Mnemonic — "Due to each"** (Justice = suum cuique)
+> *Why it sticks:* the Latin tag is easy.
+
+### B4.2 Equal treatment for equals
+
+**Definition.** The principle that people alike in relevant respects must be treated alike.
+
+**Key facts**
+1. Equal rights as citizens, no discrimination by caste, sex or religion.
+2. Equal pay for equal work.
+3. Differences are relevant only when justified.
+
+**Worked example.** *Q: Example?* A: Equal wages for similar work.
+
+**Common errors**
+- Applying to all differences.
+
+> **🧠 Mnemonic — "Same work, same pay"**
+> *Why it sticks:* a slogan.
+
+### B4.3 Proportionate justice
+
+**Definition.** Rewards or penalties should be in proportion to effort, merit or wrongdoing.
+
+**Key facts**
+1. Applies to exams, wages and punishment.
+2. Hard to measure effort versus talent.
+3. Needs a standard of relevance.
+
+**Worked example.** *Q: Example?* A: Higher marks for better answers.
+
+**Common errors**
+- Ignoring unequal starting points.
+
+> **🧠 Mnemonic — "More effort, more reward"**
+> *Why it sticks:* a proportional ratio.
+
+### B4.4 Special needs
+
+**Definition.** Justice may need special help for people with disabilities or disadvantages.
+
+**Key facts**
+1. Principle of recognising special needs.
+2. Examples: disability access, reservations.
+3. Balance with equal treatment.
+
+**Worked example.** *Q: Why ramps?* A: Equal access needs special provision.
+
+**Common errors**
+- Calling it unfair favouritism.
+
+> **🧠 Mnemonic — "Equal outcome sometimes needs unequal help"**
+> *Why it sticks:* a paradox.
+
+### B4.5 Just distribution
+
+**Definition.** **Just distribution** concerns how goods, resources and burdens are shared fairly.
+
+**Key facts**
+1. Principles: equal share, need, merit.
+2. Ensure minimum basic conditions for all.
+3. Markets and the state both have roles.
+
+**Worked example.** *Q: A rule of fair sharing?* A: Meeting basic needs before extra rewards.
+
+**Common errors**
+- Equal shares are always just.
+
+> **🧠 Mnemonic — "E-N-M"** Equality, Need, Merit
+> *Why it sticks:* three yardsticks.
+
+### B4.6 John Rawls' theory of justice
+
+**Definition.** **Rawls** (*A Theory of Justice*, 1971) argued that just principles are those chosen behind a **veil of ignorance**, not knowing one's own position in society.
+
+**Key facts**
+1. People choose rules without knowing their class, gender, talent or religion.
+2. Reasoning impartially, they would favour fair equality and protection of the least advantaged.
+3. Justice as fairness.
+4. Two principles commonly cited: equal basic liberties; inequalities allowed only if they benefit the least advantaged.
+
+**Worked example.** *Q: Why the veil?* A: It forces impartial choices.
+
+**Common errors**
+- Thinking it means everyone must be equal.
+
+> **🧠 Mnemonic — "Veil = Blind to self"**
+> *Why it sticks:* blindfolded designers.
+
+### B4.7 Pursuing social justice
+
+**Definition.** Means by which society and state seek a fairer distribution and equal opportunity.
+
+**Key facts**
+1. Free-market view vs state-led redistribution.
+2. Policies: education, health, minimum wages, reservations.
+3. Role of citizen participation.
+4. Debates over how far the state should intervene.
+
+**Worked example.** *Q: A means?* A: Public education and welfare schemes.
+
+**Common errors**
+- Believing markets alone provide justice.
+
+> **🧠 Mnemonic — "S-M-P"** State, Market, People
+> *Why it sticks:* three actors.
+
+---
+
+## Chapter B5 — Rights
+
+### B5.1 What are rights
+
+**Definition.** **Rights** are claims of individuals recognised by society or the state as necessary for a good and dignified life.
+
+**Key facts**
+1. Essential for personal development.
+2. A claim needs to be reasonable and recognised.
+3. Rights must apply to all, and can be limited by the harm to others.
+4. Rights are about "what" is due.
+
+**Worked example.** *Q: Is every wish a right?* A: No.
+
+**Common errors**
+- Treating demands as rights.
+
+> **🧠 Mnemonic — "Claims that Count"**
+> *Why it sticks:* two words.
+
+### B5.2 Where do rights come from
+
+**Definition.** Rights arise from nature, law and social agreement.
+
+**Key facts**
+1. Natural-rights theory (Locke): life, liberty, property.
+2. Legal view: rights come from the state.
+3. Modern: society's recognition; UN Declaration of Human Rights (1948).
+4. Human rights are universal.
+
+**Worked example.** *Q: Who gave natural rights theory?* A: Locke.
+
+**Common errors**
+- Equating natural with legal.
+
+> **🧠 Mnemonic — "L-L-P"** Life, Liberty, Property
+> *Why it sticks:* Locke's triple.
+
+### B5.3 Legal rights and the state
+
+**Definition.** The state gives **legal protection** to rights but may also violate them.
+
+**Key facts**
+1. State protects rights through constitutions and courts.
+2. Rights restrain state power.
+3. Abuse needs checks: judiciary, media, citizens.
+4. Rights and state are in a relationship of protection and caution.
+
+**Worked example.** *Q: How are rights protected?* A: Courts, constitutional guarantees.
+
+**Common errors**
+- Assuming the state never violates rights.
+
+> **🧠 Mnemonic — "Protector and Potential violator"**
+> *Why it sticks:* two roles.
+
+### B5.4 Kinds of rights
+
+**Definition.** Rights are classified as **political**, **civil** and **economic** (also social and cultural).
+
+**Key facts**
+1. Civil: life, liberty, equality before law, expression.
+2. Political: vote, contest elections, hold office.
+3. Economic and social: work, education, social security.
+4. Cultural: language and religion preservation.
+
+**Worked example.** *Q: Vote is?* A: Political right.
+
+**Common errors**
+- Putting right to work in political.
+
+> **🧠 Mnemonic — "C-P-E"** Civil, Political, Economic
+> *Why it sticks:* "CPE" abbreviation.
+
+### B5.5 Rights and responsibilities
+
+**Definition.** Rights come with **responsibilities** to others and the community.
+
+**Key facts**
+1. One person's right is another's duty to respect.
+2. Responsibilities to preserve rights of all, to the state and the environment.
+3. Rights can be limited in public interest.
+4. Duties aid shared life.
+
+**Worked example.** *Q: Right to free speech, duty?* A: Not to harm others.
+
+**Common errors**
+- Making rights conditional on duties.
+
+> **🧠 Mnemonic — "Rights R my Responsibilities"**
+> *Why it sticks:* the pun.
+
+---
+
+## Chapter B6 — Citizenship
+
+### B6.1 Full and equal membership
+
+**Definition.** **Citizenship** is full and equal membership of a political community.
+
+**Key facts**
+1. Brings rights and duties.
+2. In India, Part II (Arts 5-11) and the Citizenship Act 1955.
+3. Citizens are entitled to protection by the state.
+4. Contested by migrants, refugees.
+
+**Worked example.** *Q: What is citizenship?* A: Full legal membership of a state.
+
+**Common errors**
+- Equating residents with citizens.
+
+> **🧠 Mnemonic — "R-D-P"** Rights, Duties, Protection
+> *Why it sticks:* three attached.
+
+### B6.2 Equal rights
+
+**Definition.** Citizens are entitled to equal civil, political and social rights.
+
+**Key facts**
+1. T. H. Marshall: civil, political and social rights.
+2. Welfare rights reduce inequality.
+3. Citizenship needs social equality.
+
+**Worked example.** *Q: Marshall's three?* A: Civil, political, social.
+
+**Common errors**
+- Skipping social rights.
+
+> **🧠 Mnemonic — "C-P-S"** Civil, Political, Social
+> *Why it sticks:* short.
+
+### B6.3 Citizen and nation
+
+**Definition.** The link between belonging to a **nation** and being a **citizen**.
+
+**Key facts**
+1. Nation-states often tie citizenship to membership.
+2. Debates on who belongs: by birth, descent, naturalisation.
+3. Plural societies need inclusive citizenship.
+4. Cultural minorities claim equal status.
+
+**Worked example.** *Q: How to become a citizen?* A: Birth, descent, registration, naturalisation (Indian law).
+
+**Common errors**
+- Saying nation = state.
+
+> **🧠 Mnemonic — "B-D-R-N"** Birth, Descent, Registration, Naturalisation
+> *Why it sticks:* four routes.
+
+### B6.4 Universal citizenship
+
+**Definition.** An ideal that everyone should have citizenship rights somewhere.
+
+**Key facts**
+1. Challenges: refugees, stateless people, migrants.
+2. Uneven rights for the undocumented.
+3. UN conventions on refugees.
+
+**Worked example.** *Q: Who is stateless?* A: A person without citizenship of any state.
+
+**Common errors**
+- Ignoring non-citizens' rights.
+
+> **🧠 Mnemonic — "Refugee, Migrant, Stateless"**
+> *Why it sticks:* three groups.
+
+### B6.5 Global citizenship
+
+**Definition.** The idea that people share rights and duties across borders.
+
+**Key facts**
+1. Globalisation, shared problems like climate and pandemics.
+2. Global institutions and human-rights norms.
+3. Critics: no global state.
+
+**Worked example.** *Q: Why global citizenship?* A: Problems cross borders.
+
+**Common errors**
+- Thinking it replaces national citizenship.
+
+> **🧠 Mnemonic — "Think global, act local"**
+> *Why it sticks:* a known slogan.
+
+---
+
+## Chapter B7 — Nationalism
+
+### B7.1 Nations and nationalism
+
+**Definition.** A **nation** is an "imagined community" (Benedict Anderson) united by shared beliefs, history, territory, culture and political ideals.
+
+**Key facts**
+1. Shared beliefs, history, territory, shared political ideals, common political identity.
+2. Nationalism arose in 18th-19th century Europe.
+3. Can unite (Italy, Germany) or divide.
+4. Not always based on one language or religion.
+
+**Worked example.** *Q: Define nation.* A: A community of people who see themselves as one.
+
+**Common errors**
+- Equating nation with ethnicity.
+
+> **🧠 Mnemonic — attributes of nation**
+> **"B-H-T-P-I"** → **"Big Hearts Take Pride In"** (Beliefs, History, Territory, Political ideals, Identity)
+> *Why it sticks:* a sentence in order.
+
+### B7.2 National self-determination
+
+**Definition.** The claim of a nation to form its own state.
+
+**Key facts**
+1. Principle used in the breakup of empires after 1918.
+2. Led to many new states.
+3. Problems: minorities, redrawn borders, conflicts.
+4. Alternatives: autonomy, federal arrangements.
+
+**Worked example.** *Q: Problem?* A: Small minorities in every new state.
+
+**Common errors**
+- Thinking each nation can have a state easily.
+
+> **🧠 Mnemonic — "One nation, one state?"**
+> *Why it sticks:* a question to examine.
+
+### B7.3 Nationalism and pluralism
+
+**Definition.** Nationalism must accommodate **pluralism** (diversity).
+
+**Key facts**
+1. Civic nationalism includes all citizens; ethnic one excludes.
+2. Rabindranath Tagore warned of narrow nationalism.
+3. Rights for minorities, cultural diversity.
+4. India's model: unity in diversity.
+
+**Worked example.** *Q: Tagore's view?* A: He criticised aggressive nationalism.
+
+**Common errors**
+- Branding all nationalism bad.
+
+> **🧠 Mnemonic — "Civic includes; Ethnic excludes"**
+> *Why it sticks:* a one-line contrast.
+
+---
+
+## Chapter B8 — Secularism
+
+### B8.1 What is secularism
+
+**Definition.** **Secularism** is the principle of equal respect for all religions and freedom of conscience, opposing religious domination.
+
+**Key facts**
+1. Inter-religious domination and intra-religious domination.
+2. Freedom of religion and equality.
+3. The state does not favour any faith.
+4. Not atheism.
+
+**Worked example.** *Q: Is secularism anti-religion?* A: No.
+
+**Common errors**
+- Equating with atheism.
+
+> **🧠 Mnemonic — "Two dominations"**
+> **"Inter and Intra"**
+> *Why it sticks:* two prefixes.
+
+### B8.2 What is a secular state
+
+**Definition.** A state that is neither theocratic nor establishes any religion.
+
+**Key facts**
+1. Separation from religious institutions.
+2. Ensures equal citizenship.
+3. Preamble contains "secular" (42nd Amendment, 1976).
+4. Arts 25-28 protect religion.
+
+**Worked example.** *Q: Which articles?* A: 25-28.
+
+**Common errors**
+- Thinking secular excludes any link with religion.
+
+> **🧠 Mnemonic — "25-28" religion** — "Twenty-five to twenty-eight, faith is free"
+> *Why it sticks:* a rhyme.
+
+### B8.3 The western and Indian models
+
+**Definition.** The **Western (US) model** keeps strict mutual exclusion of state and church; the **Indian model** uses **principled distance**, allowing intervention to promote equality.
+
+**Key facts**
+1. US: wall of separation; France: laicite.
+2. India: state aids religious institutions equally, reforms practices (untouchability abolition, Hindu code, temple entry).
+3. Both seek equal treatment.
+
+**Worked example.** *Q: Principled distance?* A: Engagement or distance depending on liberty and equality.
+
+**Common errors**
+- Treating India's as copy of West.
+
+> **🧠 Mnemonic — "Wall vs Window"**
+> West = Wall; India = Window
+> *Why it sticks:* wall blocks, window allows selective view.
+
+### B8.4 Criticisms of Indian secularism
+
+**Definition.** Objections to the Indian model and replies.
+
+**Key facts**
+1. Anti-religious? Reply: it treats all with equal respect.
+2. Western import? Reply: rooted in Indian traditions of tolerance and the freedom struggle.
+3. Minoritism? Reply: protects against majority domination.
+4. Interventionist? Reply: needed for reforms.
+5. Vote-bank politics: critics claim.
+
+**Worked example.** *Q: Western import charge?* A: Indian practice adapted historically.
+
+**Common errors**
+- Giving only the criticism without the reply.
+
+> **🧠 Mnemonic — "A-W-M-I-V"** Anti-religious, Western, Minoritism, Interventionist, Vote-bank
+> *Why it sticks:* five labels.
+
+---
+
+## Chapter B9 — Peace
+
+### B9.1 What is peace
+
+**Definition.** **Peace** is not only the absence of war but the presence of justice and freedom from structural violence.
+
+**Key facts**
+1. Negative peace: no war.
+2. Positive peace: justice, equality.
+3. Structural violence: harm built into social structures (poverty, caste).
+4. Peace is a process.
+
+**Worked example.** *Q: Peace beyond no war?* A: Justice and well-being.
+
+**Common errors**
+- Thinking peace equals silence.
+
+> **🧠 Mnemonic — "Negative = No war; Positive = Presence of justice"**
+> *Why it sticks:* N and P.
+
+### B9.2 Can violence ever promote peace
+
+**Definition.** The debate on whether force can secure peace.
+
+**Key facts**
+1. Just-war and security arguments.
+2. Pacifism and Gandhi: violence breeds violence.
+3. Violence often has lasting costs.
+4. Non-violent resistance.
+
+**Worked example.** *Q: Gandhi's view?* A: Means shape ends; nonviolence.
+
+**Common errors**
+- Ignoring structural violence.
+
+> **🧠 Mnemonic — "Means = Ends"**
+> *Why it sticks:* Gandhi's point.
+
+### B9.3 Approaches to peace
+
+**Definition.** Approaches differ on how to secure peace.
+
+**Key facts**
+1. Realist: balance of power, state security.
+2. Cooperative or liberal: institutions and trade.
+3. Gandhian and transformational: change in hearts and structures.
+
+> ⚠️ Unverified — the textbook's exact grouping of approaches is paraphrased; check wording.
+
+**Worked example.** *Q: A cooperative approach?* A: The United Nations.
+
+**Common errors**
+- Treating one approach as complete.
+
+> **🧠 Mnemonic — "R-C-G"** Realist, Cooperative, Gandhian
+> *Why it sticks:* three labels.
+
+### B9.4 Contemporary challenges
+
+**Definition.** Present-day threats to peace.
+
+**Key facts**
+1. Terrorism, armed conflicts and nuclear weapons.
+2. Inequality, poverty, climate stress.
+3. Refugee flows and ethnic conflict.
+4. Roles of the UN and regional organisations.
+
+**Worked example.** *Q: A challenge?* A: Terrorism.
+
+**Common errors**
+- Seeing only military threats.
+
+> **🧠 Mnemonic — "T-N-I-C"** Terrorism, Nuclear arms, Inequality, Climate
+> *Why it sticks:* four tough forces.
+
+---
+
+## § Mnemonics Master List
+
+| # | Encodes | Trigger | Expansion |
+|---|---|---|---|
+| 1 | sources of the Constitution | "B-U-I-A-C" | B — Britain: parliamentary system; U — USA: fundamental rights, judicial review; I — Ireland: DPSP; A — Australia: concurrent list; C — Canada: strong-centre federation |
+| 2 | key persons | "P-A-N-R" | P — Prasad (President); A — Ambedkar (Drafting Committee); N — Nehru (Objectives Resolution); R — Rau (Adviser) |
+| 3 | features | "P-F-R-J" | P — Parliamentary system; F — Federal structure; R — Rights; J — independent Judiciary |
+| 4 | functions | "C-A-L-A": Coordination, Assurance, Limits, Aspirations |  |
+| 5 | pillars of authority | "P-L-C": People, Legitimacy, Consensus |  |
+| 6 | six Fundamental Rights | "E-F-E-R-C-R" → "Every Fox Eats Raw Cheese Regularly" | E — Equality; F — Freedom; E — against Exploitation; R — Religion; C — Cultural and educational; R — constitutional Remedies |
+| 7 | groups of DPSP | "S-G-L" — Socialist, Gandhian, Liberal |  |
+| 8 | dates | "76 put duties; 2002 added the eleventh" |  |
+| 9 | contrast | "F-Fight, D-Direct": FR = enforceable by fight in court; DPSP = direction. |  |
+| 10 | five writs | "Her Majesty Prefers Cold Quiet" | H — Habeas corpus, M — Mandamus, P — Prohibition, C — Certiorari, Q — Quo warranto |
+| 11 | marks of a good election | "F-S-C-V": Free, Secret, Competitive, Voter's choice |  |
+| 12 | which system where | "FPTP for the People, PR for the Peers" | FPTP — Lok Sabha, Assemblies; PR (STV) — Rajya Sabha, President/VP |
+| 13 | who is reserved | "S-S-W": SC, ST, Women |  |
+| 14 | ECI jobs | "R-S-C-M": Rolls, Symbols, Conduct code, Monitoring |  |
+| 15 | reform list | "E-N-A-D": EVM, NOTA, Anti-defection, Disclosure |  |
+| 16 | contrast | "Parl-Responsible, Pres-Fixed" | Parliamentary: responsible to the House; Presidential: fixed term |
+| 17 | President's powers | "E-L-F-J-M-E" → "Every Lion Fights Just Many Enemies" | E — Executive, L — Legislative, F — Financial, J — Judicial, M — Military, E — Emergency |
+| 18 | ranks | "C-M-D" — Cabinet, Ministers of State, Deputy |  |
+| 19 | features | "N-A-P" — Neutral, Anonymous, Permanent |  |
+| 20 | functions | "L-C-F-D": Legislate, Control, Finance, Debate |  |
+| 21 | houses | "L = People, R = States" |  |
+| 22 | ages | "25 for the Lok, 30 for the Raj" |  |
+| 23 | powers | "L-E-F-C-J": Legislative, Executive control, Financial, Constituent, Judicial |  |
+| 24 | stages | "I-D-C-V-O-A" → "I Did Cook Very Odd Apples" | I — Introduction, D — Discussion, C — Committee, V — Vote, O — Other house, A — Assent |
+| 25 | financial committees | "P-E-P" — Public accounts, Estimates, Public undertakings |  |
+| 26 | tools | "S-P-A-E" — Speaker, Privileges, Anti-defection, Ethics |  |
+| 27 | safeguards | "A-T-S-C" — Appointment, Tenure, Salary, Contempt |  |
+| 28 | SC jurisdictions | "O-A-A-W" — Original, Appellate, Advisory, Writ |  |
+| 29 | sources | "13-32-226" — "Thirteen, thirty-two, two-two-six" as a phone number for review |  |
+| 30 | attitudes | "Act or Restrain" — Activism acts; restraint holds back |  |
+| 31 | PIL | "P-I-L" — Public Interest Litigation | P — Public, I — Interest, L — Litigation |
+| 32 | Art 21 widened | "Maneka opened the door" |  |
+| 33 | federal features | "T-W-D-J" — Two levels, Written constitution, Division of powers, Judiciary |  |
+| 34 | unitary bias | "G-E-S-A" — Governor, Emergency, Single citizenship, All-India services |  |
+| 35 | lists | "U-D-S-C": Union = Defence; State = (Police, Agriculture); Concurrent = Education |  |
+| 36 | three relations | "L-A-F" — Legislative, Administrative, Financial |  |
+| 37 | 370 versus 371 | "370 = Jammu & Kashmir, 371 = the Others" |  |
+| 38 | date of abrogation | "5-8-2019" | 5 — day (5th), 8 — month (August), 2019 — year |
+| 39 | conflict areas | "A-N-R-G-L" — Autonomy, New states, Rivers, Governor, Language |  |
+| 40 | committees | "B-A-S" — Balwant (1957), Ashok (1977), Singhvi (1986) |  |
+| 41 | numbers | "73 Panchayat, 74 Urban; 29 and 18" |  |
+| 42 | tiers | "G-P-Z" — Gram, Panchayat samiti, Zila — "Village, Block, District" |  |
+| 43 | size ladder | "N-M-C" — Nagar panchayat, Municipality, Corporation |  |
+| 44 | three Fs | "Funds, Functions, Functionaries" |  |
+| 45 | balance | "Bend, don't break" |  |
+| 46 | three routes | "S-S-R" — Simple, Special, Special-plus-Ratification |  |
+| 47 | categories | "T-I-C" — Technical, Interpretation, Consensus |  |
+| 48 | landmark cases | "G-K-M" — Golaknath (1967), Kesavananda (1973), Minerva Mills (1980) |  |
+| 49 | ways of change | "A-I-C" — Amendment, Interpretation, Convention |  |
+| 50 | Preamble values | "J-L-E-F" — Justice, Liberty, Equality, Fraternity |  |
+| 51 | values | "I-S-D-S-U-F" — Individual freedom, Social justice, Diversity, Secularism, Universal franchise, Federalism |  |
+| 52 | procedural method | "D-C-A" | D — Debate; C — Consensus; A — Accommodation |
+| 53 | four charges | "B-R-C-U" — Borrowed, Representative?, Centralised, Un-Indian |  |
+| 54 | gaps | "G-G-C-E" — Gender, Group rights, Centralisation, Economic rights |  |
+| 55 | core of politics | "P-P-D" — Power, Public good, Decisions |  |
+| 56 | job of theory | "C-C-T" — Clarify, Compare, Test |  |
+| 57 | "Debate, Decide, Do" | D — Debate the concept, D — Decide a position, D — Do (apply) |  |
+| 58 | benefits | "T-I-P" — Think, Inform, Participate |  |
+| 59 | two halves | "A-C" — Absence of constraints, Capacity to act |  |
+| 60 | sources | "D-C-P-L" — Domination, Caste/gender, Poverty, Laws |  |
+| 61 | Mill's test | "Hurt Others? Then restrain." |  |
+| 62 | which is which | "N = Not interfered; P = Provided" |  |
+| 63 | "E-W-O" |  |  |
+| 64 | "Nature gives, Society makes" | *Why it sticks:* verbs per type. |  |
+| 65 | "P-S-E" |  |  |
+| 66 | "F = Family-gender; M = Money-class" | *Why it sticks:* initial letter ties to focus. |  |
+| 67 | "S-S-O-E" |  |  |
+| 68 | "Due to each" |  |  |
+| 69 | "Same work, same pay" | *Why it sticks:* a slogan. |  |
+| 70 | "More effort, more reward" | *Why it sticks:* a proportional ratio. |  |
+| 71 | "Equal outcome sometimes needs unequal help" | *Why it sticks:* a paradox. |  |
+| 72 | "E-N-M" |  |  |
+| 73 | "Veil = Blind to self" | *Why it sticks:* blindfolded designers. |  |
+| 74 | "S-M-P" |  |  |
+| 75 | "Claims that Count" | *Why it sticks:* two words. |  |
+| 76 | "L-L-P" |  |  |
+| 77 | "Protector and Potential violator" | *Why it sticks:* two roles. |  |
+| 78 | "C-P-E" |  |  |
+| 79 | "Rights R my Responsibilities" | *Why it sticks:* the pun. |  |
+| 80 | "R-D-P" |  |  |
+| 81 | "C-P-S" |  |  |
+| 82 | "B-D-R-N" |  |  |
+| 83 | "Refugee, Migrant, Stateless" | *Why it sticks:* three groups. |  |
+| 84 | "Think global, act local" | *Why it sticks:* a known slogan. |  |
+| 85 | attributes of nation | "B-H-T-P-I" → "Big Hearts Take Pride In" (Beliefs, History, Territory, Political ideals, Identity) |  |
+| 86 | "One nation, one state?" | *Why it sticks:* a question to examine. |  |
+| 87 | "Civic includes; Ethnic excludes" | *Why it sticks:* a one-line contrast. |  |
+| 88 | "Two dominations" | "Inter and Intra" |  |
+| 89 | "25-28" religion |  |  |
+| 90 | "Wall vs Window" | West = Wall; India = Window |  |
+| 91 | "A-W-M-I-V" |  |  |
+| 92 | "Negative = No war; Positive = Presence of justice" | *Why it sticks:* N and P. |  |
+| 93 | "Means = Ends" | *Why it sticks:* Gandhi's point. |  |
+| 94 | "R-C-G" |  |  |
+| 95 | "T-N-I-C" |  |  |
+
+---
+
+## Sources
+
+- NCERT, *Indian Constitution at Work*, Class XI, Chapters 1-10.
+- NCERT, *Political Theory*, Class XI, Chapters 1-9.
+- Parent syllabus: `../CBSE_Class-11_Humanities-Arts.md` §3.2.
+- Article numbers, amendment years and case names are standard reference facts; verify any flagged item against the latest NCERT edition.
