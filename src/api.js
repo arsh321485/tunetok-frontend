@@ -1,4 +1,10 @@
-const BASE = import.meta.env.VITE_API_URL || ""
+const BASE = (import.meta.env.VITE_API_URL || "").replace(/\/$/, "")
+
+export function mediaUrl(url) {
+  if (!url) return ""
+  if (/^https?:\/\//i.test(url)) return url
+  return `${BASE}${url.startsWith("/") ? url : `/${url}`}`
+}
 
 export function setToken(token) {
   if (token) localStorage.setItem("tt_token", token)

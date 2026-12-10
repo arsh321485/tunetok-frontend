@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react"
 import { Link, useLocation } from "react-router-dom"
-import { api } from "../api"
+import { api, mediaUrl } from "../api"
 import { useAuth } from "../auth"
 import { ErrorNote, Stage } from "../ui"
 
@@ -94,7 +94,7 @@ function SongCard({ song }) {
     <article className="card" style={{ display: "block" }}>
       <strong>{song.title}</strong>
       <p className="faint">{song.style} · {song.voice} · {song.detail}</p>
-      {song.audio_url ? <audio src={song.audio_url} controls onTimeUpdate={(e) => setTime(e.target.currentTime)} style={{ width: "100%" }} /> : <p className="faint">No audio file yet. The highlight below is estimated until ElevenLabs and Whisper are configured.</p>}
+      {song.audio_url ? <audio crossOrigin="anonymous" src={mediaUrl(song.audio_url)} controls onTimeUpdate={(e) => setTime(e.target.currentTime)} style={{ width: "100%" }} /> : <p className="faint">No audio file yet. The highlight below is estimated until ElevenLabs and Whisper are configured.</p>}
       <div>
         {(song.lyrics || "").split("\n").map((text) => (
           <p key={text} className={`lyric ${line && text.includes(line.word) ? "on" : ""}`}>{text}</p>

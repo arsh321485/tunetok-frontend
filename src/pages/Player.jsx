@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react"
 import { Link, useNavigate, useParams } from "react-router-dom"
-import { api } from "../api"
+import { api, mediaUrl } from "../api"
 import { ErrorNote, Stage, formatTime } from "../ui"
 
 const VOICES = [
@@ -57,7 +57,7 @@ export function Player() {
   useEffect(() => {
     api.item(id).then((data) => {
       setItem(data)
-      setAudioUrl(data.audio_url || "")
+      setAudioUrl(mediaUrl(data.audio_url || ""))
       setTime(0)
       setPlaying(false)
     }).catch((err) => setError(err.message))
@@ -203,6 +203,7 @@ export function Player() {
       {audioUrl ? (
         <audio
           ref={audioRef}
+          crossOrigin="anonymous"
           src={audioUrl}
           onTimeUpdate={onTime}
           onLoadedMetadata={(event) => setMediaDuration(event.target.duration || 0)}
