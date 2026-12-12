@@ -52,6 +52,7 @@ export function Player() {
   const [note, setNote] = useState("")
   const [audioUrl, setAudioUrl] = useState("")
   const [speed, setSpeed] = useState(1)
+  const [loop, setLoop] = useState(false)
   const [beatsOn, setBeatsOn] = useState(false)
 
   useEffect(() => {
@@ -82,7 +83,10 @@ export function Player() {
   const duration = mediaDuration || item.duration_seconds || 1
   const blocked = Boolean(audioUrl) && limit && time >= limit
   const lyricLines = (item.lyrics || "").split("\n").map((line) => line.trim()).filter(Boolean)
-  const lineIndex = lyricLines.length ? Math.min(lyricLines.length - 1, Math.floor((time / duration) * lyricLines.length)) : 0
+  const marks = Array.isArray(item.words) ? item.words.filter((mark) => mark && mark.line) : []
+  const lineIndex = marks.length === lyricLines.length
+    ? Math.max(0, marks.reduce((best, mark, index) => (Number(mark.t) <= time + 0.2 ? index : best), 0))
+    : (lyricLines.length ? Math.min(lyricLines.length - 1, Math.floor((time / duration) * lyricLines.length)) : 0)
   const rooms = PALACES[palace] || PALACES.Home
   const room = rooms[lineIndex % rooms.length]
   const currentLine = lyricLines[lineIndex] || "Listen"
@@ -170,7 +174,7 @@ export function Player() {
     <Stage>
       <div className="row">
         <button className="back" type="button" onClick={() => navigate(-1)} aria-label="Back">←</button>
-        <div className="grow"><p className="kicker">{audioUrl ? "Study song" : "Mnemonic notes"}</p><strong>{item.title}</strong></div>
+        <div className="grow"><p className="kicker">{audioUrl ? (item.genre_label ? `${item.genre_label}${item.genre_bpm ? ` · ${item.genre_bpm} BPM` : ""}` : "Study song") : "Mnemonic notes"}</p><strong>{item.title}</strong></div>
         <button className="btn-ghost" type="button" onClick={toggleStar}>{item.starred ? "★" : "☆"}</button>
       </div>
       <div className="card" style={{ display: "block", minHeight: audioOnly ? 120 : 220, background: audioOnly ? "#15151d" : "#1b2410" }}>
@@ -205,6 +209,7 @@ export function Player() {
           ref={audioRef}
           crossOrigin="anonymous"
           src={audioUrl}
+          loop={loop}
           onTimeUpdate={onTime}
           onLoadedMetadata={(event) => setMediaDuration(event.target.duration || 0)}
           onEnded={() => setPlaying(false)}
@@ -213,6 +218,7 @@ export function Player() {
       {blocked ? <div className="lock"><strong>30-second sample</strong><p className="faint">The rest of this track unlocks with Basic or Premium.</p><Link className="btn" to="/plan">See plans</Link></div> : null}
       <div className="seg">
         {[0.75, 1, 1.25, 1.5].map((value) => <button key={value} className={speed === value ? "on" : ""} type="button" onClick={() => { setSpeed(value); if (audioRef.current) audioRef.current.playbackRate = value }}>{value}x</button>)}
+        <button type="button" className={loop ? "on" : ""} onClick={() => setLoop((value) => !value)}>{loop ? "Loop on" : "Loop"}</button>
       </div>
       <div className="seg">
         <button type="button" className={panel === "version" ? "on" : ""} onClick={() => setPanel("version")}>Sound · {style}</button>
@@ -226,7 +232,7 @@ export function Player() {
             key={`${index}-${line}`}
             type="button"
             className={index === lineIndex ? "on" : ""}
-            onClick={() => seekTo((index / lyricLines.length) * duration)}
+            onClick={() => seekTo(marks[index] ? Number(marks[index].t) : (index / lyricLines.length) * duration)}
           >
             {line}
           </button>
@@ -242,7 +248,7 @@ export function Player() {
       {panel === "version" ? (
         <div className="sheet">
           <h2>Sound</h2>
-          <p className="lead">Colour the voice and the mix of this recording. The sung words do not change.</p>
+          <p className="lead">{item.genre_label ? `Recorded as ${item.genre_label}${item.genre_bpm ? ` at ${item.genre_bpm} BPM` : ""}. ` : ""}Colour the voice and the mix of this recording. The sung words do not change.</p>
           <p className="kicker">Voice colour</p>
           <div className="chips">{VOICES.map(([key, label]) => <button key={key} className={`chip ${voice === key ? "on" : ""}`} type="button" onClick={() => setVoice(key)}><b>{label}</b></button>)}</div>
           <p className="kicker">Music mix</p>

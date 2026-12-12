@@ -59,7 +59,7 @@ export function Home() {
       <h2>Free this week</h2>
       {(data?.free_this_week || []).map((item) => (
         <Link key={item.id} className="card" to={`/play/${item.id}`}>
-          <span className="grow"><strong>{item.title}</strong><small>{item.subject} · {item.has_audio ? formatTime(item.duration_seconds) : "Notes"}</small></span>
+          <span className="grow"><strong>{item.title}</strong><small>{item.subject} · {item.has_audio ? `${item.genre_label || "Song"}${item.genre_bpm ? ` · ${item.genre_bpm} BPM` : ""} · ${formatTime(item.duration_seconds)}` : "Notes"}</small></span>
         </Link>
       ))}
     </Stage>
@@ -120,9 +120,9 @@ export function Chapter() {
         <Link key={item.id} className="card" to={`/play/${item.id}`}>
           <span className="grow">
             <strong>{item.title}</strong>
-            <small>{item.hook || "Mnemonic notes"}</small>
+            <small>{item.hook || "Mnemonic notes"}{item.genre_label ? ` · ${item.genre_label}` : ""}</small>
           </span>
-          <span className="tag">{item.has_audio ? "Song" : "Notes"}</span>
+          <span className="tag">{item.has_audio ? (item.genre_label || "Song") : "Notes"}</span>
         </Link>
       ))}
     </Stage>
@@ -145,7 +145,7 @@ export function Library() {
       </div>
       {items.map((item) => (
         <Link key={item.id} className="card" to={`/play/${item.id}`}>
-          <span className="grow"><strong>{item.title}{item.starred ? " ★" : ""}</strong><small>{item.has_audio ? "Song" : "Notes"} · {item.subject}{item.hook ? ` · ${item.hook}` : ""}</small></span>
+          <span className="grow"><strong>{item.title}{item.starred ? " ★" : ""}</strong><small>{item.has_audio ? (item.genre_label || "Song") : "Notes"} · {item.subject}{item.hook ? ` · ${item.hook}` : ""}</small></span>
         </Link>
       ))}
       {!items.length ? <p className="faint">Nothing in this tab yet.</p> : null}

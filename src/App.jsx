@@ -39,6 +39,7 @@ export default function App() {
       <Route path="/" element={<Landing />} />
       <Route path="/legal/:page" element={<Legal />} />
       <Route path="/signup" element={<SignUp />} />
+      <Route path="/signin" element={<SignUp />} />
       <Route path="/code" element={<Code />} />
       <Route path="/consent/:token" element={<Consent />} />
       <Route path="/where" element={<Guard flexible><Where /></Guard>} />

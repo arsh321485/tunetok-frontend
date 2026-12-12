@@ -22,6 +22,7 @@ export default function Landing() {
           <a href="#videos">Videos</a>
           <a href="#pricing">Pricing</a>
           <a href="#faq">FAQ</a>
+          <Link to="/signin">Sign in</Link>
           <Link className="btn" to="/signup">Listen free</Link>
         </nav>
       </header>

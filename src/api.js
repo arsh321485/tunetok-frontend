@@ -11,9 +11,9 @@ export function setToken(token) {
   else localStorage.removeItem("tt_token")
 }
 
-export async function request(path, { method = "GET", body } = {}) {
+export async function request(path, { method = "GET", body, auth = true } = {}) {
   const headers = {}
-  const token = localStorage.getItem("tt_token")
+  const token = auth ? localStorage.getItem("tt_token") : ""
   if (token) headers.Authorization = `Token ${token}`
   if (body !== undefined) headers["Content-Type"] = "application/json"
   const response = await fetch(`${BASE}${path}`, {
@@ -24,6 +24,7 @@ export async function request(path, { method = "GET", body } = {}) {
   const text = await response.text()
   const data = text ? JSON.parse(text) : null
   if (!response.ok) {
+    if (response.status === 401 && String(data?.detail || "").toLowerCase().includes("invalid token")) setToken("")
     const error = new Error(data?.detail || "Something went wrong")
     error.status = response.status
     error.data = data
@@ -33,8 +34,8 @@ export async function request(path, { method = "GET", body } = {}) {
 }
 
 export const api = {
-  requestOtp: (body) => request("/api/auth/request-otp/", { method: "POST", body }),
-  verifyOtp: (body) => request("/api/auth/verify-otp/", { method: "POST", body }),
+  requestOtp: (body) => request("/api/auth/request-otp/", { method: "POST", body, auth: false }),
+  verifyOtp: (body) => request("/api/auth/verify-otp/", { method: "POST", body, auth: false }),
   me: () => request("/api/auth/me/"),
   saveMe: (body) => request("/api/auth/me/", { method: "PATCH", body }),
   saveTrack: (body) => request("/api/auth/track/", { method: "POST", body }),

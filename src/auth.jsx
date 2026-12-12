@@ -8,16 +8,19 @@ export function AuthProvider({ children }) {
   const [ready, setReady] = useState(false)
 
   async function refresh() {
-    if (!localStorage.getItem("tt_token")) {
+    const token = localStorage.getItem("tt_token")
+    if (!token) {
       setUser(null)
       setReady(true)
       return null
     }
     try {
       const me = await api.me()
+      if (localStorage.getItem("tt_token") !== token) return null
       setUser(me)
       return me
     } catch {
+      if (localStorage.getItem("tt_token") !== token) return null
       setToken("")
       setUser(null)
       return null

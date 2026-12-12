@@ -68,6 +68,7 @@ function subjectsFor(draft) {
 
 export function SignUp() {
   const navigate = useNavigate()
+  const signingIn = useLocation().pathname === "/signin"
   const [email, setEmail] = useState("")
   const [accepted, setAccepted] = useState(false)
   const [error, setError] = useState("")
@@ -92,8 +93,8 @@ export function SignUp() {
     <Stage>
       <form className="stack" onSubmit={submit} style={{ minHeight: "80vh" }}>
         <div className="logo">Tune<span>Tok</span></div>
-        <h1>Create your account</h1>
-        <p className="lead">Your email is your login. No password to remember: we send a code each time you sign in.</p>
+        <h1>{signingIn ? "Sign in" : "Create your account"}</h1>
+        <p className="lead">{signingIn ? "Enter the email on your account. We email a fresh code. There is no password." : "Your email is your login. No password to remember: we send a code each time you sign in."}</p>
         <label className="field">Email
           <input type="email" required value={email} placeholder="you@example.com" onChange={(e) => setEmail(e.target.value)} />
         </label>
@@ -103,7 +104,7 @@ export function SignUp() {
         </label>
         <ErrorNote>{error}</ErrorNote>
         <button className="btn btn-block" disabled={busy}>{busy ? "Sending" : "Send me a code"}</button>
-        <p className="faint spacer" style={{ textAlign: "center" }}>Already have an account? <Link to="/signup">Sign in</Link> with the same email. Runs in your browser. No app store, no downloads.</p>
+        <p className="faint spacer" style={{ textAlign: "center" }}>{signingIn ? <>New here? <Link to="/signup">Create an account</Link>.</> : <>Already have an account? <Link to="/signin">Sign in</Link> with the same email.</>} Runs in your browser. No app store, no downloads.</p>
       </form>
     </Stage>
   )
