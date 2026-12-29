@@ -53,6 +53,8 @@ export const api = {
   star: (id, body) => request(`/api/items/${id}/star/`, { method: "POST", body }),
   variant: (id, body) => request(`/api/items/${id}/variant/`, { method: "POST", body }),
   library: (tab, q) => request(`/api/library/?tab=${tab}&q=${encodeURIComponent(q || "")}`),
+  palaces: () => request("/api/palaces/"),
+  palace: (slug) => request(`/api/palaces/${slug}/`),
   requestPalace: (note) => request("/api/palaces/request/", { method: "POST", body: { note } }),
   songify: (body) => request("/api/songify/", { method: "POST", body }),
   songs: () => request("/api/songify/"),

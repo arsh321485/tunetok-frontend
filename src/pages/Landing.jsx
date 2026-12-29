@@ -73,9 +73,9 @@ export default function Landing() {
           <h2>A memory palace in every video</h2>
           <p className="lead">Each video walks you through a place you know and leaves every mnemonic word at its own spot as the song plays. Watch it, or switch to audio only and picture the rooms yourself.</p>
           <div className="cards">
-            <article className="price"><div className="kicker">Your home</div><h3>Path of blood, room by room</h3><p className="lead">Rats at the gate, lions on the sofa: walk four rooms and the heart is learned.</p></article>
-            <article className="price"><div className="kicker">Railway station</div><h3>The digestive tract, platform to platform</h3><p className="lead">Each organ waits at a stop on the journey. Loop the stretch you keep forgetting.</p></article>
-            <article className="price"><div className="kicker">Space station</div><h3>Photosynthesis in the lab module</h3><p className="lead">Same mnemonics, new building. Premium unlocks every palace, or request your own.</p></article>
+            <article className="price"><div className="kicker">Gym</div><h3>Blood through the heart</h3><p className="lead">Vicky and Vani argue on the treadmills: vein, atrium, ventricle, artery.</p></article>
+            <article className="price"><div className="kicker">Hotel</div><h3>The digestive path, corridor to exit</h3><p className="lead">My old sister sells lovely apples: follow the food from the mouth to the end of the route.</p></article>
+            <article className="price"><div className="kicker">Farm</div><h3>Photosynthesis on the greenhouse bench</h3><p className="lead">Catch light, split water, cook carbs. Premium unlocks every palace, or request your own.</p></article>
           </div>
         </section>
 

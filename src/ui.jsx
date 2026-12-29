@@ -40,6 +40,7 @@ export function TabBar() {
     <nav className="tabbar">
       <NavLink to="/home">Home</NavLink>
       <NavLink to="/subjects">Subjects</NavLink>
+      <NavLink to="/palaces">Palaces</NavLink>
       <NavLink to="/songify">Songify</NavLink>
       <NavLink to="/library">Library</NavLink>
     </nav>

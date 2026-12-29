@@ -1,8 +1,10 @@
-import { Navigate, Route, Routes, useParams } from "react-router-dom"
+import { useEffect } from "react"
+import { Navigate, Route, Routes, useLocation, useParams } from "react-router-dom"
 import { stepPath, useAuth } from "./auth"
 import Landing from "./pages/Landing"
 import { About, ClassBoard, Code, Consent, ExamPick, Plan, SignUp, Terms, TrackReview, Where } from "./pages/Flow"
 import { Draw, Questions, Songify } from "./pages/Premium"
+import { Palaces, PalaceWalk } from "./pages/Palace"
 import { Player } from "./pages/Player"
 import { Account, Chapter, Home, Library, Subject, Subjects, TrackManage } from "./pages/Study"
 import { Stage } from "./ui"
@@ -34,6 +36,8 @@ function Legal() {
 }
 
 export default function App() {
+  const { pathname } = useLocation()
+  useEffect(() => { window.scrollTo(0, 0) }, [pathname])
   return (
     <Routes>
       <Route path="/" element={<Landing />} />
@@ -54,6 +58,8 @@ export default function App() {
       <Route path="/subjects/:slug" element={<Guard app><Subject /></Guard>} />
       <Route path="/chapters/:id" element={<Guard app><Chapter /></Guard>} />
       <Route path="/play/:id" element={<Player />} />
+      <Route path="/palaces" element={<Guard app><Palaces /></Guard>} />
+      <Route path="/palaces/:slug" element={<Guard app><PalaceWalk /></Guard>} />
       <Route path="/library" element={<Guard app><Library /></Guard>} />
       <Route path="/track/manage" element={<Guard app><TrackManage /></Guard>} />
       <Route path="/songify" element={<Guard app><Songify /></Guard>} />

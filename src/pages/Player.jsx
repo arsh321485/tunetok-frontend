@@ -2,6 +2,7 @@ import { useEffect, useRef, useState } from "react"
 import { Link, useNavigate, useParams } from "react-router-dom"
 import { api, mediaUrl } from "../api"
 import { ErrorNote, Stage, formatTime } from "../ui"
+import { MnemonicNotes, MnemonicStage, WalkNav, indexAt } from "./MnemonicStage"
 
 const VOICES = [
   ["original", "Original"],
@@ -11,12 +12,6 @@ const VOICES = [
   ["kai", "Kai"],
 ]
 const STYLES = ["pop", "lofi", "acoustic", "hiphop", "piano", "bossa"]
-const PALACES = {
-  Home: ["Gate", "Living room", "Kitchen", "Study"],
-  "Railway station": ["Ticket hall", "Platform 1", "Platform 2", "Footbridge"],
-  "Space station": ["Airlock", "Lab module", "Cupola", "Dock"],
-}
-
 const STYLE_FILTER = {
   pop: { type: "allpass", frequency: 1000, q: 0.7 },
   lofi: { type: "lowpass", frequency: 1400, q: 0.8 },
@@ -47,7 +42,8 @@ export function Player() {
   const [audioOnly, setAudioOnly] = useState(false)
   const [voice, setVoice] = useState("original")
   const [style, setStyle] = useState("pop")
-  const [palace, setPalace] = useState("Home")
+  const [picked, setPicked] = useState(0)
+  const [keepWalking, setKeepWalking] = useState(false)
   const [panel, setPanel] = useState("")
   const [note, setNote] = useState("")
   const [audioUrl, setAudioUrl] = useState("")
@@ -56,13 +52,30 @@ export function Player() {
   const [beatsOn, setBeatsOn] = useState(false)
 
   useEffect(() => {
+    let current = true
+    if (audioRef.current) audioRef.current.pause()
     api.item(id).then((data) => {
+      if (!current) return
       setItem(data)
+      setPicked(0)
+      setNote("")
+      setMediaDuration(0)
       setAudioUrl(mediaUrl(data.audio_url || ""))
       setTime(0)
       setPlaying(false)
-    }).catch((err) => setError(err.message))
+    }).catch((err) => { if (current) setError(err.message) })
+    return () => { current = false }
   }, [id])
+
+  // timeupdate fires about four times a second, too slow to follow single words.
+  useEffect(() => {
+    if (!playing) return undefined
+    let frame = requestAnimationFrame(function follow() {
+      if (audioRef.current) setTime(audioRef.current.currentTime)
+      frame = requestAnimationFrame(follow)
+    })
+    return () => cancelAnimationFrame(frame)
+  }, [playing])
 
   useEffect(() => () => {
     if (stopBeats.current) stopBeats.current()
@@ -83,13 +96,22 @@ export function Player() {
   const duration = mediaDuration || item.duration_seconds || 1
   const blocked = Boolean(audioUrl) && limit && time >= limit
   const lyricLines = (item.lyrics || "").split("\n").map((line) => line.trim()).filter(Boolean)
-  const marks = Array.isArray(item.words) ? item.words.filter((mark) => mark && mark.line) : []
-  const lineIndex = marks.length === lyricLines.length
-    ? Math.max(0, marks.reduce((best, mark, index) => (Number(mark.t) <= time + 0.2 ? index : best), 0))
-    : (lyricLines.length ? Math.min(lyricLines.length - 1, Math.floor((time / duration) * lyricLines.length)) : 0)
-  const rooms = PALACES[palace] || PALACES.Home
-  const room = rooms[lineIndex % rooms.length]
-  const currentLine = lyricLines[lineIndex] || "Listen"
+  const mnemonic = item.mnemonic
+  const stored = Array.isArray(item.words) ? item.words.filter((mark) => mark && mark.line) : []
+  const marks = stored.length ? stored : lyricLines.map((line) => ({ line }))
+  const timed = Boolean(audioUrl) && marks.length > 0 && marks.every((mark) => Number.isFinite(mark.t))
+  const estimated = Math.min(marks.length - 1, Math.floor((time / duration) * marks.length))
+  const lineIndex = Math.max(0, timed ? indexAt(marks, time) : audioUrl ? estimated : picked)
+
+  function goToLine(index) {
+    if (!audioUrl) setPicked(index)
+    else seekTo(timed ? marks[index].t : (index / marks.length) * duration)
+  }
+
+  function onEnded() {
+    setPlaying(false)
+    if (keepWalking && mnemonic?.next) navigate(`/play/${mnemonic.next.item_id}`, { replace: true })
+  }
 
   function ensureGraph() {
     const audio = audioRef.current
@@ -135,7 +157,7 @@ export function Player() {
   function applyVersion() {
     shapeSound(style, voice)
     const singer = VOICES.find(([key]) => key === voice)?.[1] || "Original"
-    setNote(`${singer} colour, ${style} mix. The sung words stay the same.`)
+    setNote(`${singer} colour, ${style} mix. The words stay the same.`)
     setPanel("")
   }
   function seekTo(next) {
@@ -174,15 +196,16 @@ export function Player() {
     <Stage>
       <div className="row">
         <button className="back" type="button" onClick={() => navigate(-1)} aria-label="Back">←</button>
-        <div className="grow"><p className="kicker">{audioUrl ? (item.genre_label ? `${item.genre_label}${item.genre_bpm ? ` · ${item.genre_bpm} BPM` : ""}` : "Study song") : "Mnemonic notes"}</p><strong>{item.title}</strong></div>
+        <div className="grow"><p className="kicker">{audioUrl ? (item.genre_label ? `${item.genre_label}${item.genre_bpm ? ` · ${item.genre_bpm} BPM` : ""}` : "Audio study notes") : "Mnemonic notes"}</p><strong>{item.title}</strong></div>
         <button className="btn-ghost" type="button" onClick={toggleStar}>{item.starred ? "★" : "☆"}</button>
       </div>
-      <div className="card" style={{ display: "block", minHeight: audioOnly ? 120 : 220, background: audioOnly ? "#15151d" : "#1b2410" }}>
-        <p className="room">{palace} · {room}</p>
-        <p className="now-word">{currentLine}</p>
-        <p className="faint">{item.chapter}</p>
-      </div>
-      <button className="btn-ghost" type="button" onClick={() => setAudioOnly((value) => !value)}>{audioOnly ? "Show the palace" : "Audio only · picture the room"}</button>
+      {mnemonic ? (
+        <MnemonicStage mnemonic={mnemonic} marks={marks} lineIndex={lineIndex} time={time} hideText={audioOnly} />
+      ) : (
+        <div className="palace-stage"><p className="now-word">{marks[lineIndex]?.line || "Listen"}</p><p className="faint">{item.chapter}</p></div>
+      )}
+      {mnemonic ? <WalkNav mnemonic={mnemonic} /> : null}
+      {audioUrl ? <button className="btn-ghost" type="button" onClick={() => setAudioOnly((value) => !value)}>{audioOnly ? "Show the words" : "Audio only · picture the place"}</button> : null}
       {audioUrl ? (
         <div className="controls">
           <button className="play" type="button" onClick={toggle}>{playing ? "Pause" : "Play"}</button>
@@ -203,7 +226,7 @@ export function Player() {
           </div>
           <span className="faint">{formatTime(time)} / {formatTime(duration)}</span>
         </div>
-      ) : <p className="faint">The notes and lyrics are ready. This song has not been recorded yet.</p>}
+      ) : <p className="faint">This one has no audio yet. Tap a line below to see what each word stands for.</p>}
       {audioUrl ? (
         <audio
           ref={audioRef}
@@ -212,13 +235,14 @@ export function Player() {
           loop={loop}
           onTimeUpdate={onTime}
           onLoadedMetadata={(event) => setMediaDuration(event.target.duration || 0)}
-          onEnded={() => setPlaying(false)}
+          onEnded={onEnded}
         />
       ) : null}
       {blocked ? <div className="lock"><strong>30-second sample</strong><p className="faint">The rest of this track unlocks with Basic or Premium.</p><Link className="btn" to="/plan">See plans</Link></div> : null}
       <div className="seg">
         {[0.75, 1, 1.25, 1.5].map((value) => <button key={value} className={speed === value ? "on" : ""} type="button" onClick={() => { setSpeed(value); if (audioRef.current) audioRef.current.playbackRate = value }}>{value}x</button>)}
         <button type="button" className={loop ? "on" : ""} onClick={() => setLoop((value) => !value)}>{loop ? "Loop on" : "Loop"}</button>
+        {mnemonic?.next ? <button type="button" className={keepWalking ? "on" : ""} onClick={() => setKeepWalking((value) => !value)}>Keep walking</button> : null}
       </div>
       <div className="seg">
         <button type="button" className={panel === "version" ? "on" : ""} onClick={() => setPanel("version")}>Sound · {style}</button>
@@ -227,20 +251,16 @@ export function Player() {
       </div>
       <h2>Lyrics</h2>
       <div className="verse">
-        {lyricLines.map((line, index) => (
-          <button
-            key={`${index}-${line}`}
-            type="button"
-            className={index === lineIndex ? "on" : ""}
-            onClick={() => seekTo(marks[index] ? Number(marks[index].t) : (index / lyricLines.length) * duration)}
-          >
-            {line}
+        {marks.map((mark, index) => (
+          <button key={`${index}-${mark.line}`} type="button" className={`${index === lineIndex ? "on" : ""} ${mark.section || ""}`} onClick={() => goToLine(index)}>
+            {mark.line}
           </button>
         ))}
-        {!lyricLines.length ? <p className="faint">No lyric line on this mnemonic yet.</p> : null}
+        {!marks.length ? <p className="faint">No lyric line on this mnemonic yet.</p> : null}
       </div>
-      <h2>Study notes</h2>
-      <p className="notes">{item.study_notes || "No notes stored for this mnemonic."}</p>
+      {mnemonic ? <MnemonicNotes mnemonic={mnemonic} /> : (
+        <><h2>Study notes</h2><p className="notes">{item.study_notes || "No notes stored for this mnemonic."}</p></>
+      )}
       <Link className="btn" to="/songify" state={{ notes: item.study_notes }}>Songify these notes</Link>
       <ErrorNote>{error}</ErrorNote>
       {note ? <p className="faint">{note}</p> : null}
@@ -248,7 +268,7 @@ export function Player() {
       {panel === "version" ? (
         <div className="sheet">
           <h2>Sound</h2>
-          <p className="lead">{item.genre_label ? `Recorded as ${item.genre_label}${item.genre_bpm ? ` at ${item.genre_bpm} BPM` : ""}. ` : ""}Colour the voice and the mix of this recording. The sung words do not change.</p>
+          <p className="lead">{item.genre_label ? `Recorded as ${item.genre_label}${item.genre_bpm ? ` at ${item.genre_bpm} BPM` : ""}. ` : ""}Colour the voice and the mix of this recording. The words do not change.</p>
           <p className="kicker">Voice colour</p>
           <div className="chips">{VOICES.map(([key, label]) => <button key={key} className={`chip ${voice === key ? "on" : ""}`} type="button" onClick={() => setVoice(key)}><b>{label}</b></button>)}</div>
           <p className="kicker">Music mix</p>
@@ -259,12 +279,8 @@ export function Player() {
       {panel === "palace" ? (
         <div className="sheet">
           <h2>Palace</h2>
-          <p className="lead">The lyric walks from room to room while the song plays. Picture each line in that place.</p>
-          {Object.entries(PALACES).map(([name, places]) => (
-            <button key={name} className="choice" type="button" onClick={() => { setPalace(name); setPanel(""); setNote(`${name}: ${places.join(", ")}`) }}>
-              <span><strong>{name}</strong><small>{places.join(" · ")}</small></span>
-            </button>
-          ))}
+          <p className="lead">{mnemonic ? `This hook lives in the ${mnemonic.palace}, at: ${mnemonic.spot}.` : "This track has no palace."}</p>
+          {mnemonic ? <Link className="btn btn-block" to={`/palaces/${mnemonic.palace_slug}`}>See the whole {mnemonic.palace} route</Link> : null}
           <PalaceRequest />
         </div>
       ) : null}
