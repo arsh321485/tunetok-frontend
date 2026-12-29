@@ -437,7 +437,7 @@ export function About() {
       })
       accept({ user })
       if (!user.parent_consent_ok) {
-        setNote(user.consent_url ? `Parent confirmation link: ${user.consent_url}` : "We emailed a parent to confirm this account. You can continue once they open the link.")
+        setNote(user.consent_sent ? "We emailed your parent to confirm this account. You can continue once they open the link." : "A parent needs to confirm this account, but we could not send the email. Please try again later.")
         return
       }
       navigate("/plan")
