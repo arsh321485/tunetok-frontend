@@ -73,7 +73,9 @@ export function Player() {
   useEffect(() => {
     if (!playing) return undefined
     let frame = requestAnimationFrame(function follow() {
-      if (audioRef.current) setTime(audioRef.current.currentTime)
+      const now = audioRef.current?.currentTime
+      // About 20 updates a second is enough for the words and leaves the phone free for the sound.
+      if (now !== undefined) setTime((last) => (Math.abs(now - last) >= 0.05 ? now : last))
       frame = requestAnimationFrame(follow)
     })
     return () => cancelAnimationFrame(frame)
@@ -120,7 +122,7 @@ export function Player() {
     if (!audio) return null
     if (graph.current?.audio === audio) return graph.current
     if (graph.current) graph.current.ctx.close()
-    const ctx = new AudioContext()
+    const ctx = new AudioContext({ latencyHint: "playback" })
     const source = ctx.createMediaElementSource(audio)
     const styleFilter = ctx.createBiquadFilter()
     const voiceFilter = ctx.createBiquadFilter()
@@ -134,6 +136,8 @@ export function Player() {
   }
 
   function shapeSound(nextStyle = style, nextVoice = voice) {
+    // The plain sound needs no filters, and phones play it more smoothly without them.
+    if (graph.current?.audio !== audioRef.current && nextStyle === "pop" && nextVoice === "original") return
     const node = ensureGraph()
     if (!node) return
     if (node.ctx.state === "suspended") node.ctx.resume()
@@ -208,7 +212,7 @@ export function Player() {
     <Stage>
       <div className="row">
         <button className="back" type="button" onClick={() => navigate(-1)} aria-label="Back">←</button>
-        <div className="grow"><p className="kicker">{audioUrl ? (item.genre_label ? `${item.genre_label}${item.genre_bpm ? ` · ${item.genre_bpm} BPM` : ""}` : isVideo ? "Song and scene" : "Audio study notes") : "Mnemonic notes"}</p><strong>{item.title}</strong></div>
+        <div className="grow"><p className="kicker">{audioUrl ? (item.genre_label ? `${item.genre_label}${item.genre_bpm ? ` · ${item.genre_bpm} BPM` : ""}` : isVideo ? "Song and scene" : "Memory song") : "Mnemonic notes"}</p><strong>{item.title}</strong></div>
         <button className="btn-ghost" type="button" onClick={toggleStar}>{item.starred ? "★" : "☆"}</button>
       </div>
       {isVideo ? (
@@ -245,7 +249,7 @@ export function Player() {
           <span className="faint">{formatTime(time)} / {formatTime(duration)}</span>
         </div>
       ) : <p className="faint">This one has no audio yet. Tap a line below to see what each word stands for.</p>}
-      {audioUrl && !isVideo ? <audio ref={audioRef} crossOrigin="anonymous" src={audioUrl} loop={loop} {...mediaEvents} /> : null}
+      {audioUrl && !isVideo ? <audio key={audioUrl} ref={audioRef} preload="auto" crossOrigin="anonymous" src={audioUrl} loop={loop} {...mediaEvents} /> : null}
       {blocked ? <div className="lock"><strong>30-second sample</strong><p className="faint">The rest of this track unlocks with Basic or Premium.</p><Link className="btn" to="/plan">See plans</Link></div> : null}
       <div className="seg">
         {[0.75, 1, 1.25, 1.5].map((value) => <button key={value} className={speed === value ? "on" : ""} type="button" onClick={() => { setSpeed(value); if (audioRef.current) audioRef.current.playbackRate = value }}>{value}x</button>)}

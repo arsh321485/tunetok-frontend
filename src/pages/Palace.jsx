@@ -59,7 +59,7 @@ export function PalaceWalk() {
                   <span className="room">{stop.spot}</span>
                   <strong>{stop.title}</strong>
                   <small>{stop.hook}</small>
-                  <small className={stop.has_audio ? "lime" : ""}>{stop.has_video ? "Song and video" : stop.has_audio ? "Audio ready" : "Notes only"}</small>
+                  <small className={stop.has_audio ? "lime" : ""}>{stop.has_video ? "Song and video" : stop.has_audio ? "Song ready" : "Notes only"}</small>
                 </Link>
               </li>
             ))}

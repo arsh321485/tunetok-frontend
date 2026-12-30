@@ -11,8 +11,8 @@ export function indexAt(entries, time) {
 
 /** Which decode pairs belong to the word being spoken right now. */
 function activePairs(mark, word, pairs) {
-  if (mark?.section === "hook") return pairs.flatMap((pair, index) => (pair.hook.includes(word) ? [index] : []))
-  if (mark?.section !== "verse") return []
+  if (mark?.section === "hook" && !mark.parts?.length) return pairs.flatMap((pair, index) => (pair.hook.includes(word) ? [index] : []))
+  if (mark?.section !== "verse" && mark?.section !== "hook") return []
   return [...(mark.parts || [])].reverse().find((part) => part.from <= Math.max(0, word))?.pairs || []
 }
 
@@ -24,7 +24,7 @@ export function MnemonicStage({ mnemonic, marks, lineIndex, time, hideText }) {
   const hookLine = marks.find((entry) => entry.section === "hook")?.line || mnemonic.hook
   const litHook = new Set(lit.flatMap((index) => mnemonic.pairs[index].hook))
   const cue = new Set(mnemonic.pairs.flatMap((pair) => pair.hook))
-  const inHook = mark?.section === "hook"
+  const inHook = mark?.section === "hook" && mark.line === hookLine
   return (
     <div className="palace-stage">
       <p className="room">{mnemonic.palace} · {mnemonic.spot}</p>
