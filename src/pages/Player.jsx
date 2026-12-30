@@ -47,6 +47,7 @@ export function Player() {
   const [panel, setPanel] = useState("")
   const [note, setNote] = useState("")
   const [audioUrl, setAudioUrl] = useState("")
+  const [isVideo, setIsVideo] = useState(false)
   const [speed, setSpeed] = useState(1)
   const [loop, setLoop] = useState(false)
   const [beatsOn, setBeatsOn] = useState(false)
@@ -60,7 +61,8 @@ export function Player() {
       setPicked(0)
       setNote("")
       setMediaDuration(0)
-      setAudioUrl(mediaUrl(data.audio_url || ""))
+      setIsVideo(Boolean(data.video_url))
+      setAudioUrl(mediaUrl(data.video_url || data.audio_url || ""))
       setTime(0)
       setPlaying(false)
     }).catch((err) => { if (current) setError(err.message) })
@@ -116,7 +118,8 @@ export function Player() {
   function ensureGraph() {
     const audio = audioRef.current
     if (!audio) return null
-    if (graph.current) return graph.current
+    if (graph.current?.audio === audio) return graph.current
+    if (graph.current) graph.current.ctx.close()
     const ctx = new AudioContext()
     const source = ctx.createMediaElementSource(audio)
     const styleFilter = ctx.createBiquadFilter()
@@ -126,7 +129,7 @@ export function Player() {
     styleFilter.connect(voiceFilter)
     voiceFilter.connect(gain)
     gain.connect(ctx.destination)
-    graph.current = { ctx, styleFilter, voiceFilter, gain }
+    graph.current = { audio, ctx, styleFilter, voiceFilter, gain }
     return graph.current
   }
 
@@ -192,20 +195,35 @@ export function Player() {
     }
   }
 
+  const mediaEvents = {
+    onTimeUpdate: onTime,
+    onPlay: () => setPlaying(true),
+    onPause: () => setPlaying(false),
+    onLoadedMetadata: (event) => { event.target.playbackRate = speed; setMediaDuration(event.target.duration || 0) },
+    onEnded,
+    onError: () => setNote("This recording could not be loaded. Check your connection and try again."),
+  }
+
   return (
     <Stage>
       <div className="row">
         <button className="back" type="button" onClick={() => navigate(-1)} aria-label="Back">←</button>
-        <div className="grow"><p className="kicker">{audioUrl ? (item.genre_label ? `${item.genre_label}${item.genre_bpm ? ` · ${item.genre_bpm} BPM` : ""}` : "Audio study notes") : "Mnemonic notes"}</p><strong>{item.title}</strong></div>
+        <div className="grow"><p className="kicker">{audioUrl ? (item.genre_label ? `${item.genre_label}${item.genre_bpm ? ` · ${item.genre_bpm} BPM` : ""}` : isVideo ? "Song and scene" : "Audio study notes") : "Mnemonic notes"}</p><strong>{item.title}</strong></div>
         <button className="btn-ghost" type="button" onClick={toggleStar}>{item.starred ? "★" : "☆"}</button>
       </div>
-      {mnemonic ? (
+      {isVideo ? (
+        <div className={`scene${audioOnly ? " hidden" : ""}`}>
+          <video key={audioUrl} ref={audioRef} crossOrigin="anonymous" src={audioUrl} loop={loop} playsInline preload="auto" onClick={toggle} {...mediaEvents} />
+          {!playing && !blocked ? <button className="scene-play" type="button" onClick={toggle} aria-label="Play the video">▶</button> : null}
+        </div>
+      ) : null}
+      {isVideo && !audioOnly ? null : mnemonic ? (
         <MnemonicStage mnemonic={mnemonic} marks={marks} lineIndex={lineIndex} time={time} hideText={audioOnly} />
       ) : (
         <div className="palace-stage"><p className="now-word">{marks[lineIndex]?.line || "Listen"}</p><p className="faint">{item.chapter}</p></div>
       )}
       {mnemonic ? <WalkNav mnemonic={mnemonic} /> : null}
-      {audioUrl ? <button className="btn-ghost" type="button" onClick={() => setAudioOnly((value) => !value)}>{audioOnly ? "Show the words" : "Audio only · picture the place"}</button> : null}
+      {audioUrl ? <button className="btn-ghost" type="button" onClick={() => setAudioOnly((value) => !value)}>{audioOnly ? (isVideo ? "Show the video" : "Show the words") : "Audio only · picture the place"}</button> : null}
       {audioUrl ? (
         <div className="controls">
           <button className="play" type="button" onClick={toggle}>{playing ? "Pause" : "Play"}</button>
@@ -227,17 +245,7 @@ export function Player() {
           <span className="faint">{formatTime(time)} / {formatTime(duration)}</span>
         </div>
       ) : <p className="faint">This one has no audio yet. Tap a line below to see what each word stands for.</p>}
-      {audioUrl ? (
-        <audio
-          ref={audioRef}
-          crossOrigin="anonymous"
-          src={audioUrl}
-          loop={loop}
-          onTimeUpdate={onTime}
-          onLoadedMetadata={(event) => setMediaDuration(event.target.duration || 0)}
-          onEnded={onEnded}
-        />
-      ) : null}
+      {audioUrl && !isVideo ? <audio ref={audioRef} crossOrigin="anonymous" src={audioUrl} loop={loop} {...mediaEvents} /> : null}
       {blocked ? <div className="lock"><strong>30-second sample</strong><p className="faint">The rest of this track unlocks with Basic or Premium.</p><Link className="btn" to="/plan">See plans</Link></div> : null}
       <div className="seg">
         {[0.75, 1, 1.25, 1.5].map((value) => <button key={value} className={speed === value ? "on" : ""} type="button" onClick={() => { setSpeed(value); if (audioRef.current) audioRef.current.playbackRate = value }}>{value}x</button>)}

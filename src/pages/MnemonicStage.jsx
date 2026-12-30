@@ -67,6 +67,7 @@ export function MnemonicNotes({ mnemonic }) {
   const notes = [
     ["What to remember", mnemonic.remember],
     ["The scene", mnemonic.scene],
+    ["Palace walk", mnemonic.walk],
     ["Understand it", mnemonic.understand],
     ["In simple words", mnemonic.explain],
     ["Find your gaps", mnemonic.gaps],

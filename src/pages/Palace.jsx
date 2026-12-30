@@ -18,7 +18,7 @@ export function Palaces() {
           <span className="grow">
             <strong>{palace.name}</strong>
             <small>{palace.subjects}</small>
-            <small>{palace.stops} stops · {palace.recorded} with audio</small>
+            <small>{palace.stops} stops · {palace.recorded} with a song</small>
           </span>
         </Link>
       ))}
@@ -59,7 +59,7 @@ export function PalaceWalk() {
                   <span className="room">{stop.spot}</span>
                   <strong>{stop.title}</strong>
                   <small>{stop.hook}</small>
-                  <small className={stop.has_audio ? "lime" : ""}>{stop.has_audio ? "Audio ready" : "Notes only"}</small>
+                  <small className={stop.has_audio ? "lime" : ""}>{stop.has_video ? "Song and video" : stop.has_audio ? "Audio ready" : "Notes only"}</small>
                 </Link>
               </li>
             ))}

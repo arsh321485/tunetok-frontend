@@ -122,6 +122,10 @@ p { margin: 0; }
 .verse button.place, .verse button.scene, .verse button.explain { color: var(--faint); }
 .verse button.on.place, .verse button.on.scene, .verse button.on.explain { color: var(--lime); }
 .palace-stage { background: #1b2410; border: 1px solid #314214; border-radius: 20px; padding: 18px; display: flex; flex-direction: column; gap: 14px; }
+.scene { position: relative; aspect-ratio: 16 / 9; border-radius: 20px; overflow: hidden; background: #000; }
+.scene.hidden { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
+.scene video { width: 100%; height: 100%; display: block; cursor: pointer; }
+.scene-play { position: absolute; inset: 0; margin: auto; width: 74px; height: 74px; border: 0; border-radius: 50%; background: var(--lime); color: #11160a; font-size: 26px; padding-left: 6px; cursor: pointer; }
 .hook-line { font-family: Sora, Inter, sans-serif; font-weight: 700; font-size: 27px; line-height: 1.25; color: var(--muted); }
 .hook-line .cue { color: var(--text); }
 .hook-line .on { color: var(--lime); }
